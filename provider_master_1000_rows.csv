@@ -1,0 +1,1001 @@
+PROVIDER_ID,PROVIDER_NAME,PROVIDER_TYPE,CITY,STATE,COUNTRY,STATUS,UPDATED_AT
+PRV0001,Apollo Hospitals,HOSPITAL,Delhi,Madhya Pradesh,India,INACTIVE,1/10/2025
+PRV0002,Manipal Hospitals,CLINIC,Hyderabad,Telangana,India,ACTIVE,15-08-2025
+PRV0003,Manipal Hospitals,CANCER_CENTER,Hyderabad,Karnataka,India,ACTIVE,22-05-2024
+PRV0004,Fortis Healthcare,HOSPITAL,Pune,Maharashtra,India,ACTIVE,3/8/2025
+PRV0005,Ruby Hall Clinic,HOSPITAL,Bengaluru,Telangana,India,ACTIVE,21-12-2023
+PRV0006,Ruby Hall Clinic,CANCER_CENTER,Hyderabad,Karnataka,India,ACTIVE,1/5/2023
+PRV0007,Tata Memorial Hospital,HOSPITAL,Mumbai,Gujarat,India,INACTIVE,29-12-2024
+PRV0008,Ruby Hall Clinic,CANCER_CENTER,Mumbai,Rajasthan,India,ACTIVE,16-11-2024
+PRV0009,Kokilaben Hospital,CANCER_CENTER,Indore,Gujarat,India,ACTIVE,3/11/2023
+PRV0010,Narayana Health,HOSPITAL,Jaipur,Delhi,India,ACTIVE,26-01-2024
+PRV0011,Max Healthcare,CLINIC,Kolkata,Rajasthan,India,ACTIVE,11/1/2023
+PRV0012,Narayana Health,CANCER_CENTER,Ahmedabad,Telangana,India,ACTIVE,14-05-2025
+PRV0013,Medanta,CLINIC,Chennai,Gujarat,India,INACTIVE,1/6/2025
+PRV0014,Ruby Hall Clinic,CLINIC,Jaipur,Karnataka,India,ACTIVE,19-04-2023
+PRV0015,Fortis Healthcare,CLINIC,Bengaluru,Madhya Pradesh,India,ACTIVE,30-10-2023
+PRV0016,Tata Memorial Hospital,HOSPITAL,Pune,Gujarat,India,ACTIVE,20-09-2024
+PRV0017,Kokilaben Hospital,HOSPITAL,Delhi,Tamil Nadu,India,ACTIVE,12/10/2023
+PRV0018,Kokilaben Hospital,CLINIC,Jaipur,West Bengal,India,ACTIVE,8/6/2023
+PRV0019,Apollo Hospitals,CLINIC,Ahmedabad,Rajasthan,India,INACTIVE,23-04-2023
+PRV0020,Ruby Hall Clinic,CLINIC,Indore,Telangana,India,ACTIVE,11/3/2024
+PRV0021,Fortis Healthcare,CANCER_CENTER,Mumbai,Karnataka,India,ACTIVE,31-08-2023
+PRV0022,Narayana Health,HOSPITAL,Bengaluru,Madhya Pradesh,India,ACTIVE,27-02-2024
+PRV0023,Max Healthcare,HOSPITAL,Indore,Karnataka,India,ACTIVE,22-04-2024
+PRV0024,Medanta,CANCER_CENTER,Pune,Rajasthan,India,ACTIVE,30-12-2025
+PRV0025,Tata Memorial Hospital,CLINIC,Pune,Karnataka,India,INACTIVE,4/6/2025
+PRV0026,Apollo Hospitals,HOSPITAL,Kolkata,Madhya Pradesh,India,ACTIVE,28-03-2024
+PRV0027,Ruby Hall Clinic,CANCER_CENTER,Indore,Karnataka,India,ACTIVE,27-02-2025
+PRV0028,Narayana Health,HOSPITAL,Indore,Madhya Pradesh,India,ACTIVE,27-11-2024
+PRV0029,Tata Memorial Hospital,HOSPITAL,Hyderabad,Maharashtra,India,ACTIVE,14-11-2025
+PRV0030,Apollo Hospitals,CLINIC,Delhi,Telangana,India,ACTIVE,18-09-2024
+PRV0031,Manipal Hospitals,HOSPITAL,Pune,Telangana,India,INACTIVE,1/1/2024
+PRV0032,Manipal Hospitals,HOSPITAL,Chennai,Delhi,India,ACTIVE,14-08-2025
+PRV0033,AIIMS,CLINIC,Kolkata,Tamil Nadu,India,ACTIVE,5/4/2023
+PRV0034,Max Healthcare,CANCER_CENTER,Pune,Telangana,India,ACTIVE,26-04-2024
+PRV0035,Max Healthcare,CANCER_CENTER,Chennai,Maharashtra,India,ACTIVE,16-02-2023
+PRV0036,Manipal Hospitals,CANCER_CENTER,Bengaluru,Rajasthan,India,ACTIVE,18-02-2023
+PRV0037,Ruby Hall Clinic,CLINIC,Kolkata,Maharashtra,India,INACTIVE,27-07-2025
+PRV0038,Tata Memorial Hospital,CANCER_CENTER,Pune,Madhya Pradesh,India,ACTIVE,4/2/2025
+PRV0039,Fortis Healthcare,CANCER_CENTER,Pune,Madhya Pradesh,India,ACTIVE,23-07-2024
+PRV0040,Manipal Hospitals,CLINIC,Delhi,Delhi,India,ACTIVE,10/4/2024
+PRV0041,Kokilaben Hospital,CLINIC,Chennai,Tamil Nadu,India,ACTIVE,24-04-2023
+PRV0042,Tata Memorial Hospital,CLINIC,Hyderabad,Rajasthan,India,ACTIVE,7/3/2025
+PRV0043,Kokilaben Hospital,CLINIC,Ahmedabad,Rajasthan,India,INACTIVE,21-06-2025
+PRV0044,Manipal Hospitals,CLINIC,Delhi,Maharashtra,India,ACTIVE,16-01-2024
+PRV0045,Apollo Hospitals,CLINIC,Ahmedabad,Tamil Nadu,India,ACTIVE,2/7/2023
+PRV0046,Tata Memorial Hospital,CLINIC,Chennai,West Bengal,India,ACTIVE,23-06-2023
+PRV0047,Tata Memorial Hospital,CANCER_CENTER,Indore,Telangana,India,ACTIVE,28-12-2023
+PRV0048,Max Healthcare,HOSPITAL,Hyderabad,Rajasthan,India,ACTIVE,14-05-2025
+PRV0049,AIIMS,CLINIC,Delhi,Madhya Pradesh,India,INACTIVE,19-11-2024
+PRV0050,Fortis Healthcare,CANCER_CENTER,Ahmedabad,Maharashtra,India,ACTIVE,16-09-2025
+PRV0051,Medanta,CLINIC,Mumbai,Karnataka,India,ACTIVE,6/8/2024
+PRV0052,Max Healthcare,CLINIC,Hyderabad,West Bengal,India,ACTIVE,13-11-2023
+PRV0053,Tata Memorial Hospital,HOSPITAL,Kolkata,West Bengal,India,ACTIVE,12/2/2023
+PRV0054,Kokilaben Hospital,CLINIC,Mumbai,Delhi,India,ACTIVE,13-08-2023
+PRV0055,Max Healthcare,HOSPITAL,Mumbai,Karnataka,India,INACTIVE,2/7/2025
+PRV0056,Fortis Healthcare,CANCER_CENTER,Indore,Rajasthan,India,ACTIVE,6/3/2024
+PRV0057,Max Healthcare,HOSPITAL,Hyderabad,Maharashtra,India,ACTIVE,7/11/2025
+PRV0058,Medanta,CANCER_CENTER,Kolkata,Telangana,India,ACTIVE,15-10-2025
+PRV0059,Fortis Healthcare,HOSPITAL,Ahmedabad,Telangana,India,ACTIVE,11/10/2024
+PRV0060,Max Healthcare,HOSPITAL,,Madhya Pradesh,India,ACTIVE,12/4/2024
+PRV0061,Narayana Health,HOSPITAL,Pune,Gujarat,India,INACTIVE,19-12-2023
+PRV0062,Apollo Hospitals,CLINIC,Kolkata,Telangana,India,ACTIVE,20-06-2024
+PRV0063,AIIMS,HOSPITAL,Pune,Telangana,India,ACTIVE,29-07-2025
+PRV0064,Ruby Hall Clinic,CANCER_CENTER,Ahmedabad,Gujarat,India,ACTIVE,14-06-2025
+PRV0065,Manipal Hospitals,CANCER_CENTER,Hyderabad,Madhya Pradesh,India,ACTIVE,21-11-2024
+PRV0066,Max Healthcare,HOSPITAL,Ahmedabad,Rajasthan,India,ACTIVE,11/3/2023
+PRV0067,Fortis Healthcare,CANCER_CENTER,Mumbai,Gujarat,India,INACTIVE,18-03-2023
+PRV0068,Narayana Health,CANCER_CENTER,Pune,Telangana,India,ACTIVE,7/3/2025
+PRV0069,Apollo Hospitals,CLINIC,Kolkata,Karnataka,India,ACTIVE,1/8/2023
+PRV0070,Fortis Healthcare,CANCER_CENTER,Pune,Gujarat,India,ACTIVE,2/7/2025
+PRV0071,AIIMS,CANCER_CENTER,Ahmedabad,Madhya Pradesh,India,ACTIVE,26-11-2023
+PRV0072,Max Healthcare,CANCER_CENTER,Jaipur,Rajasthan,India,ACTIVE,24-06-2025
+PRV0073,Max Healthcare,HOSPITAL,Chennai,Delhi,India,INACTIVE,31-08-2025
+PRV0074,Tata Memorial Hospital,CANCER_CENTER,Jaipur,Rajasthan,India,ACTIVE,24-11-2025
+PRV0075,Manipal Hospitals,CANCER_CENTER,Chennai,Karnataka,India,ACTIVE,6/10/2023
+PRV0076,Apollo Hospitals,CANCER_CENTER,Pune,Karnataka,India,ACTIVE,29-04-2025
+PRV0077,,,,,India,ACTIVE,
+PRV0078,Kokilaben Hospital,HOSPITAL,Chennai,Madhya Pradesh,India,ACTIVE,27-04-2023
+PRV0079,Apollo Hospitals,CANCER_CENTER,Jaipur,West Bengal,India,INACTIVE,19-08-2023
+PRV0080,Tata Memorial Hospital,CANCER_CENTER,Chennai,Tamil Nadu,India,ACTIVE,16-11-2023
+PRV0081,Kokilaben Hospital,HOSPITAL,Jaipur,Tamil Nadu,India,ACTIVE,21-04-2023
+PRV0082,Apollo Hospitals,HOSPITAL,Hyderabad,Rajasthan,India,ACTIVE,2/10/2024
+PRV0083,Fortis Healthcare,HOSPITAL,Indore,Rajasthan,India,ACTIVE,22-08-2023
+PRV0084,Tata Memorial Hospital,CLINIC,Mumbai,Madhya Pradesh,India,ACTIVE,24-12-2024
+PRV0085,Manipal Hospitals,CLINIC,Hyderabad,Tamil Nadu,India,INACTIVE,5/12/2024
+PRV0086,Kokilaben Hospital,HOSPITAL,Kolkata,West Bengal,India,ACTIVE,28-08-2025
+PRV0087,Max Healthcare,CANCER_CENTER,Indore,Gujarat,India,ACTIVE,20-10-2023
+PRV0088,Narayana Health,CANCER_CENTER,Chennai,Rajasthan,India,ACTIVE,11/8/2023
+PRV0089,Apollo Hospitals,CANCER_CENTER,Hyderabad,Madhya Pradesh,India,ACTIVE,26-03-2025
+PRV0090,Medanta,HOSPITAL,Delhi,Karnataka,India,ACTIVE,10/4/2025
+PRV0091,Kokilaben Hospital,HOSPITAL,Ahmedabad,Karnataka,India,INACTIVE,19-01-2023
+PRV0092,Max Healthcare,HOSPITAL,Delhi,Tamil Nadu,India,ACTIVE,5/8/2023
+PRV0093,Ruby Hall Clinic,CLINIC,Ahmedabad,Madhya Pradesh,India,ACTIVE,25-12-2023
+PRV0094,Max Healthcare,HOSPITAL,Indore,Delhi,India,ACTIVE,2/1/2023
+PRV0095,Ruby Hall Clinic,CANCER_CENTER,Chennai,Maharashtra,India,ACTIVE,29-03-2023
+PRV0096,Fortis Healthcare,CANCER_CENTER,Hyderabad,Telangana,India,ACTIVE,26-09-2025
+PRV0097,Fortis Healthcare,CLINIC,Bengaluru,Delhi,India,INACTIVE,18-12-2025
+PRV0098,Medanta,HOSPITAL,Jaipur,Delhi,India,ACTIVE,25-04-2023
+PRV0099,Narayana Health,CANCER_CENTER,Hyderabad,Madhya Pradesh,India,ACTIVE,20-09-2023
+PRV0100,Max Healthcare,CLINIC,Chennai,West Bengal,India,ACTIVE,15-08-2025
+PRV0101,Manipal Hospitals,CANCER_CENTER,Mumbai,West Bengal,India,ACTIVE,6/8/2023
+PRV0102,Kokilaben Hospital,HOSPITAL,,,India,ACTIVE,
+PRV0103,Medanta,CANCER_CENTER,Jaipur,Karnataka,India,INACTIVE,27-05-2023
+PRV0104,AIIMS,HOSPITAL,Pune,Karnataka,India,ACTIVE,8/12/2025
+PRV0105,Kokilaben Hospital,CANCER_CENTER,Pune,Tamil Nadu,India,ACTIVE,2/12/2025
+PRV0106,Narayana Health,CANCER_CENTER,Delhi,West Bengal,India,ACTIVE,11/5/2025
+PRV0107,AIIMS,CANCER_CENTER,Hyderabad,Maharashtra,India,ACTIVE,6/2/2024
+PRV0108,Apollo Hospitals,CANCER_CENTER,Bengaluru,Gujarat,India,ACTIVE,21-01-2023
+PRV0109,Medanta,CLINIC,Pune,Maharashtra,India,INACTIVE,12/12/2024
+PRV0110,Medanta,CLINIC,Hyderabad,Telangana,India,ACTIVE,24-12-2024
+PRV0111,Narayana Health,HOSPITAL,Indore,Madhya Pradesh,India,ACTIVE,21-04-2024
+PRV0112,Apollo Hospitals,CANCER_CENTER,Indore,Gujarat,India,ACTIVE,28-02-2023
+PRV0113,Kokilaben Hospital,CANCER_CENTER,Pune,Tamil Nadu,India,ACTIVE,5/4/2024
+PRV0114,Tata Memorial Hospital,CANCER_CENTER,Ahmedabad,Maharashtra,India,ACTIVE,13-05-2024
+PRV0115,Narayana Health,CLINIC,Bengaluru,Gujarat,India,INACTIVE,9/6/2023
+PRV0116,Narayana Health,HOSPITAL,Delhi,Madhya Pradesh,India,ACTIVE,19-06-2024
+PRV0117,Fortis Healthcare,CANCER_CENTER,Indore,Delhi,India,ACTIVE,26-08-2024
+PRV0118,Manipal Hospitals,CANCER_CENTER,Pune,Madhya Pradesh,India,ACTIVE,15-12-2025
+PRV0119,Medanta,CANCER_CENTER,Delhi,Telangana,India,ACTIVE,23-03-2025
+PRV0120,Kokilaben Hospital,HOSPITAL,Chennai,Gujarat,India,ACTIVE,13-05-2023
+PRV0121,Max Healthcare,CANCER_CENTER,Mumbai,Karnataka,India,INACTIVE,20-06-2023
+PRV0122,AIIMS,CANCER_CENTER,Ahmedabad,Rajasthan,India,ACTIVE,19-08-2023
+PRV0123,Kokilaben Hospital,CLINIC,Jaipur,West Bengal,India,ACTIVE,19-12-2023
+PRV0124,Kokilaben Hospital,CLINIC,Hyderabad,Karnataka,India,ACTIVE,21-09-2025
+PRV0125,Medanta,CANCER_CENTER,Kolkata,Karnataka,India,ACTIVE,28-10-2024
+PRV0126,Kokilaben Hospital,CLINIC,Kolkata,Gujarat,India,ACTIVE,15-06-2023
+PRV0127,Fortis Healthcare,HOSPITAL,Pune,Maharashtra,India,INACTIVE,13-07-2025
+PRV0128,Tata Memorial Hospital,HOSPITAL,Mumbai,Madhya Pradesh,India,ACTIVE,12/1/2024
+PRV0129,Max Healthcare,CANCER_CENTER,Hyderabad,Gujarat,India,ACTIVE,2/11/2024
+PRV0130,Max Healthcare,CLINIC,Chennai,Rajasthan,India,ACTIVE,16-10-2024
+PRV0131,AIIMS,CANCER_CENTER,Chennai,West Bengal,India,ACTIVE,15-06-2024
+PRV0132,Tata Memorial Hospital,CANCER_CENTER,Indore,Delhi,India,ACTIVE,20-04-2024
+PRV0133,AIIMS,HOSPITAL,Hyderabad,Tamil Nadu,India,INACTIVE,30-07-2024
+PRV0134,Manipal Hospitals,HOSPITAL,Jaipur,Karnataka,India,ACTIVE,14-08-2024
+PRV0135,AIIMS,CANCER_CENTER,Mumbai,Delhi,India,ACTIVE,29-04-2024
+PRV0136,Medanta,CANCER_CENTER,Kolkata,Delhi,India,ACTIVE,5/9/2025
+PRV0137,,,,,India,ACTIVE,
+PRV0138,Apollo Hospitals,CANCER_CENTER,Bengaluru,Rajasthan,India,ACTIVE,9/11/2023
+PRV0139,Ruby Hall Clinic,HOSPITAL,Indore,Maharashtra,India,INACTIVE,30-08-2025
+PRV0140,Tata Memorial Hospital,CANCER_CENTER,,Madhya Pradesh,India,ACTIVE,19-04-2024
+PRV0141,Manipal Hospitals,CLINIC,Chennai,West Bengal,India,ACTIVE,21-12-2023
+PRV0142,AIIMS,CLINIC,Pune,Gujarat,India,ACTIVE,14-06-2023
+PRV0143,Tata Memorial Hospital,CANCER_CENTER,Indore,West Bengal,India,ACTIVE,14-02-2024
+PRV0144,Kokilaben Hospital,CLINIC,Chennai,West Bengal,India,ACTIVE,3/9/2025
+PRV0145,Max Healthcare,CANCER_CENTER,Kolkata,Tamil Nadu,India,INACTIVE,24-07-2024
+PRV0146,Kokilaben Hospital,HOSPITAL,Jaipur,Gujarat,India,ACTIVE,8/7/2025
+PRV0147,AIIMS,HOSPITAL,Pune,Madhya Pradesh,India,ACTIVE,19-06-2023
+PRV0148,Tata Memorial Hospital,HOSPITAL,Bengaluru,Madhya Pradesh,India,ACTIVE,9/7/2023
+PRV0149,Narayana Health,CANCER_CENTER,Ahmedabad,Maharashtra,India,ACTIVE,8/7/2025
+PRV0150,Kokilaben Hospital,CANCER_CENTER,Kolkata,Telangana,India,ACTIVE,7/2/2025
+PRV0151,Apollo Hospitals,CANCER_CENTER,Bengaluru,Rajasthan,India,INACTIVE,2/5/2024
+PRV0152,Max Healthcare,HOSPITAL,Kolkata,Rajasthan,India,ACTIVE,2/4/2025
+PRV0153,Apollo Hospitals,CANCER_CENTER,Mumbai,West Bengal,India,ACTIVE,21-05-2023
+PRV0154,Fortis Healthcare,HOSPITAL,Kolkata,Karnataka,India,ACTIVE,2/2/2025
+PRV0155,Tata Memorial Hospital,HOSPITAL,Pune,Karnataka,India,ACTIVE,6/6/2025
+PRV0156,Tata Memorial Hospital,CANCER_CENTER,Hyderabad,Karnataka,India,ACTIVE,2/4/2023
+PRV0157,Ruby Hall Clinic,CANCER_CENTER,Chennai,Tamil Nadu,India,INACTIVE,23-08-2025
+PRV0158,Apollo Hospitals,HOSPITAL,Jaipur,Karnataka,India,ACTIVE,8/11/2023
+PRV0159,Narayana Health,CANCER_CENTER,Pune,Tamil Nadu,India,ACTIVE,26-01-2025
+PRV0160,Narayana Health,CLINIC,Bengaluru,Telangana,India,ACTIVE,15-04-2023
+PRV0161,Manipal Hospitals,HOSPITAL,Delhi,West Bengal,India,ACTIVE,15-04-2025
+PRV0162,Apollo Hospitals,CANCER_CENTER,Hyderabad,Karnataka,India,ACTIVE,3/6/2024
+PRV0163,Tata Memorial Hospital,CLINIC,Bengaluru,Delhi,India,INACTIVE,10/4/2023
+PRV0164,Max Healthcare,CANCER_CENTER,Chennai,Telangana,India,ACTIVE,25-05-2024
+PRV0165,Tata Memorial Hospital,CLINIC,Delhi,Rajasthan,India,ACTIVE,6/9/2024
+PRV0166,Kokilaben Hospital,HOSPITAL,Mumbai,Gujarat,India,ACTIVE,24-04-2023
+PRV0167,Max Healthcare,CLINIC,Hyderabad,Gujarat,India,ACTIVE,28-07-2023
+PRV0168,Narayana Health,CLINIC,Indore,Karnataka,India,ACTIVE,13-07-2025
+PRV0169,AIIMS,CANCER_CENTER,Ahmedabad,Gujarat,India,INACTIVE,24-11-2024
+PRV0170,Fortis Healthcare,HOSPITAL,Kolkata,Gujarat,India,ACTIVE,8/2/2025
+PRV0171,Max Healthcare,HOSPITAL,Delhi,Rajasthan,India,ACTIVE,16-02-2025
+PRV0172,Medanta,CANCER_CENTER,Delhi,Telangana,India,ACTIVE,17-12-2023
+PRV0173,Tata Memorial Hospital,HOSPITAL,Pune,Karnataka,India,ACTIVE,28-12-2025
+PRV0174,Kokilaben Hospital,HOSPITAL,Pune,Rajasthan,India,ACTIVE,15-09-2023
+PRV0175,AIIMS,HOSPITAL,,,India,INACTIVE,
+PRV0176,Max Healthcare,HOSPITAL,Mumbai,Gujarat,India,ACTIVE,24-05-2023
+PRV0177,Narayana Health,CANCER_CENTER,Indore,Telangana,India,ACTIVE,22-08-2025
+PRV0178,AIIMS,HOSPITAL,Indore,Rajasthan,India,ACTIVE,11/3/2025
+PRV0179,Kokilaben Hospital,CLINIC,Ahmedabad,Madhya Pradesh,India,ACTIVE,5/2/2023
+PRV0180,Max Healthcare,CLINIC,Pune,Rajasthan,India,ACTIVE,20-03-2025
+PRV0181,Ruby Hall Clinic,CLINIC,Bengaluru,Maharashtra,India,INACTIVE,3/4/2024
+PRV0182,Narayana Health,HOSPITAL,Pune,Gujarat,India,ACTIVE,9/3/2025
+PRV0183,Fortis Healthcare,CLINIC,Chennai,West Bengal,India,ACTIVE,23-04-2024
+PRV0184,Apollo Hospitals,CLINIC,Bengaluru,Telangana,India,ACTIVE,9/11/2024
+PRV0185,Apollo Hospitals,HOSPITAL,Ahmedabad,West Bengal,India,ACTIVE,2/9/2025
+PRV0186,Manipal Hospitals,HOSPITAL,Mumbai,Delhi,India,ACTIVE,7/4/2025
+PRV0187,Medanta,CANCER_CENTER,Ahmedabad,Telangana,India,INACTIVE,22-03-2025
+PRV0188,AIIMS,CANCER_CENTER,Jaipur,Tamil Nadu,India,ACTIVE,19-06-2025
+PRV0189,Narayana Health,CLINIC,Hyderabad,Delhi,India,ACTIVE,20-06-2025
+PRV0190,Kokilaben Hospital,CLINIC,Chennai,Madhya Pradesh,India,ACTIVE,27-08-2023
+PRV0191,Kokilaben Hospital,HOSPITAL,Hyderabad,West Bengal,India,ACTIVE,3/4/2024
+PRV0192,Manipal Hospitals,HOSPITAL,Ahmedabad,Madhya Pradesh,India,ACTIVE,20-12-2024
+PRV0193,Medanta,HOSPITAL,Hyderabad,Karnataka,India,INACTIVE,29-10-2025
+PRV0194,Fortis Healthcare,HOSPITAL,Bengaluru,Maharashtra,India,ACTIVE,24-06-2024
+PRV0195,Medanta,HOSPITAL,Bengaluru,Gujarat,India,ACTIVE,16-06-2025
+PRV0196,Tata Memorial Hospital,HOSPITAL,Pune,Rajasthan,India,ACTIVE,21-04-2025
+PRV0197,Tata Memorial Hospital,CANCER_CENTER,Kolkata,Gujarat,India,ACTIVE,8/3/2025
+PRV0198,Max Healthcare,CANCER_CENTER,Ahmedabad,Karnataka,India,ACTIVE,18-05-2024
+PRV0199,Narayana Health,HOSPITAL,,Karnataka,India,INACTIVE,22-03-2025
+PRV0200,Medanta,CANCER_CENTER,Hyderabad,Rajasthan,India,ACTIVE,20-02-2023
+PRV0201,Medanta,HOSPITAL,Kolkata,Madhya Pradesh,India,ACTIVE,18-02-2023
+PRV0202,Kokilaben Hospital,CANCER_CENTER,Mumbai,Gujarat,India,ACTIVE,22-09-2023
+PRV0203,Max Healthcare,CANCER_CENTER,Indore,Madhya Pradesh,India,ACTIVE,2/7/2024
+PRV0204,Max Healthcare,CANCER_CENTER,Chennai,Telangana,India,ACTIVE,23-02-2023
+PRV0205,Kokilaben Hospital,HOSPITAL,Ahmedabad,Delhi,India,INACTIVE,2/3/2024
+PRV0206,Manipal Hospitals,CANCER_CENTER,Delhi,Karnataka,India,ACTIVE,5/2/2023
+PRV0207,Apollo Hospitals,CLINIC,Pune,Telangana,India,ACTIVE,1/4/2023
+PRV0208,Fortis Healthcare,HOSPITAL,Bengaluru,West Bengal,India,ACTIVE,27-09-2025
+PRV0209,Medanta,CLINIC,Indore,Maharashtra,India,ACTIVE,18-09-2023
+PRV0210,Max Healthcare,HOSPITAL,Delhi,Rajasthan,India,ACTIVE,19-12-2025
+PRV0211,Fortis Healthcare,CANCER_CENTER,,,India,INACTIVE,
+PRV0212,Fortis Healthcare,CANCER_CENTER,Hyderabad,West Bengal,India,ACTIVE,26-01-2025
+PRV0213,Medanta,CANCER_CENTER,Hyderabad,Rajasthan,India,ACTIVE,13-01-2025
+PRV0214,AIIMS,CLINIC,Mumbai,Delhi,India,ACTIVE,21-08-2025
+PRV0215,Ruby Hall Clinic,CLINIC,Indore,Delhi,India,ACTIVE,8/2/2023
+PRV0216,Narayana Health,HOSPITAL,Bengaluru,Madhya Pradesh,India,ACTIVE,18-12-2023
+PRV0217,AIIMS,HOSPITAL,Indore,Telangana,India,INACTIVE,9/3/2025
+PRV0218,Apollo Hospitals,HOSPITAL,Pune,Delhi,India,ACTIVE,17-07-2023
+PRV0219,Fortis Healthcare,CANCER_CENTER,Indore,West Bengal,India,ACTIVE,4/1/2025
+PRV0220,Fortis Healthcare,HOSPITAL,Chennai,Telangana,India,ACTIVE,2/8/2025
+PRV0221,Tata Memorial Hospital,CLINIC,Kolkata,Rajasthan,India,ACTIVE,25-05-2024
+PRV0222,Medanta,CLINIC,Chennai,Tamil Nadu,India,ACTIVE,24-05-2023
+PRV0223,Max Healthcare,HOSPITAL,Ahmedabad,West Bengal,India,INACTIVE,2/6/2025
+PRV0224,Fortis Healthcare,CANCER_CENTER,Pune,Rajasthan,India,ACTIVE,21-01-2025
+PRV0225,Narayana Health,CANCER_CENTER,Bengaluru,Telangana,India,ACTIVE,25-11-2024
+PRV0226,Narayana Health,HOSPITAL,Chennai,Delhi,India,ACTIVE,22-05-2023
+PRV0227,AIIMS,HOSPITAL,Mumbai,Tamil Nadu,India,ACTIVE,7/3/2024
+PRV0228,Apollo Hospitals,HOSPITAL,Bengaluru,Delhi,India,ACTIVE,3/12/2024
+PRV0229,Kokilaben Hospital,CANCER_CENTER,Chennai,Madhya Pradesh,India,INACTIVE,12/8/2024
+PRV0230,Tata Memorial Hospital,CLINIC,Delhi,West Bengal,India,ACTIVE,21-11-2023
+PRV0231,Manipal Hospitals,HOSPITAL,Kolkata,Gujarat,India,ACTIVE,29-05-2024
+PRV0232,Medanta,CANCER_CENTER,Mumbai,Madhya Pradesh,India,ACTIVE,22-11-2025
+PRV0233,Medanta,HOSPITAL,Chennai,Rajasthan,India,ACTIVE,3/3/2025
+PRV0234,AIIMS,CLINIC,Mumbai,Gujarat,India,ACTIVE,29-06-2024
+PRV0235,Fortis Healthcare,HOSPITAL,Pune,Maharashtra,India,INACTIVE,21-05-2025
+PRV0236,Ruby Hall Clinic,HOSPITAL,,,India,ACTIVE,
+PRV0237,Apollo Hospitals,CANCER_CENTER,Hyderabad,Telangana,India,ACTIVE,9/8/2024
+PRV0238,Fortis Healthcare,CLINIC,Ahmedabad,West Bengal,India,ACTIVE,17-04-2025
+PRV0239,Fortis Healthcare,HOSPITAL,Delhi,Karnataka,India,ACTIVE,7/3/2023
+PRV0240,AIIMS,HOSPITAL,Ahmedabad,Karnataka,India,ACTIVE,3/4/2023
+PRV0241,Max Healthcare,CANCER_CENTER,Mumbai,Tamil Nadu,India,INACTIVE,8/5/2023
+PRV0242,Fortis Healthcare,CLINIC,Bengaluru,Tamil Nadu,India,ACTIVE,6/12/2023
+PRV0243,Ruby Hall Clinic,CANCER_CENTER,Bengaluru,Tamil Nadu,India,ACTIVE,15-03-2024
+PRV0244,Max Healthcare,CANCER_CENTER,Hyderabad,Delhi,India,ACTIVE,29-01-2023
+PRV0245,Ruby Hall Clinic,CLINIC,Delhi,West Bengal,India,ACTIVE,25-10-2023
+PRV0246,Manipal Hospitals,CANCER_CENTER,Pune,Madhya Pradesh,India,ACTIVE,12/5/2025
+PRV0247,Manipal Hospitals,HOSPITAL,Bengaluru,Telangana,India,INACTIVE,12/7/2024
+PRV0248,Fortis Healthcare,CANCER_CENTER,Hyderabad,Madhya Pradesh,India,ACTIVE,16-06-2023
+PRV0249,Fortis Healthcare,CLINIC,Mumbai,Delhi,India,ACTIVE,12/2/2024
+PRV0250,Tata Memorial Hospital,HOSPITAL,Pune,Delhi,India,ACTIVE,14-03-2024
+PRV0251,Tata Memorial Hospital,CLINIC,Bengaluru,Karnataka,India,ACTIVE,18-03-2024
+PRV0252,Ruby Hall Clinic,CANCER_CENTER,Pune,Tamil Nadu,India,ACTIVE,21-05-2025
+PRV0253,Ruby Hall Clinic,CANCER_CENTER,Pune,Delhi,India,INACTIVE,21-03-2025
+PRV0254,Ruby Hall Clinic,CANCER_CENTER,Kolkata,Gujarat,India,ACTIVE,23-12-2025
+PRV0255,Tata Memorial Hospital,CLINIC,Jaipur,Gujarat,India,ACTIVE,25-03-2023
+PRV0256,Narayana Health,HOSPITAL,Bengaluru,Gujarat,India,ACTIVE,24-02-2023
+PRV0257,Ruby Hall Clinic,HOSPITAL,Mumbai,Rajasthan,India,ACTIVE,16-10-2023
+PRV0258,Narayana Health,HOSPITAL,Bengaluru,Delhi,India,ACTIVE,28-07-2023
+PRV0259,Max Healthcare,CANCER_CENTER,Delhi,Delhi,India,INACTIVE,5/8/2024
+PRV0260,Manipal Hospitals,CANCER_CENTER,Chennai,Tamil Nadu,India,ACTIVE,23-02-2023
+PRV0261,AIIMS,CLINIC,Bengaluru,Telangana,India,ACTIVE,25-01-2025
+PRV0262,Medanta,CANCER_CENTER,Hyderabad,Delhi,India,ACTIVE,7/3/2025
+PRV0263,Narayana Health,CANCER_CENTER,Mumbai,Maharashtra,India,ACTIVE,12/11/2024
+PRV0264,Max Healthcare,CANCER_CENTER,Indore,Karnataka,India,ACTIVE,30-05-2024
+PRV0265,Medanta,CANCER_CENTER,Bengaluru,Telangana,India,INACTIVE,25-12-2025
+PRV0266,Narayana Health,HOSPITAL,Chennai,Maharashtra,India,ACTIVE,15-04-2023
+PRV0267,AIIMS,CANCER_CENTER,Kolkata,Karnataka,India,ACTIVE,20-07-2023
+PRV0268,Ruby Hall Clinic,CLINIC,Chennai,Gujarat,India,ACTIVE,10/7/2025
+PRV0269,AIIMS,HOSPITAL,Hyderabad,West Bengal,India,ACTIVE,14-04-2023
+PRV0270,Manipal Hospitals,CANCER_CENTER,Pune,Madhya Pradesh,India,ACTIVE,11/7/2025
+PRV0271,AIIMS,HOSPITAL,Chennai,Rajasthan,India,INACTIVE,12/8/2023
+PRV0272,Tata Memorial Hospital,CLINIC,Hyderabad,Tamil Nadu,India,ACTIVE,17-08-2025
+PRV0273,AIIMS,HOSPITAL,Mumbai,West Bengal,India,ACTIVE,15-08-2023
+PRV0274,Medanta,HOSPITAL,Ahmedabad,Karnataka,India,ACTIVE,15-01-2023
+PRV0275,Max Healthcare,CLINIC,Kolkata,Delhi,India,ACTIVE,25-11-2024
+PRV0276,Manipal Hospitals,CLINIC,Hyderabad,Maharashtra,India,ACTIVE,15-02-2024
+PRV0277,Kokilaben Hospital,CANCER_CENTER,Jaipur,Madhya Pradesh,India,INACTIVE,24-05-2024
+PRV0278,AIIMS,CLINIC,Pune,Rajasthan,India,ACTIVE,8/11/2023
+PRV0279,AIIMS,CLINIC,Mumbai,Delhi,India,ACTIVE,24-11-2024
+PRV0280,Narayana Health,HOSPITAL,Hyderabad,Madhya Pradesh,India,ACTIVE,18-05-2025
+PRV0281,,,,,India,ACTIVE,
+PRV0282,Tata Memorial Hospital,CANCER_CENTER,Mumbai,Karnataka,India,ACTIVE,22-08-2024
+PRV0283,Apollo Hospitals,CANCER_CENTER,Indore,Karnataka,India,INACTIVE,11/3/2023
+PRV0284,AIIMS,CANCER_CENTER,Chennai,Gujarat,India,ACTIVE,1/4/2025
+PRV0285,Tata Memorial Hospital,HOSPITAL,Pune,Rajasthan,India,ACTIVE,9/4/2023
+PRV0286,Ruby Hall Clinic,CANCER_CENTER,Bengaluru,Maharashtra,India,ACTIVE,1/7/2023
+PRV0287,Kokilaben Hospital,CLINIC,Hyderabad,Telangana,India,ACTIVE,12/2/2023
+PRV0288,Narayana Health,HOSPITAL,Mumbai,Karnataka,India,ACTIVE,26-01-2023
+PRV0289,Max Healthcare,CANCER_CENTER,Delhi,Telangana,India,INACTIVE,31-08-2023
+PRV0290,Ruby Hall Clinic,HOSPITAL,Jaipur,Madhya Pradesh,India,ACTIVE,10/8/2023
+PRV0291,Narayana Health,HOSPITAL,Kolkata,Karnataka,India,ACTIVE,8/10/2025
+PRV0292,Apollo Hospitals,CANCER_CENTER,Mumbai,Tamil Nadu,India,ACTIVE,4/4/2024
+PRV0293,Medanta,CLINIC,Hyderabad,Maharashtra,India,ACTIVE,10/3/2023
+PRV0294,Max Healthcare,CLINIC,Ahmedabad,Gujarat,India,ACTIVE,22-12-2025
+PRV0295,Kokilaben Hospital,CANCER_CENTER,Hyderabad,Maharashtra,India,INACTIVE,2/4/2024
+PRV0296,Manipal Hospitals,CLINIC,Hyderabad,West Bengal,India,ACTIVE,26-09-2025
+PRV0297,Apollo Hospitals,CLINIC,Chennai,Gujarat,India,ACTIVE,25-06-2024
+PRV0298,AIIMS,CANCER_CENTER,Mumbai,Gujarat,India,ACTIVE,2/3/2023
+PRV0299,Medanta,HOSPITAL,Hyderabad,Madhya Pradesh,India,ACTIVE,16-09-2023
+PRV0300,Fortis Healthcare,HOSPITAL,Delhi,Delhi,India,ACTIVE,10/5/2023
+PRV0301,Narayana Health,CANCER_CENTER,Hyderabad,Madhya Pradesh,India,INACTIVE,11/6/2024
+PRV0302,Max Healthcare,CLINIC,Jaipur,Tamil Nadu,India,ACTIVE,25-04-2025
+PRV0303,Tata Memorial Hospital,HOSPITAL,Kolkata,Karnataka,India,ACTIVE,21-04-2025
+PRV0304,Fortis Healthcare,CLINIC,Hyderabad,Tamil Nadu,India,ACTIVE,2/6/2024
+PRV0305,Fortis Healthcare,HOSPITAL,Hyderabad,Telangana,India,ACTIVE,28-02-2023
+PRV0306,Max Healthcare,CLINIC,Mumbai,West Bengal,India,ACTIVE,30-08-2023
+PRV0307,Ruby Hall Clinic,HOSPITAL,Jaipur,Gujarat,India,INACTIVE,5/9/2024
+PRV0308,Kokilaben Hospital,CLINIC,Jaipur,West Bengal,India,ACTIVE,9/3/2024
+PRV0309,Apollo Hospitals,HOSPITAL,Hyderabad,Maharashtra,India,ACTIVE,8/9/2025
+PRV0310,Manipal Hospitals,CLINIC,Delhi,Madhya Pradesh,India,ACTIVE,7/4/2024
+PRV0311,AIIMS,CLINIC,Ahmedabad,Gujarat,India,ACTIVE,28-05-2025
+PRV0312,Manipal Hospitals,CLINIC,Delhi,West Bengal,India,ACTIVE,3/1/2024
+PRV0313,Tata Memorial Hospital,HOSPITAL,Mumbai,West Bengal,India,INACTIVE,29-03-2025
+PRV0314,Narayana Health,CLINIC,Pune,West Bengal,India,ACTIVE,9/11/2024
+PRV0315,Fortis Healthcare,CLINIC,Delhi,Gujarat,India,ACTIVE,16-04-2024
+PRV0316,Max Healthcare,HOSPITAL,Ahmedabad,Gujarat,India,ACTIVE,11/8/2023
+PRV0317,Ruby Hall Clinic,CANCER_CENTER,Kolkata,Maharashtra,India,ACTIVE,16-03-2023
+PRV0318,Medanta,CLINIC,Indore,Karnataka,India,ACTIVE,14-01-2024
+PRV0319,Kokilaben Hospital,HOSPITAL,Bengaluru,Maharashtra,India,INACTIVE,3/2/2025
+PRV0320,,,,,India,ACTIVE,
+PRV0321,Fortis Healthcare,HOSPITAL,Pune,Madhya Pradesh,India,ACTIVE,27-11-2024
+PRV0322,Tata Memorial Hospital,HOSPITAL,Bengaluru,Madhya Pradesh,India,ACTIVE,6/11/2024
+PRV0323,Max Healthcare,HOSPITAL,Jaipur,Telangana,India,ACTIVE,1/9/2023
+PRV0324,Ruby Hall Clinic,CANCER_CENTER,Mumbai,Telangana,India,ACTIVE,18-10-2023
+PRV0325,Medanta,HOSPITAL,Mumbai,Rajasthan,India,INACTIVE,18-04-2024
+PRV0326,Tata Memorial Hospital,HOSPITAL,Indore,West Bengal,India,ACTIVE,7/9/2023
+PRV0327,Manipal Hospitals,HOSPITAL,Kolkata,Maharashtra,India,ACTIVE,27-04-2023
+PRV0328,Apollo Hospitals,CANCER_CENTER,Ahmedabad,Telangana,India,ACTIVE,21-09-2024
+PRV0329,AIIMS,CLINIC,Bengaluru,Telangana,India,ACTIVE,16-08-2025
+PRV0330,Narayana Health,CANCER_CENTER,Mumbai,Maharashtra,India,ACTIVE,11/4/2025
+PRV0331,Apollo Hospitals,CLINIC,Kolkata,Karnataka,India,INACTIVE,17-11-2023
+PRV0332,Medanta,CANCER_CENTER,Jaipur,Rajasthan,India,ACTIVE,16-07-2023
+PRV0333,Tata Memorial Hospital,CLINIC,Indore,Karnataka,India,ACTIVE,4/6/2025
+PRV0334,Tata Memorial Hospital,CANCER_CENTER,Bengaluru,Gujarat,India,ACTIVE,18-09-2025
+PRV0335,Max Healthcare,CLINIC,Ahmedabad,Rajasthan,India,ACTIVE,3/12/2024
+PRV0336,Tata Memorial Hospital,CANCER_CENTER,Pune,Gujarat,India,ACTIVE,3/5/2024
+PRV0337,Max Healthcare,HOSPITAL,Hyderabad,West Bengal,India,INACTIVE,10/11/2024
+PRV0338,Apollo Hospitals,HOSPITAL,Indore,West Bengal,India,ACTIVE,8/5/2025
+PRV0339,Kokilaben Hospital,HOSPITAL,Jaipur,Maharashtra,India,ACTIVE,13-06-2023
+PRV0340,Apollo Hospitals,CLINIC,Ahmedabad,Gujarat,India,ACTIVE,13-02-2025
+PRV0341,Kokilaben Hospital,CLINIC,Jaipur,Telangana,India,ACTIVE,8/8/2023
+PRV0342,Narayana Health,CLINIC,Bengaluru,Madhya Pradesh,India,ACTIVE,18-03-2023
+PRV0343,Apollo Hospitals,HOSPITAL,Indore,Madhya Pradesh,India,INACTIVE,19-05-2023
+PRV0344,AIIMS,CANCER_CENTER,Bengaluru,Delhi,India,ACTIVE,2/3/2025
+PRV0345,Narayana Health,CLINIC,Kolkata,West Bengal,India,ACTIVE,24-06-2023
+PRV0346,Medanta,HOSPITAL,Bengaluru,Maharashtra,India,ACTIVE,9/2/2023
+PRV0347,Apollo Hospitals,HOSPITAL,,Gujarat,India,ACTIVE,24-01-2024
+PRV0348,Apollo Hospitals,CANCER_CENTER,Pune,Tamil Nadu,India,ACTIVE,8/8/2024
+PRV0349,Ruby Hall Clinic,HOSPITAL,Delhi,West Bengal,India,INACTIVE,30-04-2024
+PRV0350,Fortis Healthcare,CLINIC,Hyderabad,West Bengal,India,ACTIVE,18-10-2023
+PRV0351,Fortis Healthcare,CANCER_CENTER,Pune,West Bengal,India,ACTIVE,16-07-2023
+PRV0352,Apollo Hospitals,CLINIC,Jaipur,Telangana,India,ACTIVE,2/4/2025
+PRV0353,Medanta,HOSPITAL,Delhi,Rajasthan,India,ACTIVE,2/5/2024
+PRV0354,Tata Memorial Hospital,HOSPITAL,Jaipur,Rajasthan,India,ACTIVE,7/6/2025
+PRV0355,Tata Memorial Hospital,HOSPITAL,Jaipur,Gujarat,India,INACTIVE,12/12/2023
+PRV0356,Fortis Healthcare,CLINIC,Jaipur,Telangana,India,ACTIVE,13-02-2025
+PRV0357,Fortis Healthcare,CLINIC,Bengaluru,Tamil Nadu,India,ACTIVE,21-03-2024
+PRV0358,Apollo Hospitals,HOSPITAL,Hyderabad,Rajasthan,India,ACTIVE,15-09-2023
+PRV0359,Manipal Hospitals,HOSPITAL,Bengaluru,Rajasthan,India,ACTIVE,7/2/2025
+PRV0360,Narayana Health,CLINIC,Indore,Delhi,India,ACTIVE,25-08-2023
+PRV0361,Kokilaben Hospital,HOSPITAL,Chennai,West Bengal,India,INACTIVE,18-11-2023
+PRV0362,Medanta,HOSPITAL,Indore,Rajasthan,India,ACTIVE,2/3/2024
+PRV0363,Max Healthcare,HOSPITAL,Indore,Rajasthan,India,ACTIVE,9/2/2025
+PRV0364,Narayana Health,CLINIC,Indore,Gujarat,India,ACTIVE,4/5/2024
+PRV0365,Kokilaben Hospital,CANCER_CENTER,Kolkata,Gujarat,India,ACTIVE,31-10-2023
+PRV0366,Kokilaben Hospital,CANCER_CENTER,Mumbai,Karnataka,India,ACTIVE,3/6/2024
+PRV0367,Ruby Hall Clinic,HOSPITAL,Hyderabad,West Bengal,India,INACTIVE,17-07-2023
+PRV0368,Ruby Hall Clinic,HOSPITAL,Jaipur,Gujarat,India,ACTIVE,26-04-2023
+PRV0369,Manipal Hospitals,CANCER_CENTER,Mumbai,Karnataka,India,ACTIVE,8/9/2023
+PRV0370,Tata Memorial Hospital,HOSPITAL,Pune,Gujarat,India,ACTIVE,4/3/2023
+PRV0371,Manipal Hospitals,CLINIC,,Madhya Pradesh,India,ACTIVE,6/9/2023
+PRV0372,AIIMS,CLINIC,,,India,ACTIVE,
+PRV0373,Manipal Hospitals,HOSPITAL,Pune,Rajasthan,India,INACTIVE,1/6/2023
+PRV0374,AIIMS,CANCER_CENTER,Bengaluru,Tamil Nadu,India,ACTIVE,6/2/2023
+PRV0375,Ruby Hall Clinic,CLINIC,Indore,Karnataka,India,ACTIVE,23-08-2024
+PRV0376,Narayana Health,HOSPITAL,Bengaluru,Gujarat,India,ACTIVE,2/8/2025
+PRV0377,Kokilaben Hospital,CANCER_CENTER,Jaipur,Tamil Nadu,India,ACTIVE,15-11-2023
+PRV0378,Ruby Hall Clinic,HOSPITAL,Pune,Rajasthan,India,ACTIVE,10/5/2025
+PRV0379,Manipal Hospitals,HOSPITAL,Chennai,Maharashtra,India,INACTIVE,12/9/2024
+PRV0380,AIIMS,CLINIC,Hyderabad,Maharashtra,India,ACTIVE,8/5/2025
+PRV0381,AIIMS,CANCER_CENTER,Kolkata,Maharashtra,India,ACTIVE,21-02-2023
+PRV0382,Apollo Hospitals,CANCER_CENTER,Kolkata,Gujarat,India,ACTIVE,23-12-2024
+PRV0383,Narayana Health,CLINIC,Jaipur,Telangana,India,ACTIVE,21-03-2023
+PRV0384,Medanta,HOSPITAL,Chennai,Maharashtra,India,ACTIVE,10/6/2025
+PRV0385,Max Healthcare,CLINIC,Kolkata,Gujarat,India,INACTIVE,5/1/2025
+PRV0386,Apollo Hospitals,HOSPITAL,Indore,Delhi,India,ACTIVE,25-04-2025
+PRV0387,Tata Memorial Hospital,CLINIC,Hyderabad,West Bengal,India,ACTIVE,18-07-2023
+PRV0388,AIIMS,HOSPITAL,Delhi,Karnataka,India,ACTIVE,9/10/2025
+PRV0389,Narayana Health,CANCER_CENTER,Indore,Madhya Pradesh,India,ACTIVE,9/9/2024
+PRV0390,Kokilaben Hospital,CLINIC,Mumbai,Karnataka,India,ACTIVE,16-06-2024
+PRV0391,Tata Memorial Hospital,CLINIC,Delhi,West Bengal,India,INACTIVE,7/7/2025
+PRV0392,Tata Memorial Hospital,CLINIC,Mumbai,Rajasthan,India,ACTIVE,11/4/2024
+PRV0393,Apollo Hospitals,CANCER_CENTER,Delhi,Rajasthan,India,ACTIVE,4/12/2025
+PRV0394,AIIMS,CLINIC,Chennai,Tamil Nadu,India,ACTIVE,14-10-2025
+PRV0395,Medanta,CLINIC,Delhi,Rajasthan,India,ACTIVE,24-08-2023
+PRV0396,Apollo Hospitals,CANCER_CENTER,Chennai,Maharashtra,India,ACTIVE,18-06-2023
+PRV0397,Fortis Healthcare,CANCER_CENTER,Mumbai,Maharashtra,India,INACTIVE,13-04-2024
+PRV0398,Kokilaben Hospital,CLINIC,Jaipur,Karnataka,India,ACTIVE,22-02-2025
+PRV0399,Ruby Hall Clinic,CANCER_CENTER,Chennai,Gujarat,India,ACTIVE,20-10-2024
+PRV0400,Fortis Healthcare,CLINIC,Ahmedabad,Gujarat,India,ACTIVE,6/7/2023
+PRV0401,Kokilaben Hospital,HOSPITAL,Hyderabad,Maharashtra,India,ACTIVE,25-10-2024
+PRV0402,AIIMS,CANCER_CENTER,Indore,West Bengal,India,ACTIVE,4/7/2025
+PRV0403,Max Healthcare,CLINIC,Ahmedabad,Rajasthan,India,INACTIVE,22-12-2023
+PRV0404,Ruby Hall Clinic,HOSPITAL,Hyderabad,Rajasthan,India,ACTIVE,17-11-2025
+PRV0405,Tata Memorial Hospital,HOSPITAL,Indore,Telangana,India,ACTIVE,17-08-2025
+PRV0406,Narayana Health,CANCER_CENTER,Kolkata,Tamil Nadu,India,ACTIVE,11/3/2025
+PRV0407,Ruby Hall Clinic,HOSPITAL,Delhi,West Bengal,India,ACTIVE,26-04-2025
+PRV0408,Kokilaben Hospital,HOSPITAL,Pune,Delhi,India,ACTIVE,10/12/2025
+PRV0409,Kokilaben Hospital,HOSPITAL,Chennai,Gujarat,India,INACTIVE,25-02-2023
+PRV0410,Medanta,HOSPITAL,Kolkata,Tamil Nadu,India,ACTIVE,5/6/2024
+PRV0411,Manipal Hospitals,CANCER_CENTER,Bengaluru,Rajasthan,India,ACTIVE,31-03-2025
+PRV0412,,,,,India,ACTIVE,
+PRV0413,Kokilaben Hospital,HOSPITAL,Bengaluru,Madhya Pradesh,India,ACTIVE,25-10-2024
+PRV0414,Tata Memorial Hospital,HOSPITAL,Delhi,Delhi,India,ACTIVE,22-07-2024
+PRV0415,Kokilaben Hospital,HOSPITAL,Mumbai,Telangana,India,INACTIVE,3/12/2024
+PRV0416,Medanta,CANCER_CENTER,Delhi,Tamil Nadu,India,ACTIVE,8/2/2023
+PRV0417,Apollo Hospitals,HOSPITAL,Chennai,Maharashtra,India,ACTIVE,2/12/2024
+PRV0418,AIIMS,CANCER_CENTER,Bengaluru,Delhi,India,ACTIVE,28-11-2024
+PRV0419,AIIMS,HOSPITAL,Jaipur,Maharashtra,India,ACTIVE,17-10-2023
+PRV0420,Max Healthcare,HOSPITAL,Delhi,Delhi,India,ACTIVE,14-09-2024
+PRV0421,Ruby Hall Clinic,CANCER_CENTER,Indore,Delhi,India,INACTIVE,29-08-2023
+PRV0422,Fortis Healthcare,HOSPITAL,Bengaluru,Madhya Pradesh,India,ACTIVE,15-10-2025
+PRV0423,Tata Memorial Hospital,CANCER_CENTER,Kolkata,Karnataka,India,ACTIVE,13-07-2025
+PRV0424,AIIMS,CANCER_CENTER,Delhi,West Bengal,India,ACTIVE,26-02-2025
+PRV0425,Apollo Hospitals,CLINIC,Bengaluru,Rajasthan,India,ACTIVE,26-04-2023
+PRV0426,AIIMS,CANCER_CENTER,Kolkata,Tamil Nadu,India,ACTIVE,11/3/2023
+PRV0427,Tata Memorial Hospital,CLINIC,Chennai,Delhi,India,INACTIVE,13-06-2024
+PRV0428,Fortis Healthcare,CLINIC,Bengaluru,Telangana,India,ACTIVE,18-01-2023
+PRV0429,Ruby Hall Clinic,CLINIC,Kolkata,Tamil Nadu,India,ACTIVE,19-12-2023
+PRV0430,Tata Memorial Hospital,CANCER_CENTER,Hyderabad,Rajasthan,India,ACTIVE,18-07-2025
+PRV0431,Fortis Healthcare,HOSPITAL,Kolkata,Delhi,India,ACTIVE,26-11-2024
+PRV0432,Medanta,CLINIC,Pune,Karnataka,India,ACTIVE,2/6/2023
+PRV0433,Fortis Healthcare,CANCER_CENTER,Hyderabad,Karnataka,India,INACTIVE,25-02-2025
+PRV0434,Ruby Hall Clinic,HOSPITAL,Mumbai,Delhi,India,ACTIVE,17-12-2023
+PRV0435,Kokilaben Hospital,CANCER_CENTER,Jaipur,Gujarat,India,ACTIVE,16-04-2023
+PRV0436,Manipal Hospitals,CANCER_CENTER,Indore,Madhya Pradesh,India,ACTIVE,22-03-2025
+PRV0437,AIIMS,HOSPITAL,Mumbai,Gujarat,India,ACTIVE,17-12-2023
+PRV0438,Max Healthcare,CANCER_CENTER,Bengaluru,Madhya Pradesh,India,ACTIVE,22-10-2025
+PRV0439,Apollo Hospitals,CANCER_CENTER,Bengaluru,Maharashtra,India,INACTIVE,25-09-2023
+PRV0440,Apollo Hospitals,CANCER_CENTER,Bengaluru,Delhi,India,ACTIVE,30-11-2023
+PRV0441,Fortis Healthcare,HOSPITAL,Delhi,Madhya Pradesh,India,ACTIVE,16-01-2024
+PRV0442,Medanta,CLINIC,Mumbai,West Bengal,India,ACTIVE,4/9/2023
+PRV0443,Ruby Hall Clinic,CLINIC,Chennai,Rajasthan,India,ACTIVE,1/5/2024
+PRV0444,Tata Memorial Hospital,CANCER_CENTER,Kolkata,Tamil Nadu,India,ACTIVE,10/9/2023
+PRV0445,Max Healthcare,HOSPITAL,Ahmedabad,Karnataka,India,INACTIVE,24-08-2023
+PRV0446,Tata Memorial Hospital,CANCER_CENTER,Hyderabad,Madhya Pradesh,India,ACTIVE,27-08-2024
+PRV0447,Kokilaben Hospital,HOSPITAL,Chennai,Tamil Nadu,India,ACTIVE,21-01-2024
+PRV0448,Narayana Health,HOSPITAL,Delhi,Telangana,India,ACTIVE,24-04-2024
+PRV0449,Max Healthcare,HOSPITAL,Delhi,Telangana,India,ACTIVE,12/8/2024
+PRV0450,Medanta,HOSPITAL,Pune,West Bengal,India,ACTIVE,22-01-2025
+PRV0451,Medanta,CLINIC,Bengaluru,Gujarat,India,INACTIVE,5/9/2023
+PRV0452,Ruby Hall Clinic,HOSPITAL,Mumbai,Tamil Nadu,India,ACTIVE,26-07-2024
+PRV0453,Fortis Healthcare,HOSPITAL,Ahmedabad,Gujarat,India,ACTIVE,4/8/2023
+PRV0454,Ruby Hall Clinic,HOSPITAL,Hyderabad,Telangana,India,ACTIVE,26-06-2025
+PRV0455,Tata Memorial Hospital,HOSPITAL,Delhi,Rajasthan,India,ACTIVE,6/1/2023
+PRV0456,AIIMS,CANCER_CENTER,Ahmedabad,Telangana,India,ACTIVE,26-12-2023
+PRV0457,Max Healthcare,CLINIC,Kolkata,Telangana,India,INACTIVE,24-01-2023
+PRV0458,Fortis Healthcare,HOSPITAL,Hyderabad,Rajasthan,India,ACTIVE,11/3/2024
+PRV0459,Kokilaben Hospital,CANCER_CENTER,Hyderabad,Telangana,India,ACTIVE,23-05-2023
+PRV0460,Medanta,HOSPITAL,Pune,Maharashtra,India,ACTIVE,10/8/2024
+PRV0461,Fortis Healthcare,CLINIC,Chennai,Tamil Nadu,India,ACTIVE,12/2/2024
+PRV0462,Fortis Healthcare,HOSPITAL,Kolkata,Maharashtra,India,ACTIVE,1/6/2024
+PRV0463,Max Healthcare,CLINIC,Delhi,Rajasthan,India,INACTIVE,2/5/2024
+PRV0464,Manipal Hospitals,CLINIC,Ahmedabad,Rajasthan,India,ACTIVE,18-10-2024
+PRV0465,Medanta,CLINIC,Chennai,Maharashtra,India,ACTIVE,19-01-2025
+PRV0466,Apollo Hospitals,HOSPITAL,Hyderabad,Telangana,India,ACTIVE,15-11-2024
+PRV0467,Apollo Hospitals,HOSPITAL,Indore,Rajasthan,India,ACTIVE,27-05-2024
+PRV0468,Narayana Health,CANCER_CENTER,Ahmedabad,Madhya Pradesh,India,ACTIVE,21-09-2025
+PRV0469,Kokilaben Hospital,HOSPITAL,Jaipur,Madhya Pradesh,India,INACTIVE,18-12-2025
+PRV0470,AIIMS,HOSPITAL,Mumbai,Madhya Pradesh,India,ACTIVE,30-08-2024
+PRV0471,Kokilaben Hospital,CLINIC,Pune,Madhya Pradesh,India,ACTIVE,5/2/2024
+PRV0472,Narayana Health,HOSPITAL,Mumbai,Karnataka,India,ACTIVE,18-12-2024
+PRV0473,Tata Memorial Hospital,HOSPITAL,Pune,Maharashtra,India,ACTIVE,3/2/2025
+PRV0474,AIIMS,HOSPITAL,Hyderabad,Tamil Nadu,India,ACTIVE,31-10-2024
+PRV0475,Ruby Hall Clinic,HOSPITAL,Mumbai,Madhya Pradesh,India,INACTIVE,28-06-2025
+PRV0476,Max Healthcare,CLINIC,Delhi,Karnataka,India,ACTIVE,27-01-2025
+PRV0477,Tata Memorial Hospital,CANCER_CENTER,Kolkata,Delhi,India,ACTIVE,1/5/2024
+PRV0478,AIIMS,CLINIC,Jaipur,Karnataka,India,ACTIVE,5/9/2024
+PRV0479,Fortis Healthcare,HOSPITAL,Delhi,Delhi,India,ACTIVE,23-04-2023
+PRV0480,Kokilaben Hospital,CLINIC,Jaipur,Rajasthan,India,ACTIVE,7/5/2024
+PRV0481,Tata Memorial Hospital,HOSPITAL,Delhi,Madhya Pradesh,India,INACTIVE,13-06-2025
+PRV0482,Medanta,HOSPITAL,Ahmedabad,Telangana,India,ACTIVE,26-01-2023
+PRV0483,Fortis Healthcare,HOSPITAL,Mumbai,Telangana,India,ACTIVE,26-05-2025
+PRV0484,Kokilaben Hospital,CLINIC,Jaipur,Maharashtra,India,ACTIVE,26-08-2023
+PRV0485,Fortis Healthcare,CANCER_CENTER,Kolkata,Karnataka,India,ACTIVE,16-05-2025
+PRV0486,Apollo Hospitals,HOSPITAL,Chennai,Maharashtra,India,ACTIVE,14-04-2025
+PRV0487,Manipal Hospitals,CANCER_CENTER,Indore,Delhi,India,INACTIVE,5/9/2023
+PRV0488,Manipal Hospitals,CLINIC,Mumbai,Tamil Nadu,India,ACTIVE,29-11-2024
+PRV0489,Tata Memorial Hospital,CANCER_CENTER,Ahmedabad,Telangana,India,ACTIVE,14-08-2025
+PRV0490,Max Healthcare,CLINIC,Kolkata,Gujarat,India,ACTIVE,22-04-2025
+PRV0491,Ruby Hall Clinic,HOSPITAL,Jaipur,Telangana,India,ACTIVE,6/4/2024
+PRV0492,AIIMS,CLINIC,Chennai,Maharashtra,India,ACTIVE,7/3/2023
+PRV0493,Medanta,CLINIC,Hyderabad,Telangana,India,INACTIVE,7/7/2025
+PRV0494,Fortis Healthcare,CANCER_CENTER,Ahmedabad,Maharashtra,India,ACTIVE,25-04-2023
+PRV0495,Ruby Hall Clinic,HOSPITAL,Jaipur,Maharashtra,India,ACTIVE,13-08-2025
+PRV0496,Tata Memorial Hospital,CLINIC,Indore,Telangana,India,ACTIVE,2/5/2025
+PRV0497,Max Healthcare,HOSPITAL,Kolkata,Karnataka,India,ACTIVE,30-03-2025
+PRV0498,Manipal Hospitals,CLINIC,Ahmedabad,Telangana,India,ACTIVE,24-11-2024
+PRV0499,Max Healthcare,CLINIC,Indore,Maharashtra,India,INACTIVE,4/12/2024
+PRV0500,Medanta,CLINIC,,Karnataka,India,ACTIVE,15-08-2025
+PRV0501,Kokilaben Hospital,CLINIC,Bengaluru,Madhya Pradesh,India,ACTIVE,22-12-2025
+PRV0502,AIIMS,CLINIC,Delhi,Maharashtra,India,ACTIVE,27-11-2024
+PRV0503,Ruby Hall Clinic,CANCER_CENTER,Mumbai,Karnataka,India,ACTIVE,3/1/2023
+PRV0504,Manipal Hospitals,HOSPITAL,Kolkata,Rajasthan,India,ACTIVE,13-11-2023
+PRV0505,Kokilaben Hospital,HOSPITAL,Kolkata,Delhi,India,INACTIVE,25-02-2025
+PRV0506,Apollo Hospitals,CLINIC,Chennai,Madhya Pradesh,India,ACTIVE,18-09-2025
+PRV0507,AIIMS,CLINIC,Jaipur,Maharashtra,India,ACTIVE,20-07-2023
+PRV0508,Max Healthcare,HOSPITAL,Indore,Karnataka,India,ACTIVE,7/1/2024
+PRV0509,Tata Memorial Hospital,HOSPITAL,Hyderabad,Telangana,India,ACTIVE,31-07-2025
+PRV0510,Tata Memorial Hospital,HOSPITAL,Jaipur,Karnataka,India,ACTIVE,19-01-2025
+PRV0511,Manipal Hospitals,CLINIC,Indore,Maharashtra,India,INACTIVE,6/2/2025
+PRV0512,Ruby Hall Clinic,CLINIC,Jaipur,Rajasthan,India,ACTIVE,27-01-2023
+PRV0513,Narayana Health,CANCER_CENTER,Delhi,West Bengal,India,ACTIVE,18-04-2023
+PRV0514,,,,,India,ACTIVE,
+PRV0515,Medanta,CLINIC,Bengaluru,Delhi,India,ACTIVE,5/12/2024
+PRV0516,Manipal Hospitals,CLINIC,Mumbai,Gujarat,India,ACTIVE,2/6/2023
+PRV0517,Apollo Hospitals,CLINIC,Pune,Rajasthan,India,INACTIVE,29-12-2024
+PRV0518,Apollo Hospitals,HOSPITAL,Kolkata,Madhya Pradesh,India,ACTIVE,27-04-2024
+PRV0519,Kokilaben Hospital,CLINIC,Ahmedabad,Karnataka,India,ACTIVE,19-09-2023
+PRV0520,Tata Memorial Hospital,CANCER_CENTER,Indore,Delhi,India,ACTIVE,14-01-2023
+PRV0521,Narayana Health,HOSPITAL,Kolkata,Madhya Pradesh,India,ACTIVE,18-07-2023
+PRV0522,,,,,India,ACTIVE,
+PRV0523,Narayana Health,HOSPITAL,Hyderabad,Madhya Pradesh,India,INACTIVE,31-12-2025
+PRV0524,Narayana Health,HOSPITAL,Jaipur,Karnataka,India,ACTIVE,1/9/2025
+PRV0525,AIIMS,CANCER_CENTER,Kolkata,Madhya Pradesh,India,ACTIVE,21-12-2024
+PRV0526,Tata Memorial Hospital,CANCER_CENTER,Bengaluru,Rajasthan,India,ACTIVE,11/10/2023
+PRV0527,Apollo Hospitals,CLINIC,Jaipur,Maharashtra,India,ACTIVE,4/11/2024
+PRV0528,Ruby Hall Clinic,CLINIC,,,India,ACTIVE,
+PRV0529,Max Healthcare,CANCER_CENTER,Hyderabad,Maharashtra,India,INACTIVE,20-06-2025
+PRV0530,Ruby Hall Clinic,CANCER_CENTER,Jaipur,Tamil Nadu,India,ACTIVE,22-03-2023
+PRV0531,Manipal Hospitals,HOSPITAL,Delhi,Karnataka,India,ACTIVE,9/1/2025
+PRV0532,Medanta,HOSPITAL,Kolkata,Delhi,India,ACTIVE,20-09-2023
+PRV0533,Manipal Hospitals,CANCER_CENTER,Delhi,West Bengal,India,ACTIVE,10/10/2024
+PRV0534,Manipal Hospitals,HOSPITAL,Kolkata,West Bengal,India,ACTIVE,6/5/2023
+PRV0535,Max Healthcare,HOSPITAL,Jaipur,West Bengal,India,INACTIVE,9/9/2025
+PRV0536,Manipal Hospitals,CLINIC,Hyderabad,Delhi,India,ACTIVE,5/12/2025
+PRV0537,AIIMS,HOSPITAL,Mumbai,Gujarat,India,ACTIVE,17-04-2023
+PRV0538,Kokilaben Hospital,CLINIC,Jaipur,Gujarat,India,ACTIVE,11/11/2024
+PRV0539,Ruby Hall Clinic,CANCER_CENTER,Pune,Rajasthan,India,ACTIVE,22-04-2024
+PRV0540,Kokilaben Hospital,HOSPITAL,Mumbai,Maharashtra,India,ACTIVE,31-08-2023
+PRV0541,Ruby Hall Clinic,CANCER_CENTER,Ahmedabad,Telangana,India,INACTIVE,18-06-2023
+PRV0542,Medanta,HOSPITAL,Chennai,Karnataka,India,ACTIVE,10/10/2023
+PRV0543,Max Healthcare,CANCER_CENTER,Mumbai,Gujarat,India,ACTIVE,21-12-2024
+PRV0544,Max Healthcare,HOSPITAL,Mumbai,Delhi,India,ACTIVE,31-07-2023
+PRV0545,AIIMS,HOSPITAL,Bengaluru,Rajasthan,India,ACTIVE,15-02-2024
+PRV0546,Manipal Hospitals,CANCER_CENTER,Mumbai,Tamil Nadu,India,ACTIVE,5/9/2025
+PRV0547,Medanta,CANCER_CENTER,Bengaluru,Karnataka,India,INACTIVE,3/7/2023
+PRV0548,Fortis Healthcare,CANCER_CENTER,Chennai,Karnataka,India,ACTIVE,9/3/2025
+PRV0549,Ruby Hall Clinic,CANCER_CENTER,Indore,Tamil Nadu,India,ACTIVE,11/2/2023
+PRV0550,Manipal Hospitals,CANCER_CENTER,,,India,ACTIVE,
+PRV0551,Max Healthcare,CANCER_CENTER,Bengaluru,Gujarat,India,ACTIVE,9/5/2025
+PRV0552,Max Healthcare,HOSPITAL,Delhi,Madhya Pradesh,India,ACTIVE,30-04-2024
+PRV0553,Manipal Hospitals,CLINIC,Bengaluru,Gujarat,India,INACTIVE,20-09-2025
+PRV0554,Medanta,CLINIC,Pune,West Bengal,India,ACTIVE,5/7/2025
+PRV0555,Max Healthcare,CLINIC,Ahmedabad,Tamil Nadu,India,ACTIVE,13-10-2025
+PRV0556,Ruby Hall Clinic,CANCER_CENTER,Hyderabad,Gujarat,India,ACTIVE,26-05-2024
+PRV0557,Medanta,HOSPITAL,Delhi,Delhi,India,ACTIVE,13-07-2025
+PRV0558,Kokilaben Hospital,CLINIC,Indore,Madhya Pradesh,India,ACTIVE,13-08-2024
+PRV0559,Kokilaben Hospital,HOSPITAL,Mumbai,Gujarat,India,INACTIVE,7/10/2024
+PRV0560,Max Healthcare,HOSPITAL,Mumbai,Tamil Nadu,India,ACTIVE,13-10-2025
+PRV0561,AIIMS,HOSPITAL,Indore,West Bengal,India,ACTIVE,21-06-2025
+PRV0562,Max Healthcare,HOSPITAL,Chennai,Delhi,India,ACTIVE,16-12-2023
+PRV0563,Tata Memorial Hospital,CLINIC,Ahmedabad,Gujarat,India,ACTIVE,7/6/2025
+PRV0564,AIIMS,CANCER_CENTER,Ahmedabad,Gujarat,India,ACTIVE,9/8/2023
+PRV0565,Narayana Health,HOSPITAL,Mumbai,Tamil Nadu,India,INACTIVE,24-08-2025
+PRV0566,Ruby Hall Clinic,HOSPITAL,Chennai,Telangana,India,ACTIVE,9/8/2024
+PRV0567,Medanta,HOSPITAL,Delhi,Gujarat,India,ACTIVE,24-02-2025
+PRV0568,Max Healthcare,CANCER_CENTER,Jaipur,Rajasthan,India,ACTIVE,6/6/2023
+PRV0569,Tata Memorial Hospital,CANCER_CENTER,Chennai,Rajasthan,India,ACTIVE,7/8/2024
+PRV0570,Manipal Hospitals,HOSPITAL,Kolkata,Karnataka,India,ACTIVE,18-11-2025
+PRV0571,Max Healthcare,CLINIC,Bengaluru,Delhi,India,INACTIVE,23-11-2023
+PRV0572,AIIMS,HOSPITAL,Delhi,Maharashtra,India,ACTIVE,26-04-2023
+PRV0573,Apollo Hospitals,CANCER_CENTER,Hyderabad,Tamil Nadu,India,ACTIVE,15-09-2024
+PRV0574,Fortis Healthcare,HOSPITAL,Hyderabad,Tamil Nadu,India,ACTIVE,19-01-2024
+PRV0575,Manipal Hospitals,CANCER_CENTER,Indore,Madhya Pradesh,India,ACTIVE,8/7/2024
+PRV0576,AIIMS,CANCER_CENTER,Delhi,Telangana,India,ACTIVE,4/11/2025
+PRV0577,Manipal Hospitals,HOSPITAL,Pune,Rajasthan,India,INACTIVE,24-11-2025
+PRV0578,Manipal Hospitals,CANCER_CENTER,Delhi,Rajasthan,India,ACTIVE,24-03-2024
+PRV0579,Ruby Hall Clinic,HOSPITAL,Delhi,Gujarat,India,ACTIVE,8/2/2025
+PRV0580,Max Healthcare,CANCER_CENTER,Chennai,Telangana,India,ACTIVE,16-10-2025
+PRV0581,Tata Memorial Hospital,CLINIC,Mumbai,Maharashtra,India,ACTIVE,12/6/2024
+PRV0582,Medanta,CLINIC,Indore,Karnataka,India,ACTIVE,8/2/2023
+PRV0583,AIIMS,CLINIC,Bengaluru,Telangana,India,INACTIVE,23-11-2025
+PRV0584,Narayana Health,CANCER_CENTER,Mumbai,Gujarat,India,ACTIVE,29-10-2024
+PRV0585,Medanta,CLINIC,,Gujarat,India,ACTIVE,25-08-2023
+PRV0586,Manipal Hospitals,HOSPITAL,Kolkata,Telangana,India,ACTIVE,7/2/2023
+PRV0587,AIIMS,HOSPITAL,Kolkata,Karnataka,India,ACTIVE,15-04-2023
+PRV0588,AIIMS,CLINIC,Mumbai,Gujarat,India,ACTIVE,27-07-2024
+PRV0589,Fortis Healthcare,HOSPITAL,Chennai,Delhi,India,INACTIVE,10/5/2024
+PRV0590,Apollo Hospitals,HOSPITAL,Mumbai,Rajasthan,India,ACTIVE,7/7/2024
+PRV0591,Tata Memorial Hospital,CLINIC,Jaipur,Karnataka,India,ACTIVE,11/10/2024
+PRV0592,Tata Memorial Hospital,HOSPITAL,Jaipur,Telangana,India,ACTIVE,31-05-2025
+PRV0593,Kokilaben Hospital,CANCER_CENTER,Indore,Tamil Nadu,India,ACTIVE,23-04-2025
+PRV0594,Fortis Healthcare,CLINIC,Indore,West Bengal,India,ACTIVE,4/3/2024
+PRV0595,Ruby Hall Clinic,CLINIC,Bengaluru,Maharashtra,India,INACTIVE,25-01-2023
+PRV0596,Narayana Health,CANCER_CENTER,Indore,Telangana,India,ACTIVE,14-09-2023
+PRV0597,Medanta,HOSPITAL,Indore,Maharashtra,India,ACTIVE,9/8/2024
+PRV0598,Ruby Hall Clinic,CLINIC,Ahmedabad,West Bengal,India,ACTIVE,13-12-2023
+PRV0599,Tata Memorial Hospital,HOSPITAL,Pune,Madhya Pradesh,India,ACTIVE,3/8/2024
+PRV0600,Fortis Healthcare,CANCER_CENTER,Bengaluru,Maharashtra,India,ACTIVE,21-01-2025
+PRV0601,AIIMS,CANCER_CENTER,Delhi,Telangana,India,INACTIVE,22-08-2024
+PRV0602,Max Healthcare,HOSPITAL,Ahmedabad,Karnataka,India,ACTIVE,9/4/2025
+PRV0603,Manipal Hospitals,HOSPITAL,Bengaluru,Tamil Nadu,India,ACTIVE,22-11-2024
+PRV0604,Medanta,CLINIC,Mumbai,Maharashtra,India,ACTIVE,8/4/2023
+PRV0605,Max Healthcare,CLINIC,Bengaluru,Rajasthan,India,ACTIVE,1/2/2025
+PRV0606,Fortis Healthcare,CLINIC,Jaipur,Maharashtra,India,ACTIVE,2/11/2025
+PRV0607,Tata Memorial Hospital,HOSPITAL,Ahmedabad,Telangana,India,INACTIVE,13-05-2025
+PRV0608,AIIMS,CLINIC,Mumbai,Madhya Pradesh,India,ACTIVE,17-08-2025
+PRV0609,Narayana Health,CLINIC,Chennai,Maharashtra,India,ACTIVE,20-09-2025
+PRV0610,Manipal Hospitals,CLINIC,Mumbai,Madhya Pradesh,India,ACTIVE,10/2/2023
+PRV0611,AIIMS,HOSPITAL,Indore,Madhya Pradesh,India,ACTIVE,10/9/2023
+PRV0612,Kokilaben Hospital,HOSPITAL,Jaipur,Tamil Nadu,India,ACTIVE,5/4/2025
+PRV0613,Tata Memorial Hospital,CLINIC,Kolkata,Madhya Pradesh,India,INACTIVE,17-05-2025
+PRV0614,Tata Memorial Hospital,HOSPITAL,Hyderabad,Rajasthan,India,ACTIVE,16-07-2025
+PRV0615,Fortis Healthcare,CLINIC,Delhi,Gujarat,India,ACTIVE,23-10-2023
+PRV0616,Narayana Health,CLINIC,Pune,Madhya Pradesh,India,ACTIVE,29-03-2024
+PRV0617,Max Healthcare,HOSPITAL,Ahmedabad,Gujarat,India,ACTIVE,10/10/2024
+PRV0618,Apollo Hospitals,CANCER_CENTER,Delhi,Gujarat,India,ACTIVE,20-10-2023
+PRV0619,Manipal Hospitals,CANCER_CENTER,Kolkata,Maharashtra,India,INACTIVE,17-08-2023
+PRV0620,Fortis Healthcare,CANCER_CENTER,Chennai,Karnataka,India,ACTIVE,30-12-2025
+PRV0621,Max Healthcare,HOSPITAL,Pune,Madhya Pradesh,India,ACTIVE,21-09-2024
+PRV0622,Narayana Health,HOSPITAL,,Rajasthan,India,ACTIVE,19-11-2025
+PRV0623,Fortis Healthcare,CLINIC,Ahmedabad,Maharashtra,India,ACTIVE,2/9/2024
+PRV0624,Manipal Hospitals,CLINIC,Jaipur,Karnataka,India,ACTIVE,27-04-2024
+PRV0625,Tata Memorial Hospital,CLINIC,Ahmedabad,Maharashtra,India,INACTIVE,5/11/2023
+PRV0626,Manipal Hospitals,HOSPITAL,Ahmedabad,Madhya Pradesh,India,ACTIVE,2/4/2023
+PRV0627,,,,,India,ACTIVE,
+PRV0628,Apollo Hospitals,CANCER_CENTER,Chennai,Maharashtra,India,ACTIVE,19-05-2024
+PRV0629,Max Healthcare,HOSPITAL,Jaipur,Karnataka,India,ACTIVE,8/7/2025
+PRV0630,Max Healthcare,CLINIC,Pune,Delhi,India,ACTIVE,21-07-2025
+PRV0631,Fortis Healthcare,CLINIC,Hyderabad,Karnataka,India,INACTIVE,14-04-2025
+PRV0632,Ruby Hall Clinic,HOSPITAL,Chennai,Telangana,India,ACTIVE,16-06-2025
+PRV0633,Manipal Hospitals,CANCER_CENTER,Chennai,Telangana,India,ACTIVE,8/3/2023
+PRV0634,Max Healthcare,CANCER_CENTER,Pune,Karnataka,India,ACTIVE,16-03-2024
+PRV0635,Narayana Health,HOSPITAL,Pune,Madhya Pradesh,India,ACTIVE,25-11-2023
+PRV0636,Ruby Hall Clinic,CANCER_CENTER,Pune,Rajasthan,India,ACTIVE,31-05-2023
+PRV0637,,,,,India,INACTIVE,
+PRV0638,Manipal Hospitals,HOSPITAL,Jaipur,Maharashtra,India,ACTIVE,1/4/2024
+PRV0639,Fortis Healthcare,CLINIC,Indore,West Bengal,India,ACTIVE,31-10-2023
+PRV0640,Manipal Hospitals,HOSPITAL,Pune,Maharashtra,India,ACTIVE,18-11-2024
+PRV0641,Ruby Hall Clinic,CANCER_CENTER,Ahmedabad,Delhi,India,ACTIVE,17-11-2023
+PRV0642,Narayana Health,CLINIC,Pune,Maharashtra,India,ACTIVE,15-08-2024
+PRV0643,Narayana Health,CANCER_CENTER,Chennai,West Bengal,India,INACTIVE,28-06-2024
+PRV0644,Fortis Healthcare,CLINIC,Bengaluru,Gujarat,India,ACTIVE,9/8/2023
+PRV0645,AIIMS,HOSPITAL,Pune,Madhya Pradesh,India,ACTIVE,28-01-2023
+PRV0646,Max Healthcare,CLINIC,Chennai,Rajasthan,India,ACTIVE,29-07-2024
+PRV0647,Fortis Healthcare,CLINIC,Kolkata,Madhya Pradesh,India,ACTIVE,9/9/2024
+PRV0648,Ruby Hall Clinic,CLINIC,Chennai,Maharashtra,India,ACTIVE,10/7/2023
+PRV0649,AIIMS,CLINIC,Mumbai,Karnataka,India,INACTIVE,18-06-2023
+PRV0650,Apollo Hospitals,CLINIC,Bengaluru,Madhya Pradesh,India,ACTIVE,6/9/2025
+PRV0651,AIIMS,CLINIC,Kolkata,Maharashtra,India,ACTIVE,12/9/2024
+PRV0652,Tata Memorial Hospital,HOSPITAL,Pune,Rajasthan,India,ACTIVE,1/1/2025
+PRV0653,Max Healthcare,CLINIC,Chennai,Telangana,India,ACTIVE,14-03-2023
+PRV0654,Ruby Hall Clinic,CANCER_CENTER,Delhi,Delhi,India,ACTIVE,3/10/2025
+PRV0655,Narayana Health,CLINIC,Delhi,Tamil Nadu,India,INACTIVE,29-09-2024
+PRV0656,Kokilaben Hospital,CLINIC,Kolkata,Delhi,India,ACTIVE,2/1/2024
+PRV0657,Ruby Hall Clinic,CLINIC,Mumbai,Karnataka,India,ACTIVE,11/3/2025
+PRV0658,Apollo Hospitals,HOSPITAL,Jaipur,Delhi,India,ACTIVE,4/8/2025
+PRV0659,Medanta,HOSPITAL,Jaipur,Delhi,India,ACTIVE,11/5/2025
+PRV0660,Max Healthcare,CLINIC,Jaipur,Maharashtra,India,ACTIVE,27-12-2023
+PRV0661,,,,,India,INACTIVE,
+PRV0662,Max Healthcare,CANCER_CENTER,Hyderabad,Delhi,India,ACTIVE,30-12-2023
+PRV0663,Narayana Health,CANCER_CENTER,Jaipur,Gujarat,India,ACTIVE,15-04-2025
+PRV0664,AIIMS,CANCER_CENTER,Bengaluru,Telangana,India,ACTIVE,15-01-2023
+PRV0665,Apollo Hospitals,CLINIC,Kolkata,Madhya Pradesh,India,ACTIVE,12/8/2023
+PRV0666,Kokilaben Hospital,CLINIC,Hyderabad,Telangana,India,ACTIVE,15-03-2024
+PRV0667,Max Healthcare,HOSPITAL,Bengaluru,Karnataka,India,INACTIVE,7/3/2025
+PRV0668,AIIMS,CLINIC,Ahmedabad,Delhi,India,ACTIVE,29-06-2023
+PRV0669,Apollo Hospitals,CLINIC,Mumbai,Maharashtra,India,ACTIVE,26-07-2025
+PRV0670,Kokilaben Hospital,HOSPITAL,Hyderabad,West Bengal,India,ACTIVE,7/11/2024
+PRV0671,Max Healthcare,HOSPITAL,Indore,Madhya Pradesh,India,ACTIVE,8/12/2025
+PRV0672,Tata Memorial Hospital,CLINIC,Ahmedabad,West Bengal,India,ACTIVE,29-05-2024
+PRV0673,Ruby Hall Clinic,CLINIC,Jaipur,Delhi,India,INACTIVE,13-02-2024
+PRV0674,Kokilaben Hospital,CANCER_CENTER,Hyderabad,West Bengal,India,ACTIVE,3/12/2025
+PRV0675,Ruby Hall Clinic,CLINIC,Bengaluru,Delhi,India,ACTIVE,24-08-2024
+PRV0676,AIIMS,CLINIC,Pune,Tamil Nadu,India,ACTIVE,15-03-2023
+PRV0677,Max Healthcare,CANCER_CENTER,Kolkata,Madhya Pradesh,India,ACTIVE,22-09-2024
+PRV0678,Ruby Hall Clinic,CANCER_CENTER,Pune,Madhya Pradesh,India,ACTIVE,30-11-2024
+PRV0679,,,,,India,INACTIVE,
+PRV0680,Kokilaben Hospital,CLINIC,Ahmedabad,Karnataka,India,ACTIVE,21-12-2024
+PRV0681,Fortis Healthcare,CANCER_CENTER,Kolkata,Rajasthan,India,ACTIVE,17-12-2024
+PRV0682,Narayana Health,CLINIC,Chennai,Telangana,India,ACTIVE,30-07-2025
+PRV0683,Tata Memorial Hospital,HOSPITAL,Hyderabad,West Bengal,India,ACTIVE,1/5/2023
+PRV0684,Ruby Hall Clinic,CANCER_CENTER,Kolkata,Tamil Nadu,India,ACTIVE,20-01-2023
+PRV0685,Ruby Hall Clinic,CANCER_CENTER,Jaipur,Rajasthan,India,INACTIVE,10/10/2025
+PRV0686,Narayana Health,HOSPITAL,Ahmedabad,Gujarat,India,ACTIVE,13-04-2023
+PRV0687,Medanta,CLINIC,Delhi,Maharashtra,India,ACTIVE,31-03-2025
+PRV0688,Medanta,HOSPITAL,,Rajasthan,India,ACTIVE,7/11/2023
+PRV0689,Ruby Hall Clinic,CLINIC,Bengaluru,Delhi,India,ACTIVE,7/9/2023
+PRV0690,Medanta,CANCER_CENTER,Indore,Rajasthan,India,ACTIVE,11/10/2025
+PRV0691,AIIMS,CANCER_CENTER,Ahmedabad,Madhya Pradesh,India,INACTIVE,29-01-2025
+PRV0692,Narayana Health,HOSPITAL,Indore,West Bengal,India,ACTIVE,16-10-2025
+PRV0693,Kokilaben Hospital,CLINIC,Ahmedabad,Delhi,India,ACTIVE,30-10-2024
+PRV0694,Medanta,HOSPITAL,Kolkata,Telangana,India,ACTIVE,2/12/2025
+PRV0695,Max Healthcare,CLINIC,Jaipur,Madhya Pradesh,India,ACTIVE,16-12-2025
+PRV0696,Tata Memorial Hospital,CLINIC,Ahmedabad,West Bengal,India,ACTIVE,5/5/2025
+PRV0697,Ruby Hall Clinic,CLINIC,Indore,Maharashtra,India,INACTIVE,12/2/2024
+PRV0698,AIIMS,CLINIC,Jaipur,Delhi,India,ACTIVE,16-05-2023
+PRV0699,Kokilaben Hospital,CLINIC,Indore,Maharashtra,India,ACTIVE,10/11/2023
+PRV0700,Manipal Hospitals,HOSPITAL,Chennai,West Bengal,India,ACTIVE,18-06-2024
+PRV0701,Ruby Hall Clinic,CANCER_CENTER,Indore,Tamil Nadu,India,ACTIVE,29-08-2023
+PRV0702,Narayana Health,CLINIC,Chennai,Tamil Nadu,India,ACTIVE,25-03-2025
+PRV0703,Kokilaben Hospital,CLINIC,Kolkata,Rajasthan,India,INACTIVE,17-06-2025
+PRV0704,Kokilaben Hospital,HOSPITAL,Bengaluru,West Bengal,India,ACTIVE,10/7/2024
+PRV0705,Manipal Hospitals,CANCER_CENTER,Kolkata,Delhi,India,ACTIVE,10/10/2024
+PRV0706,Fortis Healthcare,CANCER_CENTER,Mumbai,Madhya Pradesh,India,ACTIVE,4/12/2023
+PRV0707,Kokilaben Hospital,CANCER_CENTER,Bengaluru,Gujarat,India,ACTIVE,4/5/2024
+PRV0708,Kokilaben Hospital,CANCER_CENTER,Hyderabad,Karnataka,India,ACTIVE,1/9/2024
+PRV0709,Manipal Hospitals,CLINIC,Indore,Rajasthan,India,INACTIVE,5/10/2025
+PRV0710,Medanta,CLINIC,Pune,Madhya Pradesh,India,ACTIVE,30-06-2025
+PRV0711,Apollo Hospitals,HOSPITAL,Jaipur,West Bengal,India,ACTIVE,3/1/2023
+PRV0712,Ruby Hall Clinic,HOSPITAL,Bengaluru,Madhya Pradesh,India,ACTIVE,5/4/2025
+PRV0713,Manipal Hospitals,HOSPITAL,Delhi,Maharashtra,India,ACTIVE,13-12-2023
+PRV0714,Fortis Healthcare,CLINIC,Bengaluru,Rajasthan,India,ACTIVE,21-03-2023
+PRV0715,Apollo Hospitals,CANCER_CENTER,Mumbai,Telangana,India,INACTIVE,3/6/2023
+PRV0716,Kokilaben Hospital,CANCER_CENTER,Chennai,Rajasthan,India,ACTIVE,30-10-2023
+PRV0717,Tata Memorial Hospital,HOSPITAL,Mumbai,Rajasthan,India,ACTIVE,8/8/2024
+PRV0718,Apollo Hospitals,CANCER_CENTER,Hyderabad,Tamil Nadu,India,ACTIVE,25-07-2025
+PRV0719,Fortis Healthcare,CANCER_CENTER,Delhi,Tamil Nadu,India,ACTIVE,26-03-2023
+PRV0720,Apollo Hospitals,HOSPITAL,Delhi,Karnataka,India,ACTIVE,26-09-2025
+PRV0721,Narayana Health,CANCER_CENTER,Pune,Gujarat,India,INACTIVE,28-07-2023
+PRV0722,Medanta,CANCER_CENTER,Indore,Maharashtra,India,ACTIVE,7/3/2024
+PRV0723,Apollo Hospitals,CLINIC,Pune,Karnataka,India,ACTIVE,5/6/2025
+PRV0724,Ruby Hall Clinic,HOSPITAL,Chennai,Tamil Nadu,India,ACTIVE,4/9/2025
+PRV0725,Manipal Hospitals,CLINIC,Kolkata,Rajasthan,India,ACTIVE,25-07-2024
+PRV0726,Apollo Hospitals,CLINIC,Hyderabad,Delhi,India,ACTIVE,21-04-2023
+PRV0727,AIIMS,HOSPITAL,Hyderabad,Delhi,India,INACTIVE,10/4/2025
+PRV0728,Max Healthcare,HOSPITAL,Mumbai,Gujarat,India,ACTIVE,11/12/2024
+PRV0729,Medanta,HOSPITAL,Chennai,West Bengal,India,ACTIVE,10/12/2023
+PRV0730,Manipal Hospitals,CANCER_CENTER,Delhi,Madhya Pradesh,India,ACTIVE,23-12-2024
+PRV0731,Narayana Health,HOSPITAL,Bengaluru,Madhya Pradesh,India,ACTIVE,28-06-2023
+PRV0732,Narayana Health,CANCER_CENTER,Mumbai,Madhya Pradesh,India,ACTIVE,11/2/2023
+PRV0733,Tata Memorial Hospital,HOSPITAL,Delhi,Rajasthan,India,INACTIVE,6/12/2023
+PRV0734,Manipal Hospitals,CLINIC,Indore,Tamil Nadu,India,ACTIVE,6/1/2025
+PRV0735,Fortis Healthcare,CLINIC,Chennai,Karnataka,India,ACTIVE,23-09-2023
+PRV0736,Manipal Hospitals,HOSPITAL,Chennai,West Bengal,India,ACTIVE,3/5/2025
+PRV0737,AIIMS,HOSPITAL,Bengaluru,Karnataka,India,ACTIVE,8/10/2023
+PRV0738,,,,,India,ACTIVE,
+PRV0739,Narayana Health,HOSPITAL,Chennai,Telangana,India,INACTIVE,2/9/2023
+PRV0740,Ruby Hall Clinic,HOSPITAL,Hyderabad,Karnataka,India,ACTIVE,6/4/2025
+PRV0741,,,,,India,ACTIVE,
+PRV0742,Max Healthcare,HOSPITAL,Bengaluru,Gujarat,India,ACTIVE,15-02-2024
+PRV0743,Narayana Health,CLINIC,Pune,Maharashtra,India,ACTIVE,11/6/2024
+PRV0744,Apollo Hospitals,CANCER_CENTER,Kolkata,Tamil Nadu,India,ACTIVE,17-03-2024
+PRV0745,Medanta,CLINIC,Bengaluru,Karnataka,India,INACTIVE,3/10/2024
+PRV0746,Kokilaben Hospital,CLINIC,Delhi,West Bengal,India,ACTIVE,19-05-2024
+PRV0747,Kokilaben Hospital,CLINIC,Bengaluru,Gujarat,India,ACTIVE,21-03-2025
+PRV0748,AIIMS,CANCER_CENTER,Kolkata,Gujarat,India,ACTIVE,29-01-2023
+PRV0749,Tata Memorial Hospital,CLINIC,Bengaluru,Gujarat,India,ACTIVE,30-11-2023
+PRV0750,Manipal Hospitals,CANCER_CENTER,Hyderabad,Rajasthan,India,ACTIVE,6/9/2024
+PRV0751,Medanta,CLINIC,Kolkata,Delhi,India,INACTIVE,5/9/2025
+PRV0752,Fortis Healthcare,CANCER_CENTER,Chennai,West Bengal,India,ACTIVE,5/10/2024
+PRV0753,Max Healthcare,CLINIC,Kolkata,Delhi,India,ACTIVE,11/3/2024
+PRV0754,Narayana Health,HOSPITAL,Kolkata,West Bengal,India,ACTIVE,13-09-2025
+PRV0755,Manipal Hospitals,CANCER_CENTER,Jaipur,Tamil Nadu,India,ACTIVE,13-08-2024
+PRV0756,Ruby Hall Clinic,HOSPITAL,Ahmedabad,Rajasthan,India,ACTIVE,4/11/2024
+PRV0757,Narayana Health,CLINIC,Chennai,Gujarat,India,INACTIVE,31-03-2025
+PRV0758,Kokilaben Hospital,CANCER_CENTER,Pune,West Bengal,India,ACTIVE,20-03-2024
+PRV0759,Apollo Hospitals,CANCER_CENTER,Mumbai,Rajasthan,India,ACTIVE,11/2/2023
+PRV0760,Manipal Hospitals,HOSPITAL,Pune,Karnataka,India,ACTIVE,8/9/2023
+PRV0761,Fortis Healthcare,CLINIC,Ahmedabad,Karnataka,India,ACTIVE,22-11-2025
+PRV0762,,,,,India,ACTIVE,
+PRV0763,AIIMS,CANCER_CENTER,Hyderabad,Gujarat,India,INACTIVE,28-03-2023
+PRV0764,Fortis Healthcare,CLINIC,Mumbai,Gujarat,India,ACTIVE,11/10/2024
+PRV0765,AIIMS,CLINIC,Kolkata,West Bengal,India,ACTIVE,13-01-2024
+PRV0766,Tata Memorial Hospital,CLINIC,Indore,West Bengal,India,ACTIVE,7/9/2023
+PRV0767,Fortis Healthcare,CANCER_CENTER,Mumbai,Rajasthan,India,ACTIVE,7/5/2023
+PRV0768,AIIMS,CLINIC,Pune,Telangana,India,ACTIVE,25-03-2025
+PRV0769,AIIMS,HOSPITAL,Hyderabad,Delhi,India,INACTIVE,7/7/2024
+PRV0770,Apollo Hospitals,CANCER_CENTER,Kolkata,Telangana,India,ACTIVE,20-08-2024
+PRV0771,AIIMS,CLINIC,Chennai,West Bengal,India,ACTIVE,31-01-2025
+PRV0772,Max Healthcare,CLINIC,Hyderabad,Rajasthan,India,ACTIVE,9/8/2023
+PRV0773,Max Healthcare,CLINIC,Kolkata,Rajasthan,India,ACTIVE,13-01-2023
+PRV0774,Fortis Healthcare,HOSPITAL,Mumbai,Telangana,India,ACTIVE,11/12/2023
+PRV0775,Kokilaben Hospital,CANCER_CENTER,Indore,Tamil Nadu,India,INACTIVE,4/1/2023
+PRV0776,Medanta,HOSPITAL,Mumbai,Karnataka,India,ACTIVE,25-09-2025
+PRV0777,Max Healthcare,CLINIC,Indore,Delhi,India,ACTIVE,26-08-2024
+PRV0778,Medanta,CANCER_CENTER,Bengaluru,West Bengal,India,ACTIVE,29-03-2023
+PRV0779,Manipal Hospitals,CLINIC,Hyderabad,Delhi,India,ACTIVE,26-04-2024
+PRV0780,AIIMS,HOSPITAL,Mumbai,Rajasthan,India,ACTIVE,18-10-2024
+PRV0781,AIIMS,CLINIC,Mumbai,Karnataka,India,INACTIVE,8/1/2024
+PRV0782,Kokilaben Hospital,CLINIC,Ahmedabad,Gujarat,India,ACTIVE,27-11-2023
+PRV0783,Kokilaben Hospital,HOSPITAL,Jaipur,Karnataka,India,ACTIVE,23-03-2025
+PRV0784,Max Healthcare,HOSPITAL,Kolkata,Madhya Pradesh,India,ACTIVE,14-05-2025
+PRV0785,Medanta,CANCER_CENTER,Pune,Telangana,India,ACTIVE,10/11/2024
+PRV0786,Max Healthcare,CLINIC,Bengaluru,Maharashtra,India,ACTIVE,30-10-2025
+PRV0787,Manipal Hospitals,HOSPITAL,Ahmedabad,Karnataka,India,INACTIVE,24-12-2023
+PRV0788,Manipal Hospitals,CLINIC,Jaipur,Gujarat,India,ACTIVE,20-11-2023
+PRV0789,Tata Memorial Hospital,CANCER_CENTER,Pune,Karnataka,India,ACTIVE,3/3/2025
+PRV0790,Max Healthcare,CLINIC,Jaipur,Maharashtra,India,ACTIVE,7/5/2023
+PRV0791,Apollo Hospitals,CLINIC,Kolkata,Rajasthan,India,ACTIVE,18-10-2023
+PRV0792,AIIMS,CLINIC,Chennai,West Bengal,India,ACTIVE,24-12-2025
+PRV0793,Max Healthcare,CLINIC,Hyderabad,Gujarat,India,INACTIVE,17-03-2023
+PRV0794,Narayana Health,CLINIC,Chennai,Maharashtra,India,ACTIVE,22-02-2024
+PRV0795,Fortis Healthcare,CANCER_CENTER,Mumbai,Maharashtra,India,ACTIVE,17-07-2023
+PRV0796,Manipal Hospitals,CLINIC,Mumbai,Delhi,India,ACTIVE,6/8/2024
+PRV0797,Apollo Hospitals,CANCER_CENTER,Mumbai,Rajasthan,India,ACTIVE,9/6/2025
+PRV0798,Apollo Hospitals,CLINIC,Bengaluru,Rajasthan,India,ACTIVE,21-01-2023
+PRV0799,Tata Memorial Hospital,CANCER_CENTER,Ahmedabad,Rajasthan,India,INACTIVE,14-07-2025
+PRV0800,Kokilaben Hospital,CANCER_CENTER,Kolkata,Karnataka,India,ACTIVE,15-06-2025
+PRV0801,Fortis Healthcare,CLINIC,Pune,Rajasthan,India,ACTIVE,28-11-2024
+PRV0802,AIIMS,CLINIC,Chennai,Karnataka,India,ACTIVE,3/1/2024
+PRV0803,Ruby Hall Clinic,CANCER_CENTER,Delhi,Tamil Nadu,India,ACTIVE,30-01-2024
+PRV0804,AIIMS,HOSPITAL,Mumbai,Rajasthan,India,ACTIVE,21-04-2024
+PRV0805,Narayana Health,CANCER_CENTER,Jaipur,Gujarat,India,INACTIVE,20-03-2025
+PRV0806,Apollo Hospitals,CLINIC,Jaipur,Maharashtra,India,ACTIVE,30-12-2024
+PRV0807,AIIMS,CANCER_CENTER,Delhi,Karnataka,India,ACTIVE,7/2/2023
+PRV0808,Kokilaben Hospital,CANCER_CENTER,Indore,Maharashtra,India,ACTIVE,20-08-2024
+PRV0809,Max Healthcare,HOSPITAL,Jaipur,Gujarat,India,ACTIVE,8/3/2023
+PRV0810,Max Healthcare,HOSPITAL,Chennai,Karnataka,India,ACTIVE,15-09-2023
+PRV0811,AIIMS,HOSPITAL,Chennai,Maharashtra,India,INACTIVE,10/6/2024
+PRV0812,,,,,India,ACTIVE,
+PRV0813,Ruby Hall Clinic,CANCER_CENTER,Delhi,Rajasthan,India,ACTIVE,16-08-2024
+PRV0814,Apollo Hospitals,HOSPITAL,Delhi,Maharashtra,India,ACTIVE,12/7/2024
+PRV0815,Max Healthcare,CANCER_CENTER,Chennai,Tamil Nadu,India,ACTIVE,8/7/2025
+PRV0816,Manipal Hospitals,CLINIC,Pune,Tamil Nadu,India,ACTIVE,5/2/2025
+PRV0817,Ruby Hall Clinic,CLINIC,Ahmedabad,West Bengal,India,INACTIVE,9/6/2024
+PRV0818,Apollo Hospitals,CLINIC,Jaipur,Telangana,India,ACTIVE,3/1/2024
+PRV0819,Tata Memorial Hospital,HOSPITAL,Bengaluru,Rajasthan,India,ACTIVE,1/9/2024
+PRV0820,Apollo Hospitals,CANCER_CENTER,Jaipur,Telangana,India,ACTIVE,19-04-2024
+PRV0821,Max Healthcare,CLINIC,Kolkata,Delhi,India,ACTIVE,22-10-2023
+PRV0822,Tata Memorial Hospital,HOSPITAL,Delhi,Maharashtra,India,ACTIVE,21-06-2025
+PRV0823,Manipal Hospitals,CANCER_CENTER,Jaipur,West Bengal,India,INACTIVE,27-10-2025
+PRV0824,Kokilaben Hospital,HOSPITAL,Hyderabad,Delhi,India,ACTIVE,2/3/2024
+PRV0825,Fortis Healthcare,HOSPITAL,Delhi,Telangana,India,ACTIVE,19-11-2023
+PRV0826,AIIMS,CANCER_CENTER,Bengaluru,Maharashtra,India,ACTIVE,2/7/2023
+PRV0827,Apollo Hospitals,CANCER_CENTER,Hyderabad,West Bengal,India,ACTIVE,9/11/2025
+PRV0828,Fortis Healthcare,HOSPITAL,Jaipur,Maharashtra,India,ACTIVE,1/8/2023
+PRV0829,Max Healthcare,CANCER_CENTER,Mumbai,Telangana,India,INACTIVE,18-08-2025
+PRV0830,Max Healthcare,CANCER_CENTER,Kolkata,Madhya Pradesh,India,ACTIVE,6/1/2023
+PRV0831,Tata Memorial Hospital,CLINIC,Mumbai,Telangana,India,ACTIVE,28-03-2023
+PRV0832,Narayana Health,CANCER_CENTER,Indore,Rajasthan,India,ACTIVE,7/8/2023
+PRV0833,Fortis Healthcare,CANCER_CENTER,Delhi,Rajasthan,India,ACTIVE,8/12/2024
+PRV0834,Apollo Hospitals,CLINIC,Bengaluru,Karnataka,India,ACTIVE,19-08-2025
+PRV0835,Narayana Health,CLINIC,Jaipur,Tamil Nadu,India,INACTIVE,15-03-2025
+PRV0836,Medanta,HOSPITAL,Hyderabad,Delhi,India,ACTIVE,21-06-2024
+PRV0837,Max Healthcare,CLINIC,Ahmedabad,Tamil Nadu,India,ACTIVE,19-10-2023
+PRV0838,Medanta,CANCER_CENTER,Mumbai,Tamil Nadu,India,ACTIVE,28-11-2024
+PRV0839,Narayana Health,HOSPITAL,Mumbai,Maharashtra,India,ACTIVE,23-11-2025
+PRV0840,Max Healthcare,CANCER_CENTER,Kolkata,Delhi,India,ACTIVE,9/5/2024
+PRV0841,Manipal Hospitals,HOSPITAL,Ahmedabad,Gujarat,India,INACTIVE,18-04-2024
+PRV0842,Tata Memorial Hospital,HOSPITAL,Ahmedabad,Gujarat,India,ACTIVE,19-03-2023
+PRV0843,AIIMS,CANCER_CENTER,Kolkata,Rajasthan,India,ACTIVE,10/5/2025
+PRV0844,Narayana Health,HOSPITAL,Bengaluru,Telangana,India,ACTIVE,11/10/2024
+PRV0845,Tata Memorial Hospital,CLINIC,Chennai,Delhi,India,ACTIVE,1/11/2025
+PRV0846,Kokilaben Hospital,CANCER_CENTER,Pune,Madhya Pradesh,India,ACTIVE,1/6/2023
+PRV0847,Apollo Hospitals,CLINIC,Chennai,Telangana,India,INACTIVE,24-06-2024
+PRV0848,Kokilaben Hospital,CANCER_CENTER,Ahmedabad,Tamil Nadu,India,ACTIVE,6/2/2023
+PRV0849,Manipal Hospitals,HOSPITAL,Pune,Tamil Nadu,India,ACTIVE,23-06-2025
+PRV0850,Tata Memorial Hospital,HOSPITAL,Kolkata,Rajasthan,India,ACTIVE,16-03-2023
+PRV0851,AIIMS,CANCER_CENTER,Jaipur,Delhi,India,ACTIVE,2/9/2023
+PRV0852,AIIMS,HOSPITAL,Ahmedabad,Tamil Nadu,India,ACTIVE,13-02-2024
+PRV0853,Kokilaben Hospital,CLINIC,Chennai,Maharashtra,India,INACTIVE,11/10/2023
+PRV0854,Manipal Hospitals,CLINIC,Hyderabad,Telangana,India,ACTIVE,6/1/2023
+PRV0855,Kokilaben Hospital,CLINIC,Chennai,Delhi,India,ACTIVE,19-11-2025
+PRV0856,Kokilaben Hospital,CANCER_CENTER,Ahmedabad,Tamil Nadu,India,ACTIVE,18-11-2023
+PRV0857,Apollo Hospitals,CLINIC,Pune,Maharashtra,India,ACTIVE,27-05-2023
+PRV0858,Manipal Hospitals,CANCER_CENTER,Chennai,Telangana,India,ACTIVE,24-11-2025
+PRV0859,Tata Memorial Hospital,CLINIC,Chennai,Madhya Pradesh,India,INACTIVE,9/10/2023
+PRV0860,,,,,India,ACTIVE,
+PRV0861,Fortis Healthcare,CLINIC,Jaipur,Telangana,India,ACTIVE,24-11-2023
+PRV0862,Narayana Health,CLINIC,Delhi,Delhi,India,ACTIVE,15-05-2023
+PRV0863,Max Healthcare,CLINIC,Kolkata,Tamil Nadu,India,ACTIVE,8/4/2023
+PRV0864,AIIMS,CANCER_CENTER,Kolkata,West Bengal,India,ACTIVE,20-09-2023
+PRV0865,Max Healthcare,HOSPITAL,Ahmedabad,West Bengal,India,INACTIVE,23-12-2023
+PRV0866,Max Healthcare,HOSPITAL,Delhi,Gujarat,India,ACTIVE,27-03-2025
+PRV0867,AIIMS,CANCER_CENTER,Jaipur,Maharashtra,India,ACTIVE,27-12-2025
+PRV0868,Tata Memorial Hospital,CANCER_CENTER,Jaipur,Telangana,India,ACTIVE,30-06-2025
+PRV0869,Tata Memorial Hospital,CANCER_CENTER,Jaipur,Tamil Nadu,India,ACTIVE,14-07-2024
+PRV0870,Tata Memorial Hospital,CANCER_CENTER,Chennai,Delhi,India,ACTIVE,26-08-2023
+PRV0871,Narayana Health,HOSPITAL,Indore,Tamil Nadu,India,INACTIVE,12/1/2023
+PRV0872,Max Healthcare,CLINIC,Kolkata,Gujarat,India,ACTIVE,18-09-2025
+PRV0873,Apollo Hospitals,HOSPITAL,Mumbai,Maharashtra,India,ACTIVE,21-05-2024
+PRV0874,Apollo Hospitals,CLINIC,Mumbai,Gujarat,India,ACTIVE,13-09-2024
+PRV0875,Manipal Hospitals,CANCER_CENTER,Mumbai,Maharashtra,India,ACTIVE,10/9/2024
+PRV0876,Narayana Health,CLINIC,Kolkata,Tamil Nadu,India,ACTIVE,17-02-2024
+PRV0877,Apollo Hospitals,HOSPITAL,Kolkata,Karnataka,India,INACTIVE,12/9/2024
+PRV0878,Medanta,CLINIC,Kolkata,Karnataka,India,ACTIVE,10/7/2025
+PRV0879,Tata Memorial Hospital,HOSPITAL,Jaipur,Madhya Pradesh,India,ACTIVE,21-02-2023
+PRV0880,Tata Memorial Hospital,CLINIC,Mumbai,Madhya Pradesh,India,ACTIVE,20-01-2023
+PRV0881,Apollo Hospitals,CLINIC,Kolkata,Karnataka,India,ACTIVE,18-05-2023
+PRV0882,Manipal Hospitals,CANCER_CENTER,Ahmedabad,Tamil Nadu,India,ACTIVE,14-09-2023
+PRV0883,Fortis Healthcare,CLINIC,Pune,Rajasthan,India,INACTIVE,11/5/2023
+PRV0884,,,,,India,ACTIVE,
+PRV0885,Fortis Healthcare,CLINIC,Indore,Maharashtra,India,ACTIVE,18-03-2025
+PRV0886,Ruby Hall Clinic,CLINIC,Kolkata,Telangana,India,ACTIVE,20-01-2025
+PRV0887,Fortis Healthcare,CANCER_CENTER,Delhi,Madhya Pradesh,India,ACTIVE,10/3/2025
+PRV0888,Tata Memorial Hospital,CANCER_CENTER,Delhi,West Bengal,India,ACTIVE,3/3/2025
+PRV0889,Fortis Healthcare,HOSPITAL,Jaipur,Maharashtra,India,INACTIVE,14-03-2023
+PRV0890,AIIMS,CLINIC,Chennai,Karnataka,India,ACTIVE,3/5/2025
+PRV0891,Max Healthcare,CANCER_CENTER,Chennai,Tamil Nadu,India,ACTIVE,17-05-2024
+PRV0892,Narayana Health,CLINIC,Bengaluru,Delhi,India,ACTIVE,24-06-2025
+PRV0893,Max Healthcare,CANCER_CENTER,Hyderabad,Maharashtra,India,ACTIVE,11/4/2024
+PRV0894,Kokilaben Hospital,CLINIC,Bengaluru,Tamil Nadu,India,ACTIVE,7/6/2024
+PRV0895,AIIMS,CANCER_CENTER,Bengaluru,Telangana,India,INACTIVE,11/11/2023
+PRV0896,Medanta,CLINIC,Mumbai,Delhi,India,ACTIVE,17-10-2025
+PRV0897,Kokilaben Hospital,CANCER_CENTER,Delhi,Delhi,India,ACTIVE,3/5/2024
+PRV0898,Fortis Healthcare,HOSPITAL,Delhi,Karnataka,India,ACTIVE,25-09-2025
+PRV0899,Narayana Health,CANCER_CENTER,Pune,Rajasthan,India,ACTIVE,3/4/2024
+PRV0900,,,,,India,ACTIVE,
+PRV0901,AIIMS,CANCER_CENTER,Mumbai,Gujarat,India,INACTIVE,18-06-2023
+PRV0902,Ruby Hall Clinic,CLINIC,,West Bengal,India,ACTIVE,1/7/2024
+PRV0903,AIIMS,CANCER_CENTER,,,India,ACTIVE,
+PRV0904,Narayana Health,CANCER_CENTER,Hyderabad,Tamil Nadu,India,ACTIVE,2/3/2023
+PRV0905,Tata Memorial Hospital,HOSPITAL,Delhi,Telangana,India,ACTIVE,13-04-2024
+PRV0906,Ruby Hall Clinic,HOSPITAL,Jaipur,Rajasthan,India,ACTIVE,19-05-2023
+PRV0907,Manipal Hospitals,HOSPITAL,Indore,Rajasthan,India,INACTIVE,12/6/2023
+PRV0908,Apollo Hospitals,HOSPITAL,Delhi,West Bengal,India,ACTIVE,8/4/2025
+PRV0909,Apollo Hospitals,CANCER_CENTER,Chennai,Delhi,India,ACTIVE,3/2/2023
+PRV0910,AIIMS,CLINIC,Jaipur,Tamil Nadu,India,ACTIVE,16-09-2023
+PRV0911,Max Healthcare,CANCER_CENTER,Kolkata,Rajasthan,India,ACTIVE,3/3/2023
+PRV0912,Fortis Healthcare,CLINIC,Chennai,Telangana,India,ACTIVE,6/8/2025
+PRV0913,AIIMS,CLINIC,Hyderabad,West Bengal,India,INACTIVE,4/5/2024
+PRV0914,Kokilaben Hospital,CLINIC,Indore,Madhya Pradesh,India,ACTIVE,15-07-2025
+PRV0915,Max Healthcare,CLINIC,Mumbai,Delhi,India,ACTIVE,23-07-2024
+PRV0916,Fortis Healthcare,CANCER_CENTER,Hyderabad,Delhi,India,ACTIVE,20-08-2025
+PRV0917,Apollo Hospitals,HOSPITAL,Hyderabad,Rajasthan,India,ACTIVE,19-02-2024
+PRV0918,Narayana Health,CLINIC,Chennai,Madhya Pradesh,India,ACTIVE,30-06-2024
+PRV0919,Apollo Hospitals,CLINIC,Ahmedabad,Gujarat,India,INACTIVE,28-07-2025
+PRV0920,Narayana Health,HOSPITAL,Indore,Rajasthan,India,ACTIVE,17-06-2024
+PRV0921,Fortis Healthcare,CLINIC,Ahmedabad,Rajasthan,India,ACTIVE,27-03-2025
+PRV0922,Max Healthcare,CLINIC,Jaipur,Delhi,India,ACTIVE,14-07-2023
+PRV0923,Kokilaben Hospital,HOSPITAL,Hyderabad,West Bengal,India,ACTIVE,3/6/2024
+PRV0924,Max Healthcare,CLINIC,Kolkata,Madhya Pradesh,India,ACTIVE,10/11/2024
+PRV0925,AIIMS,CLINIC,Hyderabad,West Bengal,India,INACTIVE,4/2/2024
+PRV0926,Fortis Healthcare,CLINIC,Indore,Maharashtra,India,ACTIVE,28-12-2025
+PRV0927,Apollo Hospitals,CANCER_CENTER,Bengaluru,Karnataka,India,ACTIVE,8/6/2025
+PRV0928,Medanta,CANCER_CENTER,Bengaluru,Telangana,India,ACTIVE,10/8/2025
+PRV0929,Ruby Hall Clinic,CANCER_CENTER,Chennai,Telangana,India,ACTIVE,29-12-2023
+PRV0930,Medanta,CANCER_CENTER,Indore,Tamil Nadu,India,ACTIVE,22-11-2023
+PRV0931,Tata Memorial Hospital,CANCER_CENTER,Pune,West Bengal,India,INACTIVE,4/1/2024
+PRV0932,Medanta,CLINIC,Delhi,Maharashtra,India,ACTIVE,10/7/2025
+PRV0933,Ruby Hall Clinic,CANCER_CENTER,Ahmedabad,Madhya Pradesh,India,ACTIVE,19-01-2023
+PRV0934,Ruby Hall Clinic,CLINIC,Ahmedabad,Maharashtra,India,ACTIVE,24-09-2023
+PRV0935,Kokilaben Hospital,HOSPITAL,Chennai,West Bengal,India,ACTIVE,27-11-2023
+PRV0936,Kokilaben Hospital,HOSPITAL,Pune,West Bengal,India,ACTIVE,22-09-2025
+PRV0937,Kokilaben Hospital,CANCER_CENTER,Jaipur,Rajasthan,India,INACTIVE,23-04-2023
+PRV0938,Narayana Health,CLINIC,Bengaluru,Telangana,India,ACTIVE,5/5/2023
+PRV0939,,,,,India,ACTIVE,
+PRV0940,Kokilaben Hospital,HOSPITAL,Delhi,Karnataka,India,ACTIVE,31-07-2024
+PRV0941,Ruby Hall Clinic,CLINIC,Chennai,Tamil Nadu,India,ACTIVE,29-12-2023
+PRV0942,Kokilaben Hospital,HOSPITAL,Ahmedabad,Maharashtra,India,ACTIVE,5/12/2024
+PRV0943,Manipal Hospitals,HOSPITAL,Kolkata,Karnataka,India,INACTIVE,6/7/2025
+PRV0944,Kokilaben Hospital,CANCER_CENTER,Ahmedabad,West Bengal,India,ACTIVE,18-08-2024
+PRV0945,AIIMS,HOSPITAL,Indore,Madhya Pradesh,India,ACTIVE,3/6/2025
+PRV0946,Medanta,CLINIC,Kolkata,Delhi,India,ACTIVE,12/11/2024
+PRV0947,Manipal Hospitals,CANCER_CENTER,Delhi,Rajasthan,India,ACTIVE,5/7/2024
+PRV0948,Fortis Healthcare,CANCER_CENTER,,,India,ACTIVE,
+PRV0949,Medanta,CANCER_CENTER,Indore,Rajasthan,India,INACTIVE,14-12-2025
+PRV0950,Apollo Hospitals,CANCER_CENTER,Indore,West Bengal,India,ACTIVE,11/9/2025
+PRV0951,Fortis Healthcare,CLINIC,Ahmedabad,Tamil Nadu,India,ACTIVE,10/1/2023
+PRV0952,Fortis Healthcare,HOSPITAL,Mumbai,Delhi,India,ACTIVE,21-03-2025
+PRV0953,Fortis Healthcare,CANCER_CENTER,Delhi,Maharashtra,India,ACTIVE,9/5/2025
+PRV0954,Kokilaben Hospital,HOSPITAL,Ahmedabad,West Bengal,India,ACTIVE,5/5/2023
+PRV0955,Manipal Hospitals,CANCER_CENTER,Hyderabad,Tamil Nadu,India,INACTIVE,21-02-2025
+PRV0956,Ruby Hall Clinic,HOSPITAL,Ahmedabad,Delhi,India,ACTIVE,10/6/2023
+PRV0957,Medanta,CANCER_CENTER,Indore,West Bengal,India,ACTIVE,11/4/2024
+PRV0958,Tata Memorial Hospital,HOSPITAL,Indore,Telangana,India,ACTIVE,29-03-2023
+PRV0959,Medanta,CLINIC,Mumbai,Karnataka,India,ACTIVE,12/5/2024
+PRV0960,Tata Memorial Hospital,CANCER_CENTER,Ahmedabad,Karnataka,India,ACTIVE,10/1/2025
+PRV0961,Tata Memorial Hospital,CANCER_CENTER,Mumbai,Telangana,India,INACTIVE,14-10-2023
+PRV0962,Max Healthcare,HOSPITAL,Mumbai,Rajasthan,India,ACTIVE,6/7/2023
+PRV0963,Medanta,HOSPITAL,Chennai,Telangana,India,ACTIVE,23-01-2023
+PRV0964,Medanta,CANCER_CENTER,Jaipur,Gujarat,India,ACTIVE,15-03-2023
+PRV0965,Ruby Hall Clinic,CLINIC,Chennai,West Bengal,India,ACTIVE,18-10-2023
+PRV0966,Max Healthcare,HOSPITAL,Hyderabad,Telangana,India,ACTIVE,7/11/2023
+PRV0967,Max Healthcare,HOSPITAL,Ahmedabad,Madhya Pradesh,India,INACTIVE,10/9/2023
+PRV0968,Medanta,CANCER_CENTER,Kolkata,Tamil Nadu,India,ACTIVE,24-07-2023
+PRV0969,Medanta,CLINIC,Pune,Madhya Pradesh,India,ACTIVE,10/2/2025
+PRV0970,Max Healthcare,CLINIC,Chennai,Delhi,India,ACTIVE,13-03-2023
+PRV0971,Ruby Hall Clinic,HOSPITAL,Pune,Maharashtra,India,ACTIVE,11/9/2024
+PRV0972,AIIMS,CLINIC,Delhi,Madhya Pradesh,India,ACTIVE,4/9/2024
+PRV0973,Kokilaben Hospital,HOSPITAL,Bengaluru,Karnataka,India,INACTIVE,28-10-2025
+PRV0974,,,,,India,ACTIVE,
+PRV0975,Tata Memorial Hospital,CLINIC,Bengaluru,Rajasthan,India,ACTIVE,23-12-2025
+PRV0976,Ruby Hall Clinic,CANCER_CENTER,Jaipur,Delhi,India,ACTIVE,29-07-2024
+PRV0977,Fortis Healthcare,CANCER_CENTER,Ahmedabad,Karnataka,India,ACTIVE,9/1/2024
+PRV0978,Apollo Hospitals,HOSPITAL,Delhi,Delhi,India,ACTIVE,22-08-2023
+PRV0979,Kokilaben Hospital,HOSPITAL,Mumbai,Telangana,India,INACTIVE,4/4/2025
+PRV0980,Max Healthcare,HOSPITAL,Chennai,Karnataka,India,ACTIVE,30-04-2023
+PRV0981,Max Healthcare,CANCER_CENTER,Delhi,Madhya Pradesh,India,ACTIVE,14-08-2025
+PRV0982,Apollo Hospitals,HOSPITAL,Jaipur,Karnataka,India,ACTIVE,30-03-2025
+PRV0983,Medanta,HOSPITAL,Bengaluru,West Bengal,India,ACTIVE,29-10-2024
+PRV0984,Ruby Hall Clinic,CLINIC,Chennai,Telangana,India,ACTIVE,19-11-2023
+PRV0985,Tata Memorial Hospital,HOSPITAL,Chennai,Telangana,India,INACTIVE,30-07-2024
+PRV0986,Max Healthcare,CLINIC,Jaipur,Telangana,India,ACTIVE,12/12/2024
+PRV0987,AIIMS,CANCER_CENTER,,,India,ACTIVE,
+PRV0988,Fortis Healthcare,HOSPITAL,Delhi,West Bengal,India,ACTIVE,11/10/2025
+PRV0989,Apollo Hospitals,CLINIC,Pune,West Bengal,India,ACTIVE,16-09-2023
+PRV0990,Max Healthcare,CLINIC,Ahmedabad,Karnataka,India,ACTIVE,31-05-2025
+PRV0991,AIIMS,CLINIC,Hyderabad,Maharashtra,India,INACTIVE,31-12-2023
+PRV0992,Ruby Hall Clinic,HOSPITAL,Jaipur,Rajasthan,India,ACTIVE,15-05-2025
+PRV0993,AIIMS,CANCER_CENTER,Mumbai,Delhi,India,ACTIVE,22-05-2025
+PRV0994,Ruby Hall Clinic,CANCER_CENTER,Ahmedabad,Delhi,India,ACTIVE,3/5/2023
+PRV0995,Medanta,HOSPITAL,Delhi,Gujarat,India,ACTIVE,2/10/2024
+PRV0996,Fortis Healthcare,HOSPITAL,Ahmedabad,Tamil Nadu,India,ACTIVE,27-12-2024
+PRV0997,Apollo Hospitals,CLINIC,Delhi,Gujarat,India,INACTIVE,26-07-2024
+PRV0998,Fortis Healthcare,CLINIC,Kolkata,Gujarat,India,ACTIVE,29-03-2024
+PRV0999,Max Healthcare,CLINIC,Jaipur,Madhya Pradesh,India,ACTIVE,4/10/2023
+PRV1000,Narayana Health,HOSPITAL,Kolkata,Rajasthan,India,ACTIVE,28-06-2025

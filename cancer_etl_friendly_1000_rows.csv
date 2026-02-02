@@ -1,0 +1,1001 @@
+CANCER_CODE,CANCER_NAME,CANCER_GROUP,ICD10_CODE,SPECIALTY,STATUS,UPDATED_AT
+CA0001,Ovarian Cancer,Genitourinary Cancer,ICD10:C58,Hematology,INACTIVE,26-03-2023
+CA0002,Colorectal Cancer,Pediatric Cancer,ICD10:C69,Radiation Oncology,ACTIVE,18-07-2025
+CA0003,Leukemia,,ICD10:C26,Hematology,ACTIVE,31-07-2024
+CA0004,Kidney Cancer,CNS Tumor,ICD10:C91,Dermatology,ACTIVE,08-11-2024
+CA0005,Breast Cancer,Hematologic Malignancy,ICD10:C60,Neurology,ACTIVE,20-04-2025
+CA0006,Lung Cancer,Solid Tumor,ICD10:C65,Surgical Oncology,INACTIVE,04-07-2024
+CA0007,Stomach Cancer,Genitourinary Cancer,ICD10:C02,Oncology,ACTIVE,28-03-2025
+CA0008,Melanoma,Head and Neck Cancer,ICD10:C81,Surgical Oncology,ACTIVE,14-05-2025
+CA0009,Lung Cancer,Skin Cancer,ICD10:C93,Radiation Oncology,ACTIVE,13-10-2024
+CA0010,Ovarian Cancer,Sarcoma,ICD10:C47,Neurology,ACTIVE,08-05-2025
+CA0011,Brain Tumor,GI Cancer,ICD10:C66,Neurology,INACTIVE,23-02-2025
+CA0012,Breast Cancer,,ICD10:C43,,ACTIVE,06-11-2023
+CA0013,Melanoma,Solid Tumor,ICD10:C52,Oncology,ACTIVE,03-03-2025
+CA0014,Prostate Cancer,Pediatric Cancer,ICD10:C94,Oncology,ACTIVE,28-02-2025
+CA0015,Breast Cancer,Sarcoma,ICD10:C58,Oncology,ACTIVE,19-04-2025
+CA0016,Lung Cancer,Sarcoma,ICD10:C26,Pediatric Oncology,INACTIVE,20-10-2023
+CA0017,Leukemia,Head and Neck Cancer,ICD10:C87,Pediatric Oncology,ACTIVE,11-01-2023
+CA0018,Leukemia,Genitourinary Cancer,ICD10:C23,Oncology,ACTIVE,04-05-2024
+CA0019,Lung Cancer,Gynecologic Cancer,ICD10:C50,Hematology,ACTIVE,23-10-2025
+CA0020,Prostate Cancer,GI Cancer,ICD10:C65,Pediatric Oncology,ACTIVE,05-06-2024
+CA0021,Lung Cancer,GI Cancer,ICD10:C97,Hematology,INACTIVE,11-02-2025
+CA0022,Melanoma,GI Cancer,ICD10:C15,Oncology,ACTIVE,08-05-2024
+CA0023,Leukemia,GI Cancer,ICD10:C93,Neurology,ACTIVE,11-02-2024
+CA0024,Breast Cancer,Genitourinary Cancer,ICD10:C78,Surgical Oncology,ACTIVE,26-08-2023
+CA0025,,CNS Tumor,ICD10:C45,Oncology,ACTIVE,27-06-2023
+CA0026,Brain Tumor,GI Cancer,ICD10:C81,Pediatric Oncology,INACTIVE,10-03-2023
+CA0027,Lung Cancer,Head and Neck Cancer,ICD10:C07,Hematology,ACTIVE,12-04-2023
+CA0028,Prostate Cancer,Pediatric Cancer,ICD10:C32,Pediatric Oncology,ACTIVE,11-04-2025
+CA0029,Kidney Cancer,Genitourinary Cancer,ICD10:C35,Dermatology,ACTIVE,26-10-2024
+CA0030,Kidney Cancer,Hematologic Malignancy,ICD10:C48,Radiation Oncology,ACTIVE,25-06-2025
+CA0031,Brain Tumor,Sarcoma,ICD10:C51,Hematology,INACTIVE,08-10-2024
+CA0032,Breast Cancer,Sarcoma,ICD10:C07,Oncology,ACTIVE,21-07-2025
+CA0033,Brain Tumor,Hematologic Malignancy,ICD10:C01,Pediatric Oncology,ACTIVE,02-01-2023
+CA0034,Brain Tumor,,ICD10:C09,Hematology,ACTIVE,27-08-2025
+CA0035,Leukemia,Pediatric Cancer,ICD10:C53,Gastroenterology,ACTIVE,21-08-2025
+CA0036,Breast Cancer,Head and Neck Cancer,ICD10:C53,Radiation Oncology,INACTIVE,
+CA0037,Prostate Cancer,Pediatric Cancer,ICD10:C80,,ACTIVE,02-12-2024
+CA0038,Breast Cancer,CNS Tumor,ICD10:C89,,ACTIVE,17-02-2025
+CA0039,Melanoma,Head and Neck Cancer,ICD10:C86,Radiation Oncology,ACTIVE,25-04-2024
+CA0040,Stomach Cancer,Gynecologic Cancer,ICD10:C45,Pediatric Oncology,ACTIVE,14-02-2025
+CA0041,Colorectal Cancer,Head and Neck Cancer,ICD10:C74,Neurology,INACTIVE,28-12-2024
+CA0042,Pancreatic Cancer,Genitourinary Cancer,ICD10:C33,Pediatric Oncology,ACTIVE,12-05-2023
+CA0043,Leukemia,Sarcoma,ICD10:C13,Pediatric Oncology,ACTIVE,16-03-2025
+CA0044,Colorectal Cancer,Pediatric Cancer,ICD10:C28,Surgical Oncology,ACTIVE,
+CA0045,Melanoma,CNS Tumor,ICD10:C38,Hematology,ACTIVE,29-06-2024
+CA0046,Lung Cancer,CNS Tumor,ICD10:C94,Pediatric Oncology,INACTIVE,21-10-2024
+CA0047,Brain Tumor,Hematologic Malignancy,ICD10:C51,Gastroenterology,ACTIVE,28-05-2023
+CA0048,Pancreatic Cancer,Sarcoma,ICD10:C67,Surgical Oncology,ACTIVE,02-04-2024
+CA0049,Melanoma,Gynecologic Cancer,ICD10:C28,,ACTIVE,26-06-2024
+CA0050,Stomach Cancer,Pediatric Cancer,ICD10:C94,Surgical Oncology,ACTIVE,21-06-2024
+CA0051,Kidney Cancer,Hematologic Malignancy,ICD10:C50,Dermatology,INACTIVE,27-08-2025
+CA0052,Colorectal Cancer,Gynecologic Cancer,ICD10:C59,Gastroenterology,ACTIVE,13-12-2024
+CA0053,Lung Cancer,CNS Tumor,ICD10:C27,Pediatric Oncology,ACTIVE,
+CA0054,Brain Tumor,Gynecologic Cancer,ICD10:C21,,ACTIVE,03-09-2025
+CA0055,Brain Tumor,GI Cancer,ICD10:C16,,ACTIVE,29-03-2024
+CA0056,Kidney Cancer,Skin Cancer,ICD10:C91,Pediatric Oncology,INACTIVE,18-10-2023
+CA0057,Prostate Cancer,CNS Tumor,ICD10:C08,Oncology,ACTIVE,15-05-2023
+CA0058,Ovarian Cancer,Solid Tumor,ICD10:C95,Surgical Oncology,ACTIVE,18-12-2025
+CA0059,Lung Cancer,Genitourinary Cancer,ICD10:C94,Dermatology,ACTIVE,15-01-2025
+CA0060,Melanoma,Genitourinary Cancer,ICD10:C81,Surgical Oncology,ACTIVE,09-12-2025
+CA0061,Bladder Cancer,Genitourinary Cancer,ICD10:C24,Surgical Oncology,INACTIVE,24-02-2024
+CA0062,Lung Cancer,Pediatric Cancer,ICD10:C60,Neurology,ACTIVE,16-12-2025
+CA0063,Brain Tumor,CNS Tumor,ICD10:C82,Neurology,ACTIVE,13-12-2023
+CA0064,Breast Cancer,Genitourinary Cancer,ICD10:C71,Oncology,ACTIVE,19-01-2025
+CA0065,Brain Tumor,GI Cancer,ICD10:C92,Dermatology,ACTIVE,03-05-2024
+CA0066,Prostate Cancer,Gynecologic Cancer,ICD10:C28,Radiation Oncology,INACTIVE,
+CA0067,Lymphoma,Solid Tumor,ICD10:D45,Surgical Oncology,ACTIVE,09-11-2023
+CA0068,Kidney Cancer,Head and Neck Cancer,ICD10:C18,Dermatology,ACTIVE,31-07-2025
+CA0069,Melanoma,GI Cancer,ICD10:C45,Dermatology,ACTIVE,30-12-2023
+CA0070,Leukemia,Skin Cancer,ICD10:C85,Gastroenterology,ACTIVE,30-03-2023
+CA0071,Liver Cancer,Gynecologic Cancer,ICD10:C81,Pediatric Oncology,INACTIVE,21-10-2024
+CA0072,Ovarian Cancer,Sarcoma,ICD10:D45,Pediatric Oncology,ACTIVE,19-02-2025
+CA0073,Lymphoma,Pediatric Cancer,ICD10:C93,Surgical Oncology,ACTIVE,10-01-2025
+CA0074,Brain Tumor,Pediatric Cancer,ICD10:D45,Pediatric Oncology,ACTIVE,26-05-2025
+CA0075,Lymphoma,CNS Tumor,ICD10:C52,Oncology,ACTIVE,09-09-2023
+CA0076,Ovarian Cancer,Hematologic Malignancy,ICD10:C59,Oncology,INACTIVE,19-04-2025
+CA0077,Pancreatic Cancer,GI Cancer,ICD10:C37,Radiation Oncology,ACTIVE,12-11-2023
+CA0078,Prostate Cancer,CNS Tumor,ICD10:C97,Hematology,ACTIVE,30-05-2024
+CA0079,Liver Cancer,Genitourinary Cancer,ICD10:C70,Dermatology,ACTIVE,07-02-2025
+CA0080,Colorectal Cancer,Genitourinary Cancer,ICD10:C83,Gastroenterology,ACTIVE,
+CA0081,Bladder Cancer,Head and Neck Cancer,ICD10:C16,Oncology,INACTIVE,17-01-2025
+CA0082,Liver Cancer,Genitourinary Cancer,ICD10:C91,Neurology,ACTIVE,31-12-2024
+CA0083,Prostate Cancer,GI Cancer,ICD10:C60,Gastroenterology,ACTIVE,06-12-2025
+CA0084,Lung Cancer,Solid Tumor,ICD10:C45,Dermatology,ACTIVE,03-12-2025
+CA0085,Brain Tumor,Sarcoma,ICD10:C92,Hematology,ACTIVE,11-09-2024
+CA0086,Pancreatic Cancer,Solid Tumor,ICD10:C29,Surgical Oncology,INACTIVE,16-07-2025
+CA0087,Melanoma,Genitourinary Cancer,ICD10:C34,Radiation Oncology,ACTIVE,30-06-2023
+CA0088,Lymphoma,Head and Neck Cancer,ICD10:C90,Neurology,ACTIVE,17-07-2024
+CA0089,Ovarian Cancer,Skin Cancer,ICD10:C48,Dermatology,ACTIVE,21-03-2025
+CA0090,Bladder Cancer,Head and Neck Cancer,ICD10:C87,Dermatology,ACTIVE,17-08-2024
+CA0091,Lymphoma,Solid Tumor,ICD10:C32,Radiation Oncology,INACTIVE,02-07-2025
+CA0092,Pancreatic Cancer,Hematologic Malignancy,ICD10:C54,Surgical Oncology,ACTIVE,17-08-2023
+CA0093,Brain Tumor,Genitourinary Cancer,ICD10:C86,Pediatric Oncology,ACTIVE,
+CA0094,Lung Cancer,Pediatric Cancer,ICD10:C23,Hematology,ACTIVE,06-09-2025
+CA0095,,Head and Neck Cancer,ICD10:C61,Gastroenterology,ACTIVE,24-12-2023
+CA0096,Melanoma,Head and Neck Cancer,ICD10:C00,Pediatric Oncology,INACTIVE,25-11-2025
+CA0097,Leukemia,CNS Tumor,ICD10:C95,Radiation Oncology,ACTIVE,03-11-2023
+CA0098,Colorectal Cancer,Hematologic Malignancy,ICD10:C92,Neurology,ACTIVE,13-01-2023
+CA0099,Liver Cancer,CNS Tumor,ICD10:C94,,ACTIVE,25-09-2023
+CA0100,Ovarian Cancer,Sarcoma,ICD10:C35,Oncology,ACTIVE,21-01-2025
+CA0101,Colorectal Cancer,,ICD10:C45,Neurology,INACTIVE,28-09-2025
+CA0102,Lymphoma,Pediatric Cancer,ICD10:C31,Hematology,ACTIVE,02-12-2025
+CA0103,Leukemia,Hematologic Malignancy,ICD10:C83,Gastroenterology,ACTIVE,01-05-2024
+CA0104,Breast Cancer,Head and Neck Cancer,ICD10:C38,Neurology,ACTIVE,29-01-2025
+CA0105,Kidney Cancer,Hematologic Malignancy,ICD10:C41,Radiation Oncology,ACTIVE,07-12-2025
+CA0106,Lung Cancer,Pediatric Cancer,ICD10:C61,Neurology,INACTIVE,27-11-2024
+CA0107,Liver Cancer,,ICD10:C62,Pediatric Oncology,ACTIVE,19-02-2025
+CA0108,Melanoma,,ICD10:C54,Hematology,ACTIVE,01-06-2024
+CA0109,Brain Tumor,Sarcoma,ICD10:C79,Neurology,ACTIVE,06-02-2023
+CA0110,Liver Cancer,CNS Tumor,ICD10:C81,Gastroenterology,ACTIVE,16-02-2024
+CA0111,Stomach Cancer,,ICD10:C10,Gastroenterology,INACTIVE,02-01-2023
+CA0112,Ovarian Cancer,Solid Tumor,ICD10:C84,Pediatric Oncology,ACTIVE,15-06-2024
+CA0113,Ovarian Cancer,GI Cancer,ICD10:C46,Dermatology,ACTIVE,
+CA0114,Bladder Cancer,Sarcoma,ICD10:C19,,ACTIVE,01-01-2024
+CA0115,Ovarian Cancer,GI Cancer,ICD10:C38,Dermatology,ACTIVE,19-09-2024
+CA0116,Brain Tumor,Pediatric Cancer,ICD10:C49,Neurology,INACTIVE,16-07-2024
+CA0117,Lymphoma,Genitourinary Cancer,ICD10:C07,Neurology,ACTIVE,25-10-2024
+CA0118,Brain Tumor,Hematologic Malignancy,ICD10:C10,Dermatology,ACTIVE,07-06-2024
+CA0119,Liver Cancer,Hematologic Malignancy,ICD10:D46,Oncology,ACTIVE,10-05-2024
+CA0120,Lymphoma,Hematologic Malignancy,ICD10:C72,Gastroenterology,ACTIVE,27-06-2024
+CA0121,Lung Cancer,GI Cancer,ICD10:C41,Neurology,INACTIVE,16-06-2025
+CA0122,Stomach Cancer,Pediatric Cancer,ICD10:C92,Gastroenterology,ACTIVE,07-07-2023
+CA0123,Lung Cancer,Skin Cancer,ICD10:C17,Pediatric Oncology,ACTIVE,11-12-2025
+CA0124,Pancreatic Cancer,CNS Tumor,ICD10:C67,Radiation Oncology,ACTIVE,07-10-2025
+CA0125,Lymphoma,Genitourinary Cancer,ICD10:C44,Pediatric Oncology,ACTIVE,01-07-2023
+CA0126,,GI Cancer,ICD10:C81,Radiation Oncology,INACTIVE,18-02-2024
+CA0127,Kidney Cancer,CNS Tumor,ICD10:C74,Neurology,ACTIVE,20-09-2023
+CA0128,Lung Cancer,Skin Cancer,,Neurology,ACTIVE,
+CA0129,Breast Cancer,Solid Tumor,ICD10:C84,Surgical Oncology,ACTIVE,17-08-2024
+CA0130,Bladder Cancer,Solid Tumor,ICD10:C01,Hematology,ACTIVE,31-01-2025
+CA0131,Bladder Cancer,Pediatric Cancer,ICD10:C26,Dermatology,INACTIVE,31-03-2023
+CA0132,Pancreatic Cancer,GI Cancer,ICD10:C09,Dermatology,ACTIVE,25-06-2025
+CA0133,Kidney Cancer,Head and Neck Cancer,ICD10:C83,Surgical Oncology,ACTIVE,08-02-2025
+CA0134,Brain Tumor,GI Cancer,ICD10:C37,Dermatology,ACTIVE,21-01-2025
+CA0135,Kidney Cancer,Gynecologic Cancer,ICD10:C32,Surgical Oncology,ACTIVE,27-03-2023
+CA0136,Stomach Cancer,CNS Tumor,ICD10:C77,Neurology,INACTIVE,27-08-2024
+CA0137,Lymphoma,Head and Neck Cancer,ICD10:C12,Oncology,ACTIVE,15-04-2025
+CA0138,Pancreatic Cancer,Pediatric Cancer,ICD10:C74,Oncology,ACTIVE,01-06-2025
+CA0139,Bladder Cancer,CNS Tumor,ICD10:C18,Oncology,ACTIVE,09-06-2024
+CA0140,Leukemia,Pediatric Cancer,ICD10:C29,Pediatric Oncology,ACTIVE,22-12-2024
+CA0141,Kidney Cancer,,ICD10:C23,Gastroenterology,INACTIVE,03-05-2024
+CA0142,Ovarian Cancer,Solid Tumor,ICD10:C91,Pediatric Oncology,ACTIVE,28-02-2025
+CA0143,Breast Cancer,Genitourinary Cancer,,Pediatric Oncology,ACTIVE,
+CA0144,Lymphoma,,ICD10:C44,Neurology,ACTIVE,28-01-2024
+CA0145,Ovarian Cancer,Solid Tumor,ICD10:C92,Neurology,ACTIVE,01-02-2025
+CA0146,Colorectal Cancer,Solid Tumor,ICD10:C19,Neurology,INACTIVE,10-05-2023
+CA0147,Brain Tumor,CNS Tumor,ICD10:C26,Gastroenterology,ACTIVE,21-02-2024
+CA0148,Lung Cancer,Head and Neck Cancer,ICD10:C51,Dermatology,ACTIVE,05-11-2024
+CA0149,Lymphoma,Genitourinary Cancer,ICD10:C93,Oncology,ACTIVE,25-05-2023
+CA0150,Breast Cancer,Hematologic Malignancy,ICD10:C68,Dermatology,ACTIVE,13-06-2023
+CA0151,Prostate Cancer,,ICD10:C21,Gastroenterology,INACTIVE,01-07-2025
+CA0152,Liver Cancer,CNS Tumor,ICD10:C78,Oncology,ACTIVE,16-02-2025
+CA0153,Pancreatic Cancer,Genitourinary Cancer,ICD10:C88,Hematology,ACTIVE,
+CA0154,Colorectal Cancer,Gynecologic Cancer,ICD10:C77,,ACTIVE,12-12-2025
+CA0155,Bladder Cancer,CNS Tumor,ICD10:C92,Hematology,ACTIVE,29-04-2025
+CA0156,Prostate Cancer,Head and Neck Cancer,ICD10:C11,Neurology,INACTIVE,14-10-2025
+CA0157,Leukemia,Solid Tumor,ICD10:C85,Dermatology,ACTIVE,22-02-2023
+CA0158,Leukemia,Gynecologic Cancer,ICD10:C70,Neurology,ACTIVE,09-08-2023
+CA0159,Stomach Cancer,Genitourinary Cancer,ICD10:C92,Radiation Oncology,ACTIVE,05-08-2025
+CA0160,Lymphoma,Gynecologic Cancer,ICD10:C81,Surgical Oncology,ACTIVE,04-08-2025
+CA0161,Lung Cancer,Genitourinary Cancer,ICD10:C38,Neurology,INACTIVE,
+CA0162,Colorectal Cancer,CNS Tumor,ICD10:C25,Gastroenterology,ACTIVE,
+CA0163,Lymphoma,Solid Tumor,ICD10:C63,,ACTIVE,27-08-2025
+CA0164,Leukemia,GI Cancer,ICD10:C88,Gastroenterology,ACTIVE,27-12-2023
+CA0165,Melanoma,Pediatric Cancer,ICD10:C27,Dermatology,ACTIVE,14-05-2023
+CA0166,Pancreatic Cancer,Hematologic Malignancy,ICD10:C67,,INACTIVE,19-06-2025
+CA0167,Colorectal Cancer,CNS Tumor,ICD10:C10,Radiation Oncology,ACTIVE,25-03-2025
+CA0168,Stomach Cancer,Head and Neck Cancer,ICD10:C94,Dermatology,ACTIVE,03-10-2025
+CA0169,Leukemia,CNS Tumor,ICD10:C56,Dermatology,ACTIVE,05-10-2023
+CA0170,Stomach Cancer,GI Cancer,ICD10:C85,Dermatology,ACTIVE,14-11-2025
+CA0171,,CNS Tumor,ICD10:C14,Hematology,INACTIVE,20-01-2023
+CA0172,Pancreatic Cancer,CNS Tumor,ICD10:C71,,ACTIVE,
+CA0173,Bladder Cancer,Head and Neck Cancer,ICD10:C15,Radiation Oncology,ACTIVE,15-02-2024
+CA0174,Leukemia,CNS Tumor,ICD10:C33,Hematology,ACTIVE,02-04-2025
+CA0175,Ovarian Cancer,GI Cancer,ICD10:C53,Pediatric Oncology,ACTIVE,25-03-2023
+CA0176,Kidney Cancer,GI Cancer,ICD10:C29,Dermatology,INACTIVE,25-08-2024
+CA0177,Leukemia,Hematologic Malignancy,ICD10:D46,Neurology,ACTIVE,07-11-2024
+CA0178,Prostate Cancer,Skin Cancer,ICD10:C17,Radiation Oncology,ACTIVE,04-03-2025
+CA0179,Colorectal Cancer,,ICD10:C60,Pediatric Oncology,ACTIVE,30-07-2025
+CA0180,Lung Cancer,Skin Cancer,ICD10:C63,Surgical Oncology,ACTIVE,30-08-2023
+CA0181,Colorectal Cancer,Sarcoma,ICD10:C71,Surgical Oncology,INACTIVE,04-07-2023
+CA0182,Colorectal Cancer,CNS Tumor,ICD10:C07,Neurology,ACTIVE,28-03-2024
+CA0183,Prostate Cancer,Head and Neck Cancer,ICD10:C61,Radiation Oncology,ACTIVE,07-06-2023
+CA0184,Kidney Cancer,Genitourinary Cancer,ICD10:C59,Oncology,ACTIVE,01-02-2023
+CA0185,Prostate Cancer,Solid Tumor,ICD10:C18,Hematology,ACTIVE,
+CA0186,Breast Cancer,Skin Cancer,ICD10:C89,Dermatology,INACTIVE,14-10-2025
+CA0187,Lymphoma,Sarcoma,ICD10:C62,Oncology,ACTIVE,30-06-2023
+CA0188,Stomach Cancer,Genitourinary Cancer,ICD10:C31,Neurology,ACTIVE,17-03-2024
+CA0189,Brain Tumor,Solid Tumor,ICD10:C63,Oncology,ACTIVE,19-07-2025
+CA0190,Colorectal Cancer,CNS Tumor,ICD10:C21,Oncology,ACTIVE,23-04-2023
+CA0191,Pancreatic Cancer,Solid Tumor,ICD10:C69,Pediatric Oncology,INACTIVE,14-02-2024
+CA0192,Pancreatic Cancer,Skin Cancer,ICD10:C76,Oncology,ACTIVE,18-11-2024
+CA0193,Breast Cancer,Sarcoma,ICD10:C94,Pediatric Oncology,ACTIVE,15-09-2025
+CA0194,Colorectal Cancer,Genitourinary Cancer,ICD10:C00,Neurology,ACTIVE,
+CA0195,Leukemia,Solid Tumor,ICD10:C20,Hematology,ACTIVE,05-05-2025
+CA0196,Melanoma,Solid Tumor,ICD10:C41,Oncology,INACTIVE,15-10-2023
+CA0197,Ovarian Cancer,Sarcoma,ICD10:C59,Oncology,ACTIVE,13-04-2025
+CA0198,Brain Tumor,Genitourinary Cancer,ICD10:C89,Surgical Oncology,ACTIVE,13-04-2023
+CA0199,Brain Tumor,Head and Neck Cancer,ICD10:C72,Radiation Oncology,ACTIVE,26-10-2023
+CA0200,Ovarian Cancer,Gynecologic Cancer,ICD10:C63,Gastroenterology,ACTIVE,18-10-2024
+CA0201,Colorectal Cancer,Hematologic Malignancy,ICD10:C85,Pediatric Oncology,INACTIVE,15-11-2024
+CA0202,Bladder Cancer,Hematologic Malignancy,ICD10:C37,Radiation Oncology,ACTIVE,25-01-2024
+CA0203,Stomach Cancer,Sarcoma,ICD10:C59,Surgical Oncology,ACTIVE,
+CA0204,Melanoma,Gynecologic Cancer,ICD10:C47,Neurology,ACTIVE,13-01-2023
+CA0205,Brain Tumor,,ICD10:C54,Hematology,ACTIVE,17-01-2024
+CA0206,Kidney Cancer,Sarcoma,,Radiation Oncology,INACTIVE,16-07-2024
+CA0207,Kidney Cancer,,ICD10:C86,Radiation Oncology,ACTIVE,30-11-2025
+CA0208,Bladder Cancer,Head and Neck Cancer,ICD10:C09,Hematology,ACTIVE,21-06-2024
+CA0209,Breast Cancer,Solid Tumor,ICD10:C23,Oncology,ACTIVE,27-06-2023
+CA0210,Lymphoma,GI Cancer,ICD10:C81,Hematology,ACTIVE,03-10-2024
+CA0211,Stomach Cancer,Genitourinary Cancer,ICD10:C46,Hematology,INACTIVE,24-02-2025
+CA0212,Liver Cancer,Gynecologic Cancer,ICD10:C81,Radiation Oncology,ACTIVE,06-06-2024
+CA0213,Stomach Cancer,Gynecologic Cancer,ICD10:C82,Gastroenterology,ACTIVE,03-09-2024
+CA0214,Kidney Cancer,Head and Neck Cancer,ICD10:C03,Gastroenterology,ACTIVE,19-03-2025
+CA0215,Liver Cancer,,ICD10:C02,Neurology,ACTIVE,12-11-2025
+CA0216,Melanoma,Hematologic Malignancy,ICD10:C78,Oncology,INACTIVE,10-05-2025
+CA0217,,Solid Tumor,ICD10:C05,Oncology,ACTIVE,15-04-2023
+CA0218,Leukemia,Hematologic Malignancy,ICD10:C87,Dermatology,ACTIVE,20-09-2024
+CA0219,Leukemia,GI Cancer,ICD10:C94,Radiation Oncology,ACTIVE,15-09-2024
+CA0220,Leukemia,Hematologic Malignancy,ICD10:C42,Surgical Oncology,ACTIVE,23-05-2024
+CA0221,Lung Cancer,Gynecologic Cancer,ICD10:C95,Dermatology,INACTIVE,17-02-2025
+CA0222,Lymphoma,Genitourinary Cancer,ICD10:C12,Pediatric Oncology,ACTIVE,12-06-2025
+CA0223,Kidney Cancer,Hematologic Malignancy,ICD10:C65,Radiation Oncology,ACTIVE,10-06-2024
+CA0224,Leukemia,Pediatric Cancer,ICD10:C61,Oncology,ACTIVE,16-09-2024
+CA0225,Breast Cancer,CNS Tumor,ICD10:C62,Pediatric Oncology,ACTIVE,18-02-2024
+CA0226,Prostate Cancer,Genitourinary Cancer,ICD10:C96,Hematology,INACTIVE,27-09-2023
+CA0227,Lung Cancer,Gynecologic Cancer,ICD10:C18,Hematology,ACTIVE,17-04-2023
+CA0228,Prostate Cancer,GI Cancer,ICD10:C04,Dermatology,ACTIVE,29-02-2024
+CA0229,Lymphoma,Genitourinary Cancer,ICD10:C27,Surgical Oncology,ACTIVE,04-02-2025
+CA0230,Colorectal Cancer,,ICD10:C91,Gastroenterology,ACTIVE,08-08-2025
+CA0231,Lung Cancer,Solid Tumor,ICD10:C53,Neurology,INACTIVE,28-09-2025
+CA0232,Ovarian Cancer,Head and Neck Cancer,ICD10:C80,Oncology,ACTIVE,17-10-2023
+CA0233,Brain Tumor,CNS Tumor,ICD10:C16,Oncology,ACTIVE,19-01-2025
+CA0234,Breast Cancer,Gynecologic Cancer,ICD10:C43,Surgical Oncology,ACTIVE,30-11-2024
+CA0235,Lung Cancer,,ICD10:C12,Neurology,ACTIVE,15-02-2024
+CA0236,Breast Cancer,Head and Neck Cancer,ICD10:C84,Oncology,INACTIVE,23-07-2025
+CA0237,Brain Tumor,CNS Tumor,ICD10:C46,Gastroenterology,ACTIVE,15-04-2023
+CA0238,Colorectal Cancer,Gynecologic Cancer,ICD10:C43,Oncology,ACTIVE,05-10-2024
+CA0239,Melanoma,Gynecologic Cancer,ICD10:C60,Surgical Oncology,ACTIVE,18-01-2023
+CA0240,Lung Cancer,Head and Neck Cancer,ICD10:C91,Surgical Oncology,ACTIVE,27-12-2025
+CA0241,Ovarian Cancer,Solid Tumor,ICD10:C67,Surgical Oncology,INACTIVE,19-05-2023
+CA0242,Brain Tumor,Genitourinary Cancer,ICD10:C70,Oncology,ACTIVE,17-04-2025
+CA0243,,CNS Tumor,ICD10:C98,Radiation Oncology,ACTIVE,24-10-2024
+CA0244,Lung Cancer,Genitourinary Cancer,ICD10:C26,Radiation Oncology,ACTIVE,14-03-2023
+CA0245,Stomach Cancer,Solid Tumor,ICD10:C36,Dermatology,ACTIVE,14-07-2024
+CA0246,Prostate Cancer,Genitourinary Cancer,ICD10:C55,Oncology,INACTIVE,
+CA0247,Brain Tumor,Solid Tumor,ICD10:C43,Gastroenterology,ACTIVE,18-06-2025
+CA0248,Leukemia,Head and Neck Cancer,ICD10:C54,Pediatric Oncology,ACTIVE,20-08-2024
+CA0249,Colorectal Cancer,Hematologic Malignancy,ICD10:C32,,ACTIVE,15-02-2024
+CA0250,Kidney Cancer,Solid Tumor,ICD10:C70,Pediatric Oncology,ACTIVE,04-03-2024
+CA0251,Pancreatic Cancer,GI Cancer,ICD10:C06,Gastroenterology,INACTIVE,20-07-2025
+CA0252,Ovarian Cancer,,ICD10:D46,Hematology,ACTIVE,11-04-2025
+CA0253,Brain Tumor,Hematologic Malignancy,ICD10:C37,Surgical Oncology,ACTIVE,30-06-2025
+CA0254,Ovarian Cancer,Skin Cancer,ICD10:C37,Neurology,ACTIVE,22-02-2024
+CA0255,Lymphoma,Gynecologic Cancer,ICD10:C45,Surgical Oncology,ACTIVE,21-02-2024
+CA0256,Lung Cancer,Gynecologic Cancer,ICD10:D46,Neurology,INACTIVE,29-04-2023
+CA0257,Lung Cancer,GI Cancer,,Pediatric Oncology,ACTIVE,04-01-2024
+CA0258,Stomach Cancer,Gynecologic Cancer,ICD10:C51,Neurology,ACTIVE,07-06-2025
+CA0259,Lymphoma,Skin Cancer,ICD10:C42,Gastroenterology,ACTIVE,
+CA0260,Lymphoma,Solid Tumor,ICD10:C64,Oncology,ACTIVE,11-04-2023
+CA0261,Lymphoma,GI Cancer,ICD10:C34,Surgical Oncology,INACTIVE,08-10-2023
+CA0262,Lymphoma,Gynecologic Cancer,ICD10:C64,Hematology,ACTIVE,28-05-2023
+CA0263,Pancreatic Cancer,GI Cancer,ICD10:C44,Radiation Oncology,ACTIVE,15-10-2025
+CA0264,Lung Cancer,GI Cancer,ICD10:C26,Radiation Oncology,ACTIVE,04-01-2024
+CA0265,Colorectal Cancer,Solid Tumor,ICD10:C83,Dermatology,ACTIVE,30-01-2023
+CA0266,Lung Cancer,Skin Cancer,ICD10:C63,Neurology,INACTIVE,03-12-2023
+CA0267,Bladder Cancer,Hematologic Malignancy,ICD10:C93,Radiation Oncology,ACTIVE,17-10-2025
+CA0268,Ovarian Cancer,Solid Tumor,ICD10:C15,Oncology,ACTIVE,28-03-2024
+CA0269,Bladder Cancer,CNS Tumor,ICD10:C42,Pediatric Oncology,ACTIVE,26-08-2024
+CA0270,Pancreatic Cancer,Hematologic Malignancy,ICD10:C24,Neurology,ACTIVE,08-03-2024
+CA0271,Lymphoma,Head and Neck Cancer,ICD10:C40,Dermatology,INACTIVE,30-12-2025
+CA0272,,Head and Neck Cancer,ICD10:C91,Hematology,ACTIVE,22-11-2023
+CA0273,Bladder Cancer,Genitourinary Cancer,ICD10:C38,Dermatology,ACTIVE,26-10-2023
+CA0274,Colorectal Cancer,,ICD10:C16,,ACTIVE,28-02-2024
+CA0275,Melanoma,Genitourinary Cancer,ICD10:C75,Dermatology,ACTIVE,23-11-2025
+CA0276,Breast Cancer,Head and Neck Cancer,ICD10:C81,Neurology,INACTIVE,
+CA0277,Prostate Cancer,Sarcoma,ICD10:C11,Hematology,ACTIVE,11-08-2025
+CA0278,Melanoma,Head and Neck Cancer,ICD10:C92,Hematology,ACTIVE,15-07-2023
+CA0279,Ovarian Cancer,,ICD10:C05,Neurology,ACTIVE,17-02-2024
+CA0280,Colorectal Cancer,Solid Tumor,ICD10:C51,Dermatology,ACTIVE,07-07-2023
+CA0281,Bladder Cancer,GI Cancer,ICD10:C92,Surgical Oncology,INACTIVE,14-04-2023
+CA0282,Melanoma,Sarcoma,ICD10:C70,Neurology,ACTIVE,29-04-2025
+CA0283,Breast Cancer,Skin Cancer,ICD10:C51,Surgical Oncology,ACTIVE,03-04-2024
+CA0284,Liver Cancer,CNS Tumor,ICD10:C69,Gastroenterology,ACTIVE,11-06-2024
+CA0285,Melanoma,Gynecologic Cancer,ICD10:C73,Pediatric Oncology,ACTIVE,25-06-2025
+CA0286,Pancreatic Cancer,Gynecologic Cancer,ICD10:C06,Dermatology,INACTIVE,19-05-2025
+CA0287,Kidney Cancer,Head and Neck Cancer,ICD10:C51,Surgical Oncology,ACTIVE,14-11-2023
+CA0288,Stomach Cancer,Gynecologic Cancer,ICD10:C38,Neurology,ACTIVE,27-04-2023
+CA0289,Lung Cancer,Skin Cancer,ICD10:C13,Oncology,ACTIVE,01-10-2023
+CA0290,Bladder Cancer,Hematologic Malignancy,ICD10:C00,Pediatric Oncology,ACTIVE,27-03-2023
+CA0291,Stomach Cancer,Pediatric Cancer,ICD10:C05,Oncology,INACTIVE,24-11-2023
+CA0292,Pancreatic Cancer,,ICD10:C24,Dermatology,ACTIVE,03-07-2025
+CA0293,Melanoma,,ICD10:D46,Radiation Oncology,ACTIVE,24-08-2024
+CA0294,Ovarian Cancer,Sarcoma,ICD10:C60,Surgical Oncology,ACTIVE,21-04-2024
+CA0295,Colorectal Cancer,CNS Tumor,ICD10:C77,Radiation Oncology,ACTIVE,14-10-2024
+CA0296,Ovarian Cancer,Genitourinary Cancer,ICD10:C98,Hematology,INACTIVE,12-11-2023
+CA0297,Liver Cancer,,ICD10:C84,Surgical Oncology,ACTIVE,25-09-2024
+CA0298,Prostate Cancer,Solid Tumor,ICD10:C07,Pediatric Oncology,ACTIVE,12-06-2024
+CA0299,Melanoma,Head and Neck Cancer,ICD10:C92,Radiation Oncology,ACTIVE,26-10-2024
+CA0300,Melanoma,Pediatric Cancer,ICD10:C64,Gastroenterology,ACTIVE,15-03-2024
+CA0301,Liver Cancer,Pediatric Cancer,ICD10:C69,Gastroenterology,INACTIVE,08-11-2023
+CA0302,Melanoma,Gynecologic Cancer,ICD10:C78,Surgical Oncology,ACTIVE,17-04-2024
+CA0303,Ovarian Cancer,Sarcoma,ICD10:C48,Radiation Oncology,ACTIVE,12-03-2025
+CA0304,Kidney Cancer,Genitourinary Cancer,ICD10:C78,Dermatology,ACTIVE,09-03-2023
+CA0305,Prostate Cancer,Hematologic Malignancy,ICD10:C18,Dermatology,ACTIVE,01-11-2024
+CA0306,Brain Tumor,Hematologic Malignancy,ICD10:C80,Surgical Oncology,INACTIVE,17-02-2025
+CA0307,Liver Cancer,GI Cancer,ICD10:C86,Neurology,ACTIVE,16-11-2023
+CA0308,Liver Cancer,Skin Cancer,ICD10:C89,Neurology,ACTIVE,19-08-2024
+CA0309,Liver Cancer,,ICD10:C88,Surgical Oncology,ACTIVE,02-04-2024
+CA0310,Stomach Cancer,CNS Tumor,ICD10:C76,Pediatric Oncology,ACTIVE,11-07-2023
+CA0311,Prostate Cancer,Hematologic Malignancy,ICD10:C87,Gastroenterology,INACTIVE,10-02-2024
+CA0312,Liver Cancer,,ICD10:C10,Surgical Oncology,ACTIVE,09-08-2025
+CA0313,Prostate Cancer,,ICD10:C27,Surgical Oncology,ACTIVE,01-11-2023
+CA0314,Stomach Cancer,,ICD10:C05,Gastroenterology,ACTIVE,12-01-2024
+CA0315,Leukemia,Sarcoma,ICD10:C85,Radiation Oncology,ACTIVE,30-05-2025
+CA0316,Bladder Cancer,CNS Tumor,ICD10:C81,Pediatric Oncology,INACTIVE,13-11-2024
+CA0317,Liver Cancer,Sarcoma,ICD10:C58,Gastroenterology,ACTIVE,02-04-2025
+CA0318,Prostate Cancer,Genitourinary Cancer,ICD10:C80,Dermatology,ACTIVE,23-08-2023
+CA0319,Prostate Cancer,Head and Neck Cancer,ICD10:C97,Surgical Oncology,ACTIVE,21-03-2023
+CA0320,Melanoma,Skin Cancer,ICD10:C22,Neurology,ACTIVE,21-12-2024
+CA0321,Lymphoma,CNS Tumor,ICD10:C12,Surgical Oncology,INACTIVE,08-09-2023
+CA0322,Ovarian Cancer,Pediatric Cancer,ICD10:C84,,ACTIVE,07-03-2024
+CA0323,Bladder Cancer,Hematologic Malignancy,ICD10:C23,Hematology,ACTIVE,09-12-2025
+CA0324,Breast Cancer,GI Cancer,ICD10:C04,Hematology,ACTIVE,13-12-2025
+CA0325,Breast Cancer,GI Cancer,ICD10:C53,,ACTIVE,30-05-2023
+CA0326,Liver Cancer,GI Cancer,ICD10:C91,Neurology,INACTIVE,18-08-2024
+CA0327,Pancreatic Cancer,Skin Cancer,ICD10:C12,Oncology,ACTIVE,30-09-2025
+CA0328,Lymphoma,GI Cancer,ICD10:C83,Radiation Oncology,ACTIVE,13-12-2024
+CA0329,Pancreatic Cancer,Gynecologic Cancer,ICD10:C01,Pediatric Oncology,ACTIVE,06-02-2023
+CA0330,Prostate Cancer,GI Cancer,ICD10:C47,Oncology,ACTIVE,13-10-2025
+CA0331,Bladder Cancer,GI Cancer,ICD10:D46,Neurology,INACTIVE,10-07-2023
+CA0332,Brain Tumor,CNS Tumor,ICD10:C17,Hematology,ACTIVE,15-02-2024
+CA0333,Ovarian Cancer,Head and Neck Cancer,ICD10:C92,Radiation Oncology,ACTIVE,19-09-2025
+CA0334,Lymphoma,CNS Tumor,ICD10:C39,Surgical Oncology,ACTIVE,27-07-2024
+CA0335,,Sarcoma,ICD10:C71,Dermatology,ACTIVE,12-09-2024
+CA0336,Bladder Cancer,CNS Tumor,ICD10:C90,Surgical Oncology,INACTIVE,01-07-2023
+CA0337,Ovarian Cancer,CNS Tumor,ICD10:C33,Hematology,ACTIVE,17-02-2024
+CA0338,Ovarian Cancer,Sarcoma,ICD10:C38,Hematology,ACTIVE,14-10-2023
+CA0339,Lung Cancer,GI Cancer,ICD10:C23,Dermatology,ACTIVE,21-08-2025
+CA0340,Prostate Cancer,,ICD10:C53,Pediatric Oncology,ACTIVE,09-07-2024
+CA0341,Lung Cancer,CNS Tumor,ICD10:C04,Surgical Oncology,INACTIVE,10-04-2024
+CA0342,Prostate Cancer,Gynecologic Cancer,ICD10:C40,Hematology,ACTIVE,06-09-2024
+CA0343,Lymphoma,Hematologic Malignancy,ICD10:C02,Pediatric Oncology,ACTIVE,08-03-2023
+CA0344,Prostate Cancer,Genitourinary Cancer,ICD10:C55,,ACTIVE,26-07-2023
+CA0345,Ovarian Cancer,GI Cancer,ICD10:C72,Surgical Oncology,ACTIVE,03-01-2023
+CA0346,Prostate Cancer,CNS Tumor,ICD10:C82,Pediatric Oncology,INACTIVE,06-12-2024
+CA0347,Lymphoma,Pediatric Cancer,ICD10:C74,Radiation Oncology,ACTIVE,03-02-2024
+CA0348,Brain Tumor,Pediatric Cancer,ICD10:C06,Neurology,ACTIVE,08-11-2023
+CA0349,Brain Tumor,CNS Tumor,ICD10:C63,Pediatric Oncology,ACTIVE,06-09-2024
+CA0350,Stomach Cancer,Hematologic Malignancy,ICD10:C72,Dermatology,ACTIVE,13-04-2023
+CA0351,Breast Cancer,Head and Neck Cancer,ICD10:C66,Neurology,INACTIVE,19-12-2023
+CA0352,Lymphoma,,ICD10:C05,,ACTIVE,
+CA0353,Kidney Cancer,Hematologic Malignancy,ICD10:D46,Radiation Oncology,ACTIVE,18-12-2024
+CA0354,Ovarian Cancer,,ICD10:C15,,ACTIVE,09-07-2025
+CA0355,Liver Cancer,Head and Neck Cancer,ICD10:C91,Radiation Oncology,ACTIVE,12-09-2025
+CA0356,Kidney Cancer,CNS Tumor,ICD10:C95,Oncology,INACTIVE,21-05-2024
+CA0357,Lung Cancer,Head and Neck Cancer,ICD10:C53,Dermatology,ACTIVE,05-11-2024
+CA0358,Stomach Cancer,Gynecologic Cancer,,Dermatology,ACTIVE,15-01-2025
+CA0359,Kidney Cancer,Solid Tumor,ICD10:C89,Neurology,ACTIVE,02-01-2024
+CA0360,Lung Cancer,GI Cancer,ICD10:C51,Oncology,ACTIVE,13-08-2023
+CA0361,Leukemia,CNS Tumor,ICD10:C57,Gastroenterology,INACTIVE,02-09-2024
+CA0362,Liver Cancer,Hematologic Malignancy,ICD10:C08,Surgical Oncology,ACTIVE,23-05-2023
+CA0363,Bladder Cancer,Solid Tumor,ICD10:C01,Neurology,ACTIVE,20-07-2025
+CA0364,Liver Cancer,CNS Tumor,ICD10:C87,Dermatology,ACTIVE,15-07-2023
+CA0365,Prostate Cancer,Skin Cancer,ICD10:C49,,ACTIVE,20-08-2023
+CA0366,Lymphoma,Skin Cancer,ICD10:C76,Radiation Oncology,INACTIVE,27-11-2023
+CA0367,Colorectal Cancer,CNS Tumor,ICD10:C75,Pediatric Oncology,ACTIVE,16-03-2025
+CA0368,Leukemia,Hematologic Malignancy,ICD10:C84,Hematology,ACTIVE,02-08-2025
+CA0369,Liver Cancer,Gynecologic Cancer,ICD10:C19,,ACTIVE,15-03-2023
+CA0370,Kidney Cancer,Pediatric Cancer,ICD10:C60,Surgical Oncology,ACTIVE,11-03-2023
+CA0371,Ovarian Cancer,Sarcoma,ICD10:C98,Oncology,INACTIVE,23-03-2023
+CA0372,Lung Cancer,Head and Neck Cancer,ICD10:C52,Neurology,ACTIVE,17-11-2025
+CA0373,Liver Cancer,,ICD10:C70,Oncology,ACTIVE,19-07-2023
+CA0374,Bladder Cancer,GI Cancer,ICD10:C13,Radiation Oncology,ACTIVE,25-04-2025
+CA0375,Leukemia,Solid Tumor,ICD10:C10,Neurology,ACTIVE,28-09-2023
+CA0376,Lymphoma,Hematologic Malignancy,ICD10:C82,Surgical Oncology,INACTIVE,30-04-2025
+CA0377,Leukemia,Skin Cancer,ICD10:C60,Pediatric Oncology,ACTIVE,23-12-2024
+CA0378,Bladder Cancer,Skin Cancer,ICD10:C27,,ACTIVE,06-06-2023
+CA0379,Lung Cancer,Gynecologic Cancer,ICD10:C19,Neurology,ACTIVE,06-02-2025
+CA0380,Bladder Cancer,CNS Tumor,ICD10:C80,,ACTIVE,02-12-2023
+CA0381,Colorectal Cancer,Solid Tumor,ICD10:C01,Pediatric Oncology,INACTIVE,06-01-2025
+CA0382,Colorectal Cancer,Gynecologic Cancer,ICD10:C54,Radiation Oncology,ACTIVE,14-12-2023
+CA0383,Colorectal Cancer,Gynecologic Cancer,ICD10:C00,Surgical Oncology,ACTIVE,04-07-2023
+CA0384,Breast Cancer,Sarcoma,ICD10:C01,Gastroenterology,ACTIVE,10-11-2024
+CA0385,Colorectal Cancer,Solid Tumor,ICD10:C87,Pediatric Oncology,ACTIVE,11-01-2023
+CA0386,Brain Tumor,CNS Tumor,ICD10:C85,Neurology,INACTIVE,10-09-2025
+CA0387,Lymphoma,GI Cancer,ICD10:C15,Dermatology,ACTIVE,13-09-2024
+CA0388,Liver Cancer,Solid Tumor,ICD10:C11,Oncology,ACTIVE,02-11-2023
+CA0389,Kidney Cancer,Skin Cancer,ICD10:C27,,ACTIVE,19-06-2024
+CA0390,Colorectal Cancer,CNS Tumor,ICD10:C15,Pediatric Oncology,ACTIVE,12-07-2023
+CA0391,Brain Tumor,Solid Tumor,ICD10:C16,Oncology,INACTIVE,07-08-2023
+CA0392,Stomach Cancer,Gynecologic Cancer,ICD10:C60,Oncology,ACTIVE,03-05-2024
+CA0393,Brain Tumor,Genitourinary Cancer,ICD10:C02,Surgical Oncology,ACTIVE,28-08-2023
+CA0394,Lymphoma,Gynecologic Cancer,ICD10:C35,Hematology,ACTIVE,10-11-2023
+CA0395,Kidney Cancer,Sarcoma,ICD10:C92,Oncology,ACTIVE,13-10-2025
+CA0396,Ovarian Cancer,Skin Cancer,ICD10:C72,Dermatology,INACTIVE,07-07-2024
+CA0397,Colorectal Cancer,GI Cancer,ICD10:C31,Surgical Oncology,ACTIVE,29-08-2023
+CA0398,Melanoma,Hematologic Malignancy,ICD10:C57,Dermatology,ACTIVE,26-10-2024
+CA0399,Melanoma,CNS Tumor,ICD10:C93,Hematology,ACTIVE,16-08-2025
+CA0400,Colorectal Cancer,Solid Tumor,ICD10:C95,Neurology,ACTIVE,18-05-2024
+CA0401,Breast Cancer,Head and Neck Cancer,ICD10:C23,Neurology,INACTIVE,02-12-2023
+CA0402,Breast Cancer,Pediatric Cancer,ICD10:C06,Surgical Oncology,ACTIVE,28-03-2023
+CA0403,Liver Cancer,Head and Neck Cancer,ICD10:C46,Pediatric Oncology,ACTIVE,03-11-2025
+CA0404,Bladder Cancer,Hematologic Malignancy,ICD10:C91,Hematology,ACTIVE,08-06-2024
+CA0405,Kidney Cancer,Genitourinary Cancer,ICD10:C95,Dermatology,ACTIVE,21-01-2025
+CA0406,Lung Cancer,Hematologic Malignancy,ICD10:C91,Neurology,INACTIVE,09-02-2024
+CA0407,Melanoma,Genitourinary Cancer,ICD10:C88,Gastroenterology,ACTIVE,03-08-2024
+CA0408,Bladder Cancer,Pediatric Cancer,ICD10:C18,,ACTIVE,06-04-2025
+CA0409,,Sarcoma,ICD10:C93,,ACTIVE,21-02-2024
+CA0410,Leukemia,Pediatric Cancer,ICD10:C97,Oncology,ACTIVE,18-09-2023
+CA0411,Stomach Cancer,Hematologic Malignancy,ICD10:C10,Surgical Oncology,INACTIVE,06-05-2024
+CA0412,Prostate Cancer,Sarcoma,ICD10:C37,Neurology,ACTIVE,
+CA0413,Stomach Cancer,Genitourinary Cancer,ICD10:C80,Radiation Oncology,ACTIVE,24-10-2025
+CA0414,Stomach Cancer,GI Cancer,,Gastroenterology,ACTIVE,05-05-2024
+CA0415,Prostate Cancer,Genitourinary Cancer,ICD10:C90,Surgical Oncology,ACTIVE,14-07-2023
+CA0416,Breast Cancer,,ICD10:C63,Oncology,INACTIVE,31-01-2023
+CA0417,Pancreatic Cancer,GI Cancer,ICD10:C58,Pediatric Oncology,ACTIVE,05-08-2023
+CA0418,Prostate Cancer,Genitourinary Cancer,ICD10:C85,Radiation Oncology,ACTIVE,20-04-2023
+CA0419,Pancreatic Cancer,Solid Tumor,ICD10:C32,Radiation Oncology,ACTIVE,27-09-2025
+CA0420,Melanoma,GI Cancer,ICD10:C06,Surgical Oncology,ACTIVE,07-03-2024
+CA0421,Prostate Cancer,Skin Cancer,ICD10:C91,Pediatric Oncology,INACTIVE,14-04-2024
+CA0422,Liver Cancer,Gynecologic Cancer,ICD10:C04,Surgical Oncology,ACTIVE,28-06-2023
+CA0423,Brain Tumor,Genitourinary Cancer,ICD10:C01,Oncology,ACTIVE,17-12-2023
+CA0424,Ovarian Cancer,Genitourinary Cancer,,Radiation Oncology,ACTIVE,11-11-2023
+CA0425,Pancreatic Cancer,Solid Tumor,ICD10:C01,Dermatology,ACTIVE,25-06-2024
+CA0426,Melanoma,Gynecologic Cancer,ICD10:C83,Dermatology,INACTIVE,05-03-2023
+CA0427,,CNS Tumor,ICD10:C87,Neurology,ACTIVE,18-05-2025
+CA0428,Stomach Cancer,Genitourinary Cancer,ICD10:D45,Hematology,ACTIVE,16-03-2025
+CA0429,Colorectal Cancer,,ICD10:C79,Surgical Oncology,ACTIVE,27-11-2025
+CA0430,Breast Cancer,CNS Tumor,,Pediatric Oncology,ACTIVE,13-08-2023
+CA0431,Bladder Cancer,Solid Tumor,ICD10:C49,Radiation Oncology,INACTIVE,20-08-2024
+CA0432,Ovarian Cancer,Genitourinary Cancer,ICD10:C39,Radiation Oncology,ACTIVE,05-09-2023
+CA0433,Lymphoma,Sarcoma,ICD10:C39,Gastroenterology,ACTIVE,22-06-2023
+CA0434,Kidney Cancer,Genitourinary Cancer,ICD10:C93,Gastroenterology,ACTIVE,21-03-2024
+CA0435,Brain Tumor,Hematologic Malignancy,ICD10:C76,Surgical Oncology,ACTIVE,24-04-2024
+CA0436,Stomach Cancer,Hematologic Malignancy,ICD10:C21,Surgical Oncology,INACTIVE,13-05-2024
+CA0437,Melanoma,Genitourinary Cancer,ICD10:C62,Oncology,ACTIVE,16-11-2025
+CA0438,Leukemia,Skin Cancer,ICD10:C77,Gastroenterology,ACTIVE,
+CA0439,Stomach Cancer,Gynecologic Cancer,ICD10:C07,Radiation Oncology,ACTIVE,18-05-2024
+CA0440,Melanoma,Head and Neck Cancer,ICD10:C40,Dermatology,ACTIVE,30-05-2023
+CA0441,Colorectal Cancer,Sarcoma,ICD10:C47,Pediatric Oncology,INACTIVE,21-11-2024
+CA0442,Melanoma,Sarcoma,ICD10:C73,Radiation Oncology,ACTIVE,20-07-2023
+CA0443,Colorectal Cancer,Solid Tumor,ICD10:C93,Radiation Oncology,ACTIVE,26-03-2023
+CA0444,Melanoma,Solid Tumor,ICD10:C56,Surgical Oncology,ACTIVE,16-03-2024
+CA0445,Melanoma,Pediatric Cancer,ICD10:C60,Dermatology,ACTIVE,24-12-2023
+CA0446,Breast Cancer,Sarcoma,ICD10:C86,Hematology,INACTIVE,13-09-2024
+CA0447,Stomach Cancer,Genitourinary Cancer,ICD10:C21,Neurology,ACTIVE,01-12-2024
+CA0448,Lymphoma,Hematologic Malignancy,ICD10:C18,Radiation Oncology,ACTIVE,22-06-2023
+CA0449,Liver Cancer,Skin Cancer,ICD10:C94,Radiation Oncology,ACTIVE,03-08-2025
+CA0450,Colorectal Cancer,Skin Cancer,ICD10:C14,Gastroenterology,ACTIVE,10-01-2024
+CA0451,Brain Tumor,Gynecologic Cancer,ICD10:C46,Neurology,INACTIVE,23-01-2023
+CA0452,Breast Cancer,Pediatric Cancer,ICD10:C82,Surgical Oncology,ACTIVE,12-10-2024
+CA0453,Liver Cancer,,ICD10:C20,Hematology,ACTIVE,23-04-2025
+CA0454,,Sarcoma,ICD10:C80,Pediatric Oncology,ACTIVE,13-04-2025
+CA0455,Colorectal Cancer,Gynecologic Cancer,ICD10:C94,Oncology,ACTIVE,08-03-2023
+CA0456,Colorectal Cancer,GI Cancer,ICD10:C53,Dermatology,INACTIVE,30-06-2023
+CA0457,Colorectal Cancer,Sarcoma,ICD10:C61,Gastroenterology,ACTIVE,16-05-2024
+CA0458,Lymphoma,Pediatric Cancer,ICD10:C49,Surgical Oncology,ACTIVE,31-10-2023
+CA0459,Brain Tumor,Sarcoma,ICD10:C91,Oncology,ACTIVE,13-11-2025
+CA0460,Bladder Cancer,Hematologic Malignancy,ICD10:C92,Oncology,ACTIVE,09-12-2023
+CA0461,Lung Cancer,Hematologic Malignancy,ICD10:C57,Pediatric Oncology,INACTIVE,06-11-2023
+CA0462,Melanoma,Genitourinary Cancer,ICD10:C34,Pediatric Oncology,ACTIVE,06-12-2024
+CA0463,Breast Cancer,Head and Neck Cancer,ICD10:C92,Surgical Oncology,ACTIVE,15-10-2023
+CA0464,Ovarian Cancer,CNS Tumor,ICD10:C96,Hematology,ACTIVE,22-02-2024
+CA0465,Kidney Cancer,GI Cancer,ICD10:C72,Pediatric Oncology,ACTIVE,10-02-2024
+CA0466,Melanoma,Sarcoma,ICD10:C42,Gastroenterology,INACTIVE,25-03-2024
+CA0467,Melanoma,Solid Tumor,ICD10:C37,Hematology,ACTIVE,09-11-2024
+CA0468,Melanoma,Head and Neck Cancer,ICD10:C35,Radiation Oncology,ACTIVE,17-05-2023
+CA0469,Lymphoma,Gynecologic Cancer,ICD10:C07,Dermatology,ACTIVE,06-01-2023
+CA0470,Liver Cancer,Solid Tumor,ICD10:C79,Gastroenterology,ACTIVE,09-09-2025
+CA0471,Liver Cancer,Skin Cancer,ICD10:C83,Gastroenterology,INACTIVE,19-03-2023
+CA0472,Lung Cancer,,ICD10:C90,,ACTIVE,15-10-2025
+CA0473,Melanoma,Hematologic Malignancy,ICD10:C94,Pediatric Oncology,ACTIVE,12-12-2025
+CA0474,Breast Cancer,Skin Cancer,ICD10:D46,Radiation Oncology,ACTIVE,06-11-2024
+CA0475,Prostate Cancer,Sarcoma,ICD10:C76,Hematology,ACTIVE,22-05-2023
+CA0476,Prostate Cancer,CNS Tumor,ICD10:C42,Oncology,INACTIVE,09-05-2023
+CA0477,Pancreatic Cancer,Skin Cancer,ICD10:C77,Oncology,ACTIVE,12-02-2024
+CA0478,Breast Cancer,Genitourinary Cancer,ICD10:C92,Gastroenterology,ACTIVE,14-04-2023
+CA0479,Liver Cancer,Skin Cancer,ICD10:C01,Gastroenterology,ACTIVE,18-01-2025
+CA0480,Lung Cancer,CNS Tumor,ICD10:C19,Hematology,ACTIVE,22-04-2025
+CA0481,Melanoma,Head and Neck Cancer,ICD10:C76,Dermatology,INACTIVE,09-07-2023
+CA0482,Lymphoma,Sarcoma,ICD10:C39,Pediatric Oncology,ACTIVE,16-12-2024
+CA0483,Melanoma,Skin Cancer,ICD10:C74,Hematology,ACTIVE,29-11-2023
+CA0484,Breast Cancer,CNS Tumor,ICD10:C54,Gastroenterology,ACTIVE,05-10-2025
+CA0485,Liver Cancer,Solid Tumor,ICD10:C31,Neurology,ACTIVE,13-10-2025
+CA0486,Lung Cancer,Genitourinary Cancer,ICD10:C48,Gastroenterology,INACTIVE,04-10-2023
+CA0487,Lymphoma,Pediatric Cancer,ICD10:C49,Surgical Oncology,ACTIVE,15-06-2024
+CA0488,,Sarcoma,ICD10:C87,Dermatology,ACTIVE,12-09-2024
+CA0489,Brain Tumor,Genitourinary Cancer,ICD10:C48,Oncology,ACTIVE,19-04-2023
+CA0490,Melanoma,Gynecologic Cancer,ICD10:C77,Dermatology,ACTIVE,12-08-2025
+CA0491,Brain Tumor,Hematologic Malignancy,ICD10:C98,Hematology,INACTIVE,04-12-2023
+CA0492,Melanoma,Sarcoma,ICD10:C29,Pediatric Oncology,ACTIVE,10-06-2025
+CA0493,Prostate Cancer,CNS Tumor,ICD10:C95,Pediatric Oncology,ACTIVE,01-03-2025
+CA0494,Bladder Cancer,CNS Tumor,,Surgical Oncology,ACTIVE,16-11-2025
+CA0495,Pancreatic Cancer,Solid Tumor,ICD10:C36,Hematology,ACTIVE,
+CA0496,Lymphoma,Pediatric Cancer,ICD10:C88,Radiation Oncology,INACTIVE,24-12-2025
+CA0497,Melanoma,Solid Tumor,ICD10:C00,Oncology,ACTIVE,26-08-2023
+CA0498,Melanoma,Gynecologic Cancer,ICD10:C41,Oncology,ACTIVE,20-05-2023
+CA0499,Liver Cancer,Hematologic Malignancy,ICD10:C33,Neurology,ACTIVE,31-05-2024
+CA0500,Lymphoma,,ICD10:C34,Radiation Oncology,ACTIVE,20-04-2024
+CA0501,Melanoma,Skin Cancer,ICD10:C54,Pediatric Oncology,INACTIVE,06-05-2024
+CA0502,Prostate Cancer,Head and Neck Cancer,ICD10:C20,Dermatology,ACTIVE,10-02-2024
+CA0503,Bladder Cancer,Pediatric Cancer,ICD10:C75,Radiation Oncology,ACTIVE,26-07-2025
+CA0504,Melanoma,GI Cancer,ICD10:D45,Radiation Oncology,ACTIVE,29-04-2024
+CA0505,Pancreatic Cancer,Genitourinary Cancer,ICD10:C97,Hematology,ACTIVE,
+CA0506,Melanoma,GI Cancer,ICD10:C92,Pediatric Oncology,INACTIVE,13-04-2023
+CA0507,Prostate Cancer,Skin Cancer,ICD10:C05,Dermatology,ACTIVE,13-03-2025
+CA0508,Stomach Cancer,CNS Tumor,,Neurology,ACTIVE,19-03-2025
+CA0509,Lymphoma,Genitourinary Cancer,ICD10:C18,Radiation Oncology,ACTIVE,
+CA0510,Colorectal Cancer,Genitourinary Cancer,ICD10:C95,Dermatology,ACTIVE,15-02-2025
+CA0511,Leukemia,Gynecologic Cancer,ICD10:C73,Dermatology,INACTIVE,11-04-2025
+CA0512,Lung Cancer,Head and Neck Cancer,ICD10:C18,Surgical Oncology,ACTIVE,28-06-2023
+CA0513,Leukemia,Pediatric Cancer,ICD10:C35,,ACTIVE,12-04-2024
+CA0514,Lymphoma,Head and Neck Cancer,ICD10:C94,Radiation Oncology,ACTIVE,26-11-2024
+CA0515,Ovarian Cancer,Sarcoma,ICD10:C95,Dermatology,ACTIVE,23-05-2025
+CA0516,Lung Cancer,Solid Tumor,ICD10:C70,Pediatric Oncology,INACTIVE,16-09-2024
+CA0517,Kidney Cancer,Solid Tumor,ICD10:C87,Surgical Oncology,ACTIVE,10-01-2023
+CA0518,Prostate Cancer,Skin Cancer,ICD10:C91,Oncology,ACTIVE,07-09-2024
+CA0519,Leukemia,Head and Neck Cancer,ICD10:C63,Oncology,ACTIVE,28-09-2025
+CA0520,Lung Cancer,Head and Neck Cancer,ICD10:C44,Hematology,ACTIVE,03-02-2023
+CA0521,Prostate Cancer,CNS Tumor,ICD10:C68,Neurology,INACTIVE,15-08-2023
+CA0522,Kidney Cancer,Head and Neck Cancer,ICD10:C10,Oncology,ACTIVE,31-08-2025
+CA0523,Pancreatic Cancer,Skin Cancer,ICD10:C69,Surgical Oncology,ACTIVE,07-05-2025
+CA0524,Liver Cancer,Head and Neck Cancer,ICD10:C70,Gastroenterology,ACTIVE,21-04-2025
+CA0525,Lung Cancer,Sarcoma,ICD10:C62,Neurology,ACTIVE,05-09-2024
+CA0526,Liver Cancer,Head and Neck Cancer,ICD10:C94,Gastroenterology,INACTIVE,25-07-2025
+CA0527,Colorectal Cancer,Genitourinary Cancer,ICD10:C48,Radiation Oncology,ACTIVE,26-10-2023
+CA0528,Bladder Cancer,Hematologic Malignancy,ICD10:C25,Pediatric Oncology,ACTIVE,17-11-2024
+CA0529,Kidney Cancer,Hematologic Malignancy,ICD10:C92,Hematology,ACTIVE,13-03-2024
+CA0530,Kidney Cancer,Sarcoma,ICD10:C96,Radiation Oncology,ACTIVE,20-06-2023
+CA0531,Ovarian Cancer,Gynecologic Cancer,ICD10:C92,Surgical Oncology,INACTIVE,25-12-2024
+CA0532,Colorectal Cancer,Genitourinary Cancer,ICD10:C29,Radiation Oncology,ACTIVE,17-03-2025
+CA0533,Pancreatic Cancer,Gynecologic Cancer,ICD10:C39,Radiation Oncology,ACTIVE,12-08-2025
+CA0534,Colorectal Cancer,Hematologic Malignancy,ICD10:C77,Gastroenterology,ACTIVE,08-03-2023
+CA0535,Lymphoma,Head and Neck Cancer,ICD10:C07,Neurology,ACTIVE,21-08-2024
+CA0536,Prostate Cancer,Pediatric Cancer,ICD10:C86,Hematology,INACTIVE,18-11-2024
+CA0537,Bladder Cancer,Pediatric Cancer,ICD10:C50,Oncology,ACTIVE,30-06-2023
+CA0538,Lung Cancer,Solid Tumor,ICD10:C59,Gastroenterology,ACTIVE,09-07-2024
+CA0539,Leukemia,Solid Tumor,ICD10:C90,Gastroenterology,ACTIVE,19-01-2024
+CA0540,Lymphoma,Sarcoma,ICD10:C26,Surgical Oncology,ACTIVE,24-06-2025
+CA0541,Colorectal Cancer,Hematologic Malignancy,ICD10:C32,,INACTIVE,14-04-2025
+CA0542,Kidney Cancer,Gynecologic Cancer,ICD10:C75,Dermatology,ACTIVE,10-05-2024
+CA0543,,Pediatric Cancer,ICD10:C96,Oncology,ACTIVE,05-09-2023
+CA0544,Prostate Cancer,Hematologic Malignancy,ICD10:C01,Oncology,ACTIVE,19-03-2024
+CA0545,Colorectal Cancer,Solid Tumor,ICD10:C93,Neurology,ACTIVE,27-03-2023
+CA0546,Bladder Cancer,Pediatric Cancer,ICD10:C49,Radiation Oncology,INACTIVE,08-02-2025
+CA0547,Leukemia,Genitourinary Cancer,ICD10:C58,Pediatric Oncology,ACTIVE,13-01-2024
+CA0548,Melanoma,Sarcoma,ICD10:C69,Hematology,ACTIVE,09-03-2025
+CA0549,Leukemia,Solid Tumor,ICD10:C11,Oncology,ACTIVE,09-07-2024
+CA0550,Ovarian Cancer,Hematologic Malignancy,ICD10:C68,Neurology,ACTIVE,12-11-2024
+CA0551,Leukemia,Skin Cancer,ICD10:C95,Dermatology,INACTIVE,06-11-2023
+CA0552,Prostate Cancer,Hematologic Malignancy,ICD10:C45,Hematology,ACTIVE,12-01-2025
+CA0553,Ovarian Cancer,CNS Tumor,ICD10:C98,Gastroenterology,ACTIVE,09-12-2023
+CA0554,Ovarian Cancer,Sarcoma,ICD10:C08,Oncology,ACTIVE,04-04-2024
+CA0555,Lung Cancer,Head and Neck Cancer,ICD10:C29,Radiation Oncology,ACTIVE,20-12-2024
+CA0556,Bladder Cancer,GI Cancer,ICD10:C50,Radiation Oncology,INACTIVE,18-03-2025
+CA0557,Ovarian Cancer,Sarcoma,ICD10:C74,Neurology,ACTIVE,23-09-2024
+CA0558,Breast Cancer,CNS Tumor,ICD10:C66,Pediatric Oncology,ACTIVE,20-10-2025
+CA0559,Ovarian Cancer,Hematologic Malignancy,ICD10:C33,Oncology,ACTIVE,14-10-2024
+CA0560,Melanoma,Gynecologic Cancer,,Gastroenterology,ACTIVE,03-11-2025
+CA0561,Lymphoma,Skin Cancer,ICD10:C41,Dermatology,INACTIVE,23-01-2024
+CA0562,Lymphoma,GI Cancer,ICD10:C61,Surgical Oncology,ACTIVE,29-11-2023
+CA0563,Bladder Cancer,,,Gastroenterology,ACTIVE,11-03-2025
+CA0564,Breast Cancer,Gynecologic Cancer,ICD10:C75,Hematology,ACTIVE,15-12-2025
+CA0565,Leukemia,Skin Cancer,ICD10:C25,Dermatology,ACTIVE,19-01-2023
+CA0566,Ovarian Cancer,GI Cancer,ICD10:C24,Gastroenterology,INACTIVE,01-01-2023
+CA0567,Melanoma,Head and Neck Cancer,ICD10:C27,,ACTIVE,26-12-2023
+CA0568,Brain Tumor,Sarcoma,ICD10:C24,Radiation Oncology,ACTIVE,01-08-2023
+CA0569,Pancreatic Cancer,GI Cancer,ICD10:C11,Neurology,ACTIVE,18-05-2024
+CA0570,Melanoma,Pediatric Cancer,ICD10:C23,,ACTIVE,19-07-2025
+CA0571,Lung Cancer,Head and Neck Cancer,ICD10:C95,Oncology,INACTIVE,28-05-2024
+CA0572,Lung Cancer,CNS Tumor,ICD10:C89,Dermatology,ACTIVE,22-12-2024
+CA0573,Liver Cancer,Skin Cancer,ICD10:C37,Pediatric Oncology,ACTIVE,26-07-2023
+CA0574,Prostate Cancer,GI Cancer,ICD10:C46,Neurology,ACTIVE,18-11-2025
+CA0575,Lung Cancer,Skin Cancer,ICD10:C73,Dermatology,ACTIVE,10-02-2025
+CA0576,Lung Cancer,,ICD10:C72,Gastroenterology,INACTIVE,04-10-2023
+CA0577,Pancreatic Cancer,CNS Tumor,ICD10:C45,Radiation Oncology,ACTIVE,02-06-2024
+CA0578,Pancreatic Cancer,Gynecologic Cancer,ICD10:C51,Pediatric Oncology,ACTIVE,02-05-2025
+CA0579,Breast Cancer,Gynecologic Cancer,ICD10:C91,Dermatology,ACTIVE,05-06-2023
+CA0580,Liver Cancer,Solid Tumor,ICD10:C66,Oncology,ACTIVE,19-11-2025
+CA0581,Colorectal Cancer,CNS Tumor,ICD10:C19,Surgical Oncology,INACTIVE,09-11-2024
+CA0582,Pancreatic Cancer,Sarcoma,ICD10:C31,Surgical Oncology,ACTIVE,28-06-2025
+CA0583,Liver Cancer,Genitourinary Cancer,ICD10:C05,Gastroenterology,ACTIVE,29-06-2024
+CA0584,Colorectal Cancer,Sarcoma,ICD10:C63,Hematology,ACTIVE,
+CA0585,Stomach Cancer,GI Cancer,ICD10:C47,,ACTIVE,11-01-2025
+CA0586,Leukemia,Gynecologic Cancer,ICD10:C13,Dermatology,INACTIVE,17-09-2024
+CA0587,Stomach Cancer,Genitourinary Cancer,ICD10:C47,Neurology,ACTIVE,08-02-2025
+CA0588,Kidney Cancer,Sarcoma,ICD10:C80,Dermatology,ACTIVE,05-12-2025
+CA0589,Stomach Cancer,,ICD10:C59,Surgical Oncology,ACTIVE,03-05-2023
+CA0590,Pancreatic Cancer,Hematologic Malignancy,,Gastroenterology,ACTIVE,17-10-2025
+CA0591,Leukemia,Pediatric Cancer,ICD10:C10,Neurology,INACTIVE,07-10-2025
+CA0592,Colorectal Cancer,Solid Tumor,ICD10:C19,Pediatric Oncology,ACTIVE,14-01-2025
+CA0593,Melanoma,Gynecologic Cancer,ICD10:C40,Hematology,ACTIVE,06-02-2023
+CA0594,Melanoma,Head and Neck Cancer,ICD10:C76,Surgical Oncology,ACTIVE,27-04-2023
+CA0595,Brain Tumor,Pediatric Cancer,ICD10:C03,Radiation Oncology,ACTIVE,01-09-2023
+CA0596,Lymphoma,Pediatric Cancer,ICD10:C44,Surgical Oncology,INACTIVE,11-02-2025
+CA0597,Bladder Cancer,Skin Cancer,ICD10:C35,Hematology,ACTIVE,05-07-2025
+CA0598,Ovarian Cancer,Hematologic Malignancy,ICD10:C66,Surgical Oncology,ACTIVE,29-09-2024
+CA0599,Lung Cancer,GI Cancer,ICD10:C77,Pediatric Oncology,ACTIVE,
+CA0600,Pancreatic Cancer,Pediatric Cancer,ICD10:C02,Hematology,ACTIVE,08-11-2023
+CA0601,Breast Cancer,Genitourinary Cancer,ICD10:C12,Surgical Oncology,INACTIVE,28-07-2025
+CA0602,Liver Cancer,Gynecologic Cancer,ICD10:C04,,ACTIVE,13-03-2023
+CA0603,Bladder Cancer,GI Cancer,ICD10:C26,Gastroenterology,ACTIVE,28-10-2024
+CA0604,Colorectal Cancer,Genitourinary Cancer,ICD10:C72,Surgical Oncology,ACTIVE,15-09-2025
+CA0605,Leukemia,Gynecologic Cancer,ICD10:C62,Gastroenterology,ACTIVE,08-10-2023
+CA0606,Lung Cancer,Skin Cancer,ICD10:C75,Surgical Oncology,INACTIVE,15-01-2023
+CA0607,Pancreatic Cancer,Sarcoma,ICD10:C72,Hematology,ACTIVE,09-07-2024
+CA0608,Breast Cancer,Gynecologic Cancer,ICD10:C27,Hematology,ACTIVE,23-10-2023
+CA0609,Kidney Cancer,Gynecologic Cancer,ICD10:C33,,ACTIVE,20-01-2024
+CA0610,Lung Cancer,Hematologic Malignancy,ICD10:C91,Hematology,ACTIVE,06-11-2025
+CA0611,Liver Cancer,Head and Neck Cancer,ICD10:C35,Gastroenterology,INACTIVE,06-04-2023
+CA0612,Pancreatic Cancer,CNS Tumor,ICD10:C54,Radiation Oncology,ACTIVE,14-03-2025
+CA0613,Lung Cancer,Sarcoma,ICD10:C12,Hematology,ACTIVE,22-12-2023
+CA0614,Brain Tumor,Skin Cancer,ICD10:C57,Hematology,ACTIVE,29-07-2024
+CA0615,Stomach Cancer,Solid Tumor,ICD10:C98,Gastroenterology,ACTIVE,10-05-2024
+CA0616,Prostate Cancer,GI Cancer,ICD10:C75,,INACTIVE,19-08-2024
+CA0617,Lung Cancer,Pediatric Cancer,ICD10:D45,Radiation Oncology,ACTIVE,22-02-2023
+CA0618,Pancreatic Cancer,GI Cancer,ICD10:C77,Surgical Oncology,ACTIVE,11-05-2025
+CA0619,Stomach Cancer,GI Cancer,ICD10:C16,Gastroenterology,ACTIVE,14-04-2025
+CA0620,Lung Cancer,Skin Cancer,ICD10:C32,Hematology,ACTIVE,22-06-2023
+CA0621,Lymphoma,Gynecologic Cancer,ICD10:C04,Radiation Oncology,INACTIVE,18-02-2025
+CA0622,Breast Cancer,Solid Tumor,ICD10:C43,Dermatology,ACTIVE,06-10-2025
+CA0623,Ovarian Cancer,,ICD10:C25,Oncology,ACTIVE,07-01-2025
+CA0624,Melanoma,CNS Tumor,,Neurology,ACTIVE,22-07-2024
+CA0625,Leukemia,,ICD10:C48,Surgical Oncology,ACTIVE,25-10-2024
+CA0626,Pancreatic Cancer,GI Cancer,ICD10:C10,Oncology,INACTIVE,28-11-2023
+CA0627,Brain Tumor,Skin Cancer,ICD10:C03,Dermatology,ACTIVE,
+CA0628,Colorectal Cancer,Genitourinary Cancer,ICD10:C06,Oncology,ACTIVE,09-04-2023
+CA0629,Breast Cancer,Genitourinary Cancer,ICD10:C04,Oncology,ACTIVE,26-12-2025
+CA0630,Melanoma,Pediatric Cancer,ICD10:C71,Surgical Oncology,ACTIVE,12-12-2024
+CA0631,Bladder Cancer,Gynecologic Cancer,ICD10:C47,Gastroenterology,INACTIVE,14-10-2023
+CA0632,Prostate Cancer,Solid Tumor,ICD10:C90,Pediatric Oncology,ACTIVE,16-02-2024
+CA0633,Lung Cancer,Sarcoma,,Hematology,ACTIVE,22-11-2025
+CA0634,Colorectal Cancer,Head and Neck Cancer,ICD10:C62,Radiation Oncology,ACTIVE,07-05-2023
+CA0635,Pancreatic Cancer,CNS Tumor,ICD10:C08,Neurology,ACTIVE,29-11-2023
+CA0636,Breast Cancer,Skin Cancer,ICD10:C76,,INACTIVE,22-09-2024
+CA0637,Colorectal Cancer,Solid Tumor,ICD10:C81,Surgical Oncology,ACTIVE,02-12-2025
+CA0638,Prostate Cancer,Solid Tumor,ICD10:C50,Hematology,ACTIVE,
+CA0639,Pancreatic Cancer,Solid Tumor,ICD10:C15,Dermatology,ACTIVE,30-09-2024
+CA0640,Kidney Cancer,Solid Tumor,ICD10:C90,Radiation Oncology,ACTIVE,20-04-2023
+CA0641,Pancreatic Cancer,Skin Cancer,ICD10:C11,Dermatology,INACTIVE,01-09-2024
+CA0642,Melanoma,Gynecologic Cancer,ICD10:C32,Dermatology,ACTIVE,23-02-2025
+CA0643,Liver Cancer,GI Cancer,ICD10:C40,Oncology,ACTIVE,07-01-2025
+CA0644,Prostate Cancer,,ICD10:C72,Pediatric Oncology,ACTIVE,19-01-2024
+CA0645,Pancreatic Cancer,Pediatric Cancer,ICD10:C29,Hematology,ACTIVE,11-07-2024
+CA0646,Lymphoma,Gynecologic Cancer,ICD10:C82,Surgical Oncology,INACTIVE,25-09-2024
+CA0647,Melanoma,Pediatric Cancer,ICD10:C11,Dermatology,ACTIVE,30-08-2025
+CA0648,Kidney Cancer,CNS Tumor,ICD10:C85,Dermatology,ACTIVE,09-02-2024
+CA0649,Colorectal Cancer,Genitourinary Cancer,ICD10:C64,Gastroenterology,ACTIVE,19-10-2024
+CA0650,Pancreatic Cancer,Skin Cancer,ICD10:C50,Oncology,ACTIVE,16-06-2025
+CA0651,,GI Cancer,ICD10:C23,Dermatology,INACTIVE,05-04-2025
+CA0652,Liver Cancer,Skin Cancer,ICD10:C57,Hematology,ACTIVE,11-08-2023
+CA0653,Breast Cancer,Sarcoma,ICD10:C20,Dermatology,ACTIVE,16-06-2024
+CA0654,Pancreatic Cancer,CNS Tumor,ICD10:C47,Dermatology,ACTIVE,10-01-2025
+CA0655,Breast Cancer,,ICD10:C30,Hematology,ACTIVE,17-03-2025
+CA0656,Breast Cancer,Skin Cancer,ICD10:C92,Oncology,INACTIVE,16-10-2024
+CA0657,Breast Cancer,Head and Neck Cancer,ICD10:C28,Surgical Oncology,ACTIVE,28-02-2025
+CA0658,Bladder Cancer,Sarcoma,ICD10:C22,Pediatric Oncology,ACTIVE,25-08-2025
+CA0659,Melanoma,Sarcoma,ICD10:C04,Dermatology,ACTIVE,30-06-2024
+CA0660,Melanoma,Solid Tumor,ICD10:C32,Surgical Oncology,ACTIVE,19-08-2023
+CA0661,Prostate Cancer,CNS Tumor,ICD10:C45,Gastroenterology,INACTIVE,22-02-2024
+CA0662,Melanoma,Sarcoma,ICD10:C07,Oncology,ACTIVE,11-07-2025
+CA0663,Lymphoma,Head and Neck Cancer,ICD10:C70,Gastroenterology,ACTIVE,23-10-2025
+CA0664,Prostate Cancer,Hematologic Malignancy,ICD10:C03,Hematology,ACTIVE,16-04-2025
+CA0665,Lymphoma,Hematologic Malignancy,ICD10:C06,Oncology,ACTIVE,24-11-2023
+CA0666,Lung Cancer,Sarcoma,ICD10:C33,Gastroenterology,INACTIVE,06-10-2024
+CA0667,Kidney Cancer,GI Cancer,ICD10:C92,Hematology,ACTIVE,01-04-2023
+CA0668,Stomach Cancer,Genitourinary Cancer,ICD10:C65,Hematology,ACTIVE,
+CA0669,Kidney Cancer,GI Cancer,ICD10:C90,Pediatric Oncology,ACTIVE,25-07-2024
+CA0670,Leukemia,Solid Tumor,ICD10:C94,Radiation Oncology,ACTIVE,21-08-2025
+CA0671,Kidney Cancer,Solid Tumor,ICD10:C82,Radiation Oncology,INACTIVE,23-04-2025
+CA0672,Lymphoma,Pediatric Cancer,ICD10:C97,Pediatric Oncology,ACTIVE,06-06-2023
+CA0673,Melanoma,Gynecologic Cancer,ICD10:C61,Neurology,ACTIVE,17-07-2024
+CA0674,Stomach Cancer,Skin Cancer,ICD10:C07,Radiation Oncology,ACTIVE,13-03-2025
+CA0675,Leukemia,Skin Cancer,ICD10:C12,Pediatric Oncology,ACTIVE,12-01-2025
+CA0676,Melanoma,Head and Neck Cancer,ICD10:C18,Pediatric Oncology,INACTIVE,21-03-2025
+CA0677,Pancreatic Cancer,Skin Cancer,ICD10:C40,Gastroenterology,ACTIVE,20-12-2025
+CA0678,Bladder Cancer,Pediatric Cancer,ICD10:C96,Oncology,ACTIVE,13-08-2024
+CA0679,Prostate Cancer,Head and Neck Cancer,ICD10:C00,Oncology,ACTIVE,06-09-2023
+CA0680,Prostate Cancer,CNS Tumor,ICD10:C25,Dermatology,ACTIVE,15-06-2024
+CA0681,Ovarian Cancer,Sarcoma,ICD10:C86,Radiation Oncology,INACTIVE,09-07-2025
+CA0682,Prostate Cancer,Solid Tumor,ICD10:C95,Gastroenterology,ACTIVE,25-01-2023
+CA0683,Stomach Cancer,Solid Tumor,ICD10:C38,Gastroenterology,ACTIVE,26-03-2023
+CA0684,Bladder Cancer,Solid Tumor,ICD10:C75,Oncology,ACTIVE,25-12-2025
+CA0685,Bladder Cancer,Pediatric Cancer,ICD10:C75,Oncology,ACTIVE,17-09-2024
+CA0686,Kidney Cancer,Solid Tumor,ICD10:C56,Hematology,INACTIVE,25-12-2024
+CA0687,Colorectal Cancer,Genitourinary Cancer,ICD10:C97,Radiation Oncology,ACTIVE,06-01-2025
+CA0688,Leukemia,Sarcoma,ICD10:C83,Neurology,ACTIVE,27-06-2024
+CA0689,Ovarian Cancer,CNS Tumor,ICD10:C13,Gastroenterology,ACTIVE,13-05-2024
+CA0690,Breast Cancer,Sarcoma,ICD10:C60,Radiation Oncology,ACTIVE,24-05-2023
+CA0691,Stomach Cancer,Solid Tumor,ICD10:C41,Gastroenterology,INACTIVE,17-07-2023
+CA0692,Colorectal Cancer,Hematologic Malignancy,ICD10:C47,Neurology,ACTIVE,25-04-2025
+CA0693,Breast Cancer,Solid Tumor,ICD10:C32,Surgical Oncology,ACTIVE,16-08-2023
+CA0694,Lung Cancer,Skin Cancer,ICD10:C49,Hematology,ACTIVE,20-09-2024
+CA0695,Kidney Cancer,Pediatric Cancer,ICD10:C15,Dermatology,ACTIVE,06-12-2023
+CA0696,Bladder Cancer,CNS Tumor,ICD10:C47,Dermatology,INACTIVE,28-12-2023
+CA0697,Pancreatic Cancer,Sarcoma,ICD10:C61,Surgical Oncology,ACTIVE,30-08-2023
+CA0698,Leukemia,Genitourinary Cancer,ICD10:C48,Pediatric Oncology,ACTIVE,07-04-2025
+CA0699,Colorectal Cancer,CNS Tumor,ICD10:C21,Radiation Oncology,ACTIVE,18-03-2025
+CA0700,Breast Cancer,Pediatric Cancer,ICD10:C56,Oncology,ACTIVE,30-11-2024
+CA0701,Lung Cancer,Skin Cancer,ICD10:C30,Surgical Oncology,INACTIVE,30-03-2025
+CA0702,Kidney Cancer,Pediatric Cancer,ICD10:C95,Radiation Oncology,ACTIVE,14-03-2025
+CA0703,Stomach Cancer,Genitourinary Cancer,ICD10:C18,Dermatology,ACTIVE,20-10-2025
+CA0704,Leukemia,Skin Cancer,ICD10:C86,Gastroenterology,ACTIVE,20-11-2024
+CA0705,Stomach Cancer,Sarcoma,ICD10:C01,Dermatology,ACTIVE,17-12-2024
+CA0706,Melanoma,Pediatric Cancer,ICD10:C59,Gastroenterology,INACTIVE,16-01-2024
+CA0707,Kidney Cancer,,ICD10:C91,Neurology,ACTIVE,21-10-2023
+CA0708,Pancreatic Cancer,Hematologic Malignancy,ICD10:C24,Dermatology,ACTIVE,25-12-2025
+CA0709,Brain Tumor,GI Cancer,ICD10:C94,,ACTIVE,03-12-2025
+CA0710,Prostate Cancer,Solid Tumor,ICD10:C04,Oncology,ACTIVE,27-04-2025
+CA0711,Bladder Cancer,Head and Neck Cancer,ICD10:C20,Dermatology,INACTIVE,14-08-2024
+CA0712,Pancreatic Cancer,Pediatric Cancer,ICD10:C28,Gastroenterology,ACTIVE,
+CA0713,Breast Cancer,Solid Tumor,ICD10:C09,Dermatology,ACTIVE,12-03-2024
+CA0714,Lymphoma,Genitourinary Cancer,ICD10:C79,Surgical Oncology,ACTIVE,24-11-2024
+CA0715,Colorectal Cancer,Genitourinary Cancer,ICD10:C47,,ACTIVE,16-05-2023
+CA0716,Colorectal Cancer,Head and Neck Cancer,ICD10:C95,Surgical Oncology,INACTIVE,26-04-2025
+CA0717,Pancreatic Cancer,Hematologic Malignancy,ICD10:C17,,ACTIVE,17-05-2023
+CA0718,Lymphoma,Head and Neck Cancer,ICD10:C91,Oncology,ACTIVE,25-10-2025
+CA0719,Breast Cancer,Sarcoma,ICD10:C57,Radiation Oncology,ACTIVE,07-01-2023
+CA0720,Pancreatic Cancer,CNS Tumor,ICD10:C12,Radiation Oncology,ACTIVE,27-04-2024
+CA0721,Ovarian Cancer,Hematologic Malignancy,ICD10:C49,Pediatric Oncology,INACTIVE,04-06-2025
+CA0722,Ovarian Cancer,GI Cancer,ICD10:C02,Neurology,ACTIVE,06-04-2025
+CA0723,Melanoma,CNS Tumor,ICD10:C80,Pediatric Oncology,ACTIVE,14-03-2024
+CA0724,Ovarian Cancer,Solid Tumor,ICD10:C09,Hematology,ACTIVE,14-07-2024
+CA0725,Prostate Cancer,Hematologic Malignancy,ICD10:C57,Pediatric Oncology,ACTIVE,29-09-2023
+CA0726,Breast Cancer,Gynecologic Cancer,ICD10:C43,Dermatology,INACTIVE,06-11-2023
+CA0727,Pancreatic Cancer,GI Cancer,ICD10:C41,Radiation Oncology,ACTIVE,31-03-2024
+CA0728,Prostate Cancer,Solid Tumor,ICD10:D46,Oncology,ACTIVE,03-05-2024
+CA0729,Ovarian Cancer,GI Cancer,ICD10:C29,Hematology,ACTIVE,22-10-2025
+CA0730,Colorectal Cancer,Pediatric Cancer,ICD10:C61,Surgical Oncology,ACTIVE,13-09-2023
+CA0731,Breast Cancer,Genitourinary Cancer,ICD10:C14,Neurology,INACTIVE,01-08-2024
+CA0732,Ovarian Cancer,,ICD10:C80,Hematology,ACTIVE,10-03-2023
+CA0733,Leukemia,GI Cancer,ICD10:C46,Dermatology,ACTIVE,19-02-2025
+CA0734,Lung Cancer,GI Cancer,ICD10:C18,Pediatric Oncology,ACTIVE,11-08-2024
+CA0735,Lymphoma,CNS Tumor,ICD10:C42,Surgical Oncology,ACTIVE,26-09-2023
+CA0736,Pancreatic Cancer,Hematologic Malignancy,ICD10:C28,Radiation Oncology,INACTIVE,26-02-2025
+CA0737,Melanoma,Pediatric Cancer,ICD10:C94,Hematology,ACTIVE,17-07-2024
+CA0738,Kidney Cancer,Solid Tumor,ICD10:C07,Pediatric Oncology,ACTIVE,18-05-2023
+CA0739,Prostate Cancer,Sarcoma,ICD10:C23,Dermatology,ACTIVE,08-11-2025
+CA0740,Prostate Cancer,GI Cancer,ICD10:C91,Dermatology,ACTIVE,13-07-2024
+CA0741,Melanoma,CNS Tumor,ICD10:C57,Surgical Oncology,INACTIVE,12-03-2024
+CA0742,Liver Cancer,CNS Tumor,ICD10:C70,Dermatology,ACTIVE,03-04-2024
+CA0743,Breast Cancer,Sarcoma,ICD10:C18,Neurology,ACTIVE,25-09-2024
+CA0744,Lung Cancer,Gynecologic Cancer,ICD10:C56,Dermatology,ACTIVE,
+CA0745,Pancreatic Cancer,CNS Tumor,ICD10:C19,Oncology,ACTIVE,06-01-2025
+CA0746,Stomach Cancer,Genitourinary Cancer,ICD10:C34,Dermatology,INACTIVE,11-06-2023
+CA0747,Lung Cancer,Gynecologic Cancer,ICD10:C53,Dermatology,ACTIVE,06-01-2025
+CA0748,Colorectal Cancer,Skin Cancer,ICD10:C52,,ACTIVE,17-02-2023
+CA0749,Leukemia,,ICD10:C31,Dermatology,ACTIVE,25-11-2025
+CA0750,Brain Tumor,Genitourinary Cancer,ICD10:C19,Surgical Oncology,ACTIVE,28-05-2023
+CA0751,Breast Cancer,Pediatric Cancer,ICD10:C03,Surgical Oncology,INACTIVE,07-09-2023
+CA0752,Leukemia,Head and Neck Cancer,ICD10:C34,Dermatology,ACTIVE,27-10-2024
+CA0753,Breast Cancer,Head and Neck Cancer,ICD10:C73,Radiation Oncology,ACTIVE,23-03-2024
+CA0754,Pancreatic Cancer,Pediatric Cancer,ICD10:C37,Radiation Oncology,ACTIVE,08-01-2023
+CA0755,Pancreatic Cancer,Solid Tumor,ICD10:C42,Surgical Oncology,ACTIVE,26-07-2025
+CA0756,Kidney Cancer,,ICD10:C94,Oncology,INACTIVE,12-10-2023
+CA0757,Prostate Cancer,Genitourinary Cancer,ICD10:C21,Gastroenterology,ACTIVE,04-07-2025
+CA0758,Lung Cancer,CNS Tumor,ICD10:C33,Neurology,ACTIVE,17-07-2024
+CA0759,Brain Tumor,Skin Cancer,ICD10:C62,Gastroenterology,ACTIVE,27-10-2025
+CA0760,Melanoma,GI Cancer,ICD10:C13,Neurology,ACTIVE,02-05-2023
+CA0761,Stomach Cancer,CNS Tumor,ICD10:C40,Pediatric Oncology,INACTIVE,01-07-2025
+CA0762,Liver Cancer,Genitourinary Cancer,ICD10:C58,Radiation Oncology,ACTIVE,08-03-2023
+CA0763,Colorectal Cancer,Skin Cancer,ICD10:C61,,ACTIVE,23-03-2023
+CA0764,Kidney Cancer,Skin Cancer,ICD10:C14,Radiation Oncology,ACTIVE,15-08-2025
+CA0765,Bladder Cancer,Hematologic Malignancy,ICD10:C19,Pediatric Oncology,ACTIVE,15-08-2023
+CA0766,Liver Cancer,Skin Cancer,ICD10:C65,Pediatric Oncology,INACTIVE,17-09-2025
+CA0767,Brain Tumor,Sarcoma,ICD10:C07,Pediatric Oncology,ACTIVE,04-04-2024
+CA0768,Leukemia,Sarcoma,ICD10:C80,Dermatology,ACTIVE,25-08-2024
+CA0769,Liver Cancer,Solid Tumor,ICD10:C92,Hematology,ACTIVE,27-11-2024
+CA0770,Ovarian Cancer,Solid Tumor,ICD10:C85,,ACTIVE,08-11-2024
+CA0771,Bladder Cancer,Hematologic Malignancy,ICD10:C27,Hematology,INACTIVE,22-12-2025
+CA0772,Lymphoma,Hematologic Malignancy,ICD10:C71,Radiation Oncology,ACTIVE,16-04-2024
+CA0773,Colorectal Cancer,,ICD10:C61,Pediatric Oncology,ACTIVE,22-03-2024
+CA0774,Pancreatic Cancer,,ICD10:C36,,ACTIVE,03-03-2024
+CA0775,Bladder Cancer,Gynecologic Cancer,ICD10:C15,Gastroenterology,ACTIVE,30-07-2024
+CA0776,Brain Tumor,Sarcoma,ICD10:C32,Dermatology,INACTIVE,04-03-2023
+CA0777,Kidney Cancer,Solid Tumor,ICD10:C96,Neurology,ACTIVE,01-04-2024
+CA0778,Colorectal Cancer,Solid Tumor,ICD10:C25,Hematology,ACTIVE,21-12-2023
+CA0779,,Solid Tumor,ICD10:C46,Gastroenterology,ACTIVE,28-02-2023
+CA0780,Stomach Cancer,Sarcoma,ICD10:C55,Dermatology,ACTIVE,30-10-2025
+CA0781,Stomach Cancer,Solid Tumor,ICD10:C33,Radiation Oncology,INACTIVE,02-07-2024
+CA0782,Bladder Cancer,Hematologic Malignancy,ICD10:C30,Pediatric Oncology,ACTIVE,18-05-2025
+CA0783,Melanoma,Solid Tumor,ICD10:C30,Pediatric Oncology,ACTIVE,05-02-2025
+CA0784,Kidney Cancer,Hematologic Malignancy,ICD10:C12,Oncology,ACTIVE,10-05-2023
+CA0785,Leukemia,Skin Cancer,ICD10:C49,Radiation Oncology,ACTIVE,14-07-2024
+CA0786,Bladder Cancer,Gynecologic Cancer,ICD10:C37,Pediatric Oncology,INACTIVE,03-07-2023
+CA0787,Bladder Cancer,CNS Tumor,ICD10:C53,Surgical Oncology,ACTIVE,19-08-2023
+CA0788,Liver Cancer,Pediatric Cancer,ICD10:C20,Oncology,ACTIVE,30-03-2025
+CA0789,Melanoma,Hematologic Malignancy,ICD10:C07,Surgical Oncology,ACTIVE,10-03-2025
+CA0790,Colorectal Cancer,Genitourinary Cancer,ICD10:C92,Oncology,ACTIVE,14-11-2025
+CA0791,Melanoma,Hematologic Malignancy,ICD10:C37,Neurology,INACTIVE,17-04-2025
+CA0792,Liver Cancer,CNS Tumor,ICD10:C18,Gastroenterology,ACTIVE,08-04-2024
+CA0793,Melanoma,CNS Tumor,ICD10:C81,Surgical Oncology,ACTIVE,23-04-2023
+CA0794,Brain Tumor,CNS Tumor,ICD10:C02,,ACTIVE,30-01-2025
+CA0795,Stomach Cancer,Hematologic Malignancy,ICD10:C56,Hematology,ACTIVE,24-12-2025
+CA0796,Stomach Cancer,,ICD10:C95,Surgical Oncology,INACTIVE,05-11-2024
+CA0797,Liver Cancer,Solid Tumor,ICD10:C64,Surgical Oncology,ACTIVE,30-05-2024
+CA0798,Breast Cancer,Hematologic Malignancy,ICD10:C43,Oncology,ACTIVE,27-05-2023
+CA0799,Stomach Cancer,GI Cancer,ICD10:C65,Radiation Oncology,ACTIVE,05-09-2025
+CA0800,Kidney Cancer,Head and Neck Cancer,ICD10:C17,Oncology,ACTIVE,01-10-2023
+CA0801,Brain Tumor,Hematologic Malignancy,ICD10:C56,Hematology,INACTIVE,02-06-2025
+CA0802,Liver Cancer,Sarcoma,ICD10:C00,Hematology,ACTIVE,18-07-2025
+CA0803,,Hematologic Malignancy,ICD10:C93,Dermatology,ACTIVE,20-07-2025
+CA0804,Kidney Cancer,CNS Tumor,,Radiation Oncology,ACTIVE,26-01-2024
+CA0805,Bladder Cancer,GI Cancer,ICD10:C36,Oncology,ACTIVE,30-11-2024
+CA0806,Kidney Cancer,Gynecologic Cancer,ICD10:C23,Surgical Oncology,INACTIVE,24-01-2024
+CA0807,Prostate Cancer,Gynecologic Cancer,ICD10:C46,Pediatric Oncology,ACTIVE,18-08-2023
+CA0808,Lung Cancer,Genitourinary Cancer,ICD10:C55,Oncology,ACTIVE,05-04-2025
+CA0809,Breast Cancer,GI Cancer,ICD10:C05,Dermatology,ACTIVE,06-12-2023
+CA0810,Breast Cancer,Solid Tumor,ICD10:C52,Oncology,ACTIVE,01-08-2024
+CA0811,Colorectal Cancer,Gynecologic Cancer,ICD10:C27,,INACTIVE,02-02-2024
+CA0812,Kidney Cancer,GI Cancer,ICD10:C35,Dermatology,ACTIVE,06-06-2023
+CA0813,,GI Cancer,ICD10:C73,Dermatology,ACTIVE,23-11-2025
+CA0814,Lung Cancer,Solid Tumor,ICD10:C23,Oncology,ACTIVE,03-02-2023
+CA0815,Leukemia,Gynecologic Cancer,ICD10:C17,Gastroenterology,ACTIVE,17-06-2025
+CA0816,Stomach Cancer,Gynecologic Cancer,,Neurology,INACTIVE,09-02-2024
+CA0817,Lymphoma,Skin Cancer,ICD10:C66,Dermatology,ACTIVE,
+CA0818,Melanoma,Pediatric Cancer,ICD10:C98,Radiation Oncology,ACTIVE,27-06-2024
+CA0819,Breast Cancer,Head and Neck Cancer,ICD10:C29,Oncology,ACTIVE,17-02-2024
+CA0820,Kidney Cancer,GI Cancer,ICD10:C91,Neurology,ACTIVE,29-08-2024
+CA0821,Breast Cancer,Skin Cancer,ICD10:C22,Oncology,INACTIVE,16-02-2023
+CA0822,Kidney Cancer,Solid Tumor,ICD10:C25,Hematology,ACTIVE,02-02-2023
+CA0823,Melanoma,Genitourinary Cancer,ICD10:C76,Dermatology,ACTIVE,09-05-2023
+CA0824,Kidney Cancer,Solid Tumor,ICD10:C10,Gastroenterology,ACTIVE,25-12-2024
+CA0825,Prostate Cancer,Genitourinary Cancer,,Neurology,ACTIVE,26-02-2024
+CA0826,Lymphoma,Pediatric Cancer,ICD10:C77,Pediatric Oncology,INACTIVE,05-05-2025
+CA0827,Pancreatic Cancer,,,Gastroenterology,ACTIVE,27-01-2023
+CA0828,Breast Cancer,,ICD10:C63,Oncology,ACTIVE,24-06-2024
+CA0829,Lymphoma,Head and Neck Cancer,,Oncology,ACTIVE,28-12-2024
+CA0830,Liver Cancer,Solid Tumor,ICD10:C35,Dermatology,ACTIVE,02-12-2023
+CA0831,Lung Cancer,Pediatric Cancer,ICD10:C22,Dermatology,INACTIVE,08-10-2024
+CA0832,Bladder Cancer,Skin Cancer,ICD10:C26,Oncology,ACTIVE,27-12-2024
+CA0833,Melanoma,CNS Tumor,ICD10:C17,Neurology,ACTIVE,18-09-2024
+CA0834,Melanoma,Hematologic Malignancy,ICD10:C78,Dermatology,ACTIVE,04-08-2023
+CA0835,Lung Cancer,Skin Cancer,ICD10:C85,Radiation Oncology,ACTIVE,01-04-2023
+CA0836,Kidney Cancer,GI Cancer,ICD10:C90,Hematology,INACTIVE,25-12-2023
+CA0837,Melanoma,Sarcoma,ICD10:C80,Oncology,ACTIVE,28-12-2024
+CA0838,Lung Cancer,Genitourinary Cancer,ICD10:C95,Radiation Oncology,ACTIVE,12-05-2025
+CA0839,Bladder Cancer,Solid Tumor,ICD10:C24,Surgical Oncology,ACTIVE,02-03-2023
+CA0840,Bladder Cancer,,ICD10:C74,Radiation Oncology,ACTIVE,20-07-2025
+CA0841,Lymphoma,CNS Tumor,ICD10:C39,Hematology,INACTIVE,29-07-2023
+CA0842,Pancreatic Cancer,GI Cancer,,Dermatology,ACTIVE,03-12-2024
+CA0843,Liver Cancer,Solid Tumor,ICD10:C01,Dermatology,ACTIVE,07-08-2023
+CA0844,Lung Cancer,Solid Tumor,ICD10:C08,Neurology,ACTIVE,12-11-2023
+CA0845,Stomach Cancer,Gynecologic Cancer,ICD10:C88,Dermatology,ACTIVE,15-01-2025
+CA0846,Pancreatic Cancer,Head and Neck Cancer,ICD10:C93,Radiation Oncology,INACTIVE,23-08-2025
+CA0847,Prostate Cancer,Hematologic Malignancy,ICD10:C66,Dermatology,ACTIVE,22-09-2025
+CA0848,Bladder Cancer,Head and Neck Cancer,ICD10:C52,Surgical Oncology,ACTIVE,19-06-2023
+CA0849,Liver Cancer,Sarcoma,ICD10:C92,Pediatric Oncology,ACTIVE,22-11-2024
+CA0850,Prostate Cancer,Head and Neck Cancer,ICD10:C07,Gastroenterology,ACTIVE,14-10-2024
+CA0851,Prostate Cancer,Skin Cancer,ICD10:C66,Oncology,INACTIVE,
+CA0852,Bladder Cancer,Gynecologic Cancer,ICD10:C95,Pediatric Oncology,ACTIVE,20-09-2023
+CA0853,Kidney Cancer,Pediatric Cancer,ICD10:C44,Gastroenterology,ACTIVE,11-08-2023
+CA0854,Lymphoma,GI Cancer,ICD10:C42,Pediatric Oncology,ACTIVE,17-12-2025
+CA0855,Lymphoma,Skin Cancer,ICD10:C36,Dermatology,ACTIVE,29-05-2024
+CA0856,Stomach Cancer,Sarcoma,ICD10:C81,Pediatric Oncology,INACTIVE,06-11-2025
+CA0857,Leukemia,GI Cancer,ICD10:C63,Radiation Oncology,ACTIVE,07-03-2025
+CA0858,Lung Cancer,,ICD10:C11,Pediatric Oncology,ACTIVE,04-03-2024
+CA0859,Lymphoma,CNS Tumor,ICD10:C01,Oncology,ACTIVE,25-12-2024
+CA0860,Kidney Cancer,Head and Neck Cancer,ICD10:C52,Gastroenterology,ACTIVE,30-05-2024
+CA0861,Pancreatic Cancer,Sarcoma,ICD10:C97,Hematology,INACTIVE,13-02-2023
+CA0862,Liver Cancer,Hematologic Malignancy,ICD10:C61,Dermatology,ACTIVE,31-01-2024
+CA0863,Breast Cancer,Hematologic Malignancy,ICD10:C17,Radiation Oncology,ACTIVE,23-07-2024
+CA0864,Brain Tumor,Head and Neck Cancer,,Surgical Oncology,ACTIVE,28-11-2025
+CA0865,Kidney Cancer,Pediatric Cancer,ICD10:C34,Neurology,ACTIVE,13-06-2025
+CA0866,Kidney Cancer,Hematologic Malignancy,ICD10:C31,Hematology,INACTIVE,25-02-2025
+CA0867,Prostate Cancer,Gynecologic Cancer,ICD10:C23,Oncology,ACTIVE,
+CA0868,Lung Cancer,Gynecologic Cancer,ICD10:C72,Radiation Oncology,ACTIVE,13-06-2025
+CA0869,Brain Tumor,Hematologic Malignancy,ICD10:C46,Hematology,ACTIVE,02-10-2023
+CA0870,Colorectal Cancer,Genitourinary Cancer,ICD10:C04,Oncology,ACTIVE,11-10-2023
+CA0871,Ovarian Cancer,Genitourinary Cancer,,Surgical Oncology,INACTIVE,27-01-2023
+CA0872,Pancreatic Cancer,Hematologic Malignancy,ICD10:C89,Radiation Oncology,ACTIVE,16-08-2023
+CA0873,Kidney Cancer,Genitourinary Cancer,ICD10:C47,Pediatric Oncology,ACTIVE,14-03-2024
+CA0874,Bladder Cancer,Solid Tumor,ICD10:C73,Dermatology,ACTIVE,24-12-2025
+CA0875,Bladder Cancer,Gynecologic Cancer,ICD10:C76,Radiation Oncology,ACTIVE,15-02-2025
+CA0876,Pancreatic Cancer,CNS Tumor,ICD10:C00,Radiation Oncology,INACTIVE,26-02-2023
+CA0877,Brain Tumor,GI Cancer,ICD10:C45,Radiation Oncology,ACTIVE,19-01-2023
+CA0878,Brain Tumor,GI Cancer,ICD10:C66,Oncology,ACTIVE,26-06-2023
+CA0879,Colorectal Cancer,Genitourinary Cancer,ICD10:C57,Dermatology,ACTIVE,07-08-2025
+CA0880,Breast Cancer,Pediatric Cancer,ICD10:C66,Surgical Oncology,ACTIVE,30-03-2023
+CA0881,Lymphoma,Pediatric Cancer,ICD10:C09,Gastroenterology,INACTIVE,22-02-2024
+CA0882,Breast Cancer,Sarcoma,ICD10:C15,Gastroenterology,ACTIVE,30-12-2025
+CA0883,Lymphoma,Genitourinary Cancer,ICD10:C45,Surgical Oncology,ACTIVE,26-05-2023
+CA0884,Pancreatic Cancer,CNS Tumor,,Dermatology,ACTIVE,24-10-2024
+CA0885,Kidney Cancer,Head and Neck Cancer,ICD10:C31,Neurology,ACTIVE,24-11-2024
+CA0886,Lung Cancer,,ICD10:D45,Gastroenterology,INACTIVE,03-08-2025
+CA0887,,Pediatric Cancer,ICD10:C41,Surgical Oncology,ACTIVE,19-09-2025
+CA0888,Prostate Cancer,Skin Cancer,ICD10:C91,Dermatology,ACTIVE,26-02-2024
+CA0889,Kidney Cancer,Skin Cancer,ICD10:C91,Oncology,ACTIVE,16-01-2023
+CA0890,Lymphoma,,ICD10:C48,Hematology,ACTIVE,13-05-2024
+CA0891,Pancreatic Cancer,Gynecologic Cancer,ICD10:C73,Oncology,INACTIVE,23-02-2024
+CA0892,Bladder Cancer,Skin Cancer,,Hematology,ACTIVE,27-12-2024
+CA0893,Melanoma,Gynecologic Cancer,ICD10:C07,Neurology,ACTIVE,22-02-2025
+CA0894,Pancreatic Cancer,Pediatric Cancer,ICD10:C37,Dermatology,ACTIVE,02-08-2023
+CA0895,Lymphoma,Sarcoma,ICD10:C13,,ACTIVE,20-07-2023
+CA0896,Lymphoma,Head and Neck Cancer,ICD10:C93,Surgical Oncology,INACTIVE,16-09-2023
+CA0897,Lymphoma,Pediatric Cancer,ICD10:C63,Neurology,ACTIVE,14-02-2024
+CA0898,Liver Cancer,Gynecologic Cancer,ICD10:C57,Neurology,ACTIVE,20-06-2025
+CA0899,Lung Cancer,Sarcoma,ICD10:C65,Neurology,ACTIVE,23-07-2025
+CA0900,Melanoma,Head and Neck Cancer,ICD10:C03,Surgical Oncology,ACTIVE,
+CA0901,Prostate Cancer,Head and Neck Cancer,ICD10:C67,Oncology,INACTIVE,19-05-2023
+CA0902,Pancreatic Cancer,GI Cancer,ICD10:C94,Pediatric Oncology,ACTIVE,21-04-2023
+CA0903,Lung Cancer,Skin Cancer,ICD10:C68,Oncology,ACTIVE,21-08-2025
+CA0904,Lymphoma,CNS Tumor,ICD10:C17,Pediatric Oncology,ACTIVE,13-12-2023
+CA0905,Breast Cancer,Sarcoma,ICD10:C02,Neurology,ACTIVE,30-03-2025
+CA0906,Pancreatic Cancer,,ICD10:C31,Surgical Oncology,INACTIVE,06-05-2024
+CA0907,Lymphoma,Head and Neck Cancer,ICD10:C11,Surgical Oncology,ACTIVE,19-08-2025
+CA0908,Lung Cancer,,ICD10:C28,Dermatology,ACTIVE,24-08-2025
+CA0909,Stomach Cancer,Pediatric Cancer,ICD10:C79,Surgical Oncology,ACTIVE,18-10-2023
+CA0910,Melanoma,CNS Tumor,ICD10:C23,Dermatology,ACTIVE,31-08-2023
+CA0911,Lymphoma,GI Cancer,ICD10:C21,Neurology,INACTIVE,
+CA0912,Pancreatic Cancer,GI Cancer,ICD10:C13,Pediatric Oncology,ACTIVE,20-02-2025
+CA0913,Leukemia,Skin Cancer,ICD10:C39,Pediatric Oncology,ACTIVE,09-05-2023
+CA0914,,Sarcoma,ICD10:C32,,ACTIVE,03-05-2024
+CA0915,Prostate Cancer,Sarcoma,ICD10:C71,Surgical Oncology,ACTIVE,13-04-2024
+CA0916,Lung Cancer,CNS Tumor,ICD10:D45,Radiation Oncology,INACTIVE,11-01-2023
+CA0917,Brain Tumor,Gynecologic Cancer,ICD10:C03,Gastroenterology,ACTIVE,14-03-2025
+CA0918,Lung Cancer,Skin Cancer,ICD10:C02,Pediatric Oncology,ACTIVE,04-04-2024
+CA0919,Colorectal Cancer,Pediatric Cancer,ICD10:C12,Radiation Oncology,ACTIVE,20-03-2023
+CA0920,Bladder Cancer,Gynecologic Cancer,ICD10:C89,Pediatric Oncology,ACTIVE,11-05-2024
+CA0921,Melanoma,Sarcoma,ICD10:C94,Pediatric Oncology,INACTIVE,12-07-2023
+CA0922,Pancreatic Cancer,CNS Tumor,ICD10:C24,,ACTIVE,14-02-2024
+CA0923,Ovarian Cancer,,ICD10:C33,Dermatology,ACTIVE,02-01-2023
+CA0924,Colorectal Cancer,CNS Tumor,ICD10:C02,Oncology,ACTIVE,19-03-2023
+CA0925,Brain Tumor,GI Cancer,ICD10:C76,Gastroenterology,ACTIVE,13-08-2025
+CA0926,Stomach Cancer,Hematologic Malignancy,ICD10:C81,Surgical Oncology,INACTIVE,10-04-2023
+CA0927,Kidney Cancer,Sarcoma,ICD10:C73,Radiation Oncology,ACTIVE,03-04-2025
+CA0928,Melanoma,,ICD10:C59,Dermatology,ACTIVE,07-05-2024
+CA0929,Pancreatic Cancer,CNS Tumor,ICD10:C66,Gastroenterology,ACTIVE,25-03-2024
+CA0930,Lung Cancer,Genitourinary Cancer,ICD10:C30,Surgical Oncology,ACTIVE,01-04-2023
+CA0931,,Sarcoma,,Oncology,INACTIVE,27-04-2025
+CA0932,Ovarian Cancer,Sarcoma,ICD10:C56,Surgical Oncology,ACTIVE,22-06-2024
+CA0933,Prostate Cancer,GI Cancer,ICD10:C13,Dermatology,ACTIVE,26-03-2023
+CA0934,Lymphoma,GI Cancer,ICD10:C44,Oncology,ACTIVE,11-11-2023
+CA0935,Lymphoma,Genitourinary Cancer,ICD10:C12,Gastroenterology,ACTIVE,16-08-2025
+CA0936,Leukemia,GI Cancer,ICD10:C91,Radiation Oncology,INACTIVE,07-02-2023
+CA0937,Breast Cancer,CNS Tumor,ICD10:C22,Neurology,ACTIVE,07-09-2025
+CA0938,Colorectal Cancer,Hematologic Malignancy,ICD10:C05,Radiation Oncology,ACTIVE,
+CA0939,Breast Cancer,Hematologic Malignancy,ICD10:C34,Pediatric Oncology,ACTIVE,17-07-2023
+CA0940,Lymphoma,GI Cancer,ICD10:C15,Oncology,ACTIVE,18-01-2024
+CA0941,Kidney Cancer,CNS Tumor,,Hematology,INACTIVE,21-10-2023
+CA0942,Lymphoma,Genitourinary Cancer,ICD10:C63,Radiation Oncology,ACTIVE,19-12-2025
+CA0943,Leukemia,Head and Neck Cancer,ICD10:C74,Oncology,ACTIVE,30-11-2023
+CA0944,Pancreatic Cancer,Solid Tumor,ICD10:C64,Radiation Oncology,ACTIVE,14-11-2025
+CA0945,Bladder Cancer,Solid Tumor,ICD10:C97,Pediatric Oncology,ACTIVE,24-10-2024
+CA0946,Colorectal Cancer,Genitourinary Cancer,ICD10:C35,Radiation Oncology,INACTIVE,05-08-2023
+CA0947,Leukemia,Genitourinary Cancer,ICD10:C14,Dermatology,ACTIVE,
+CA0948,Ovarian Cancer,CNS Tumor,ICD10:C15,Hematology,ACTIVE,20-02-2025
+CA0949,Leukemia,Pediatric Cancer,ICD10:C15,Radiation Oncology,ACTIVE,05-01-2023
+CA0950,Ovarian Cancer,GI Cancer,ICD10:C51,Gastroenterology,ACTIVE,28-05-2023
+CA0951,Lung Cancer,Head and Neck Cancer,ICD10:C17,Neurology,INACTIVE,02-03-2023
+CA0952,Stomach Cancer,Solid Tumor,ICD10:C69,,ACTIVE,25-06-2023
+CA0953,Ovarian Cancer,Sarcoma,ICD10:C75,Neurology,ACTIVE,26-10-2025
+CA0954,Breast Cancer,GI Cancer,ICD10:C29,Dermatology,ACTIVE,08-06-2023
+CA0955,Ovarian Cancer,Skin Cancer,ICD10:C29,Neurology,ACTIVE,22-04-2023
+CA0956,Liver Cancer,Genitourinary Cancer,ICD10:C18,Dermatology,INACTIVE,18-08-2024
+CA0957,Ovarian Cancer,Solid Tumor,ICD10:C85,Oncology,ACTIVE,25-07-2025
+CA0958,Stomach Cancer,CNS Tumor,ICD10:C73,Surgical Oncology,ACTIVE,23-03-2025
+CA0959,Leukemia,Genitourinary Cancer,ICD10:C59,Surgical Oncology,ACTIVE,16-01-2023
+CA0960,Lung Cancer,Skin Cancer,ICD10:C95,Oncology,ACTIVE,03-03-2024
+CA0961,Prostate Cancer,Skin Cancer,,Oncology,INACTIVE,19-02-2023
+CA0962,Bladder Cancer,Genitourinary Cancer,ICD10:C21,Radiation Oncology,ACTIVE,19-01-2024
+CA0963,Breast Cancer,CNS Tumor,ICD10:D46,Surgical Oncology,ACTIVE,04-11-2025
+CA0964,Bladder Cancer,Skin Cancer,ICD10:C02,Neurology,ACTIVE,26-07-2025
+CA0965,Pancreatic Cancer,CNS Tumor,ICD10:C81,Hematology,ACTIVE,03-03-2024
+CA0966,Pancreatic Cancer,Sarcoma,ICD10:C49,Oncology,INACTIVE,08-09-2023
+CA0967,Ovarian Cancer,Hematologic Malignancy,ICD10:C88,,ACTIVE,29-02-2024
+CA0968,Lung Cancer,Head and Neck Cancer,ICD10:C53,Dermatology,ACTIVE,28-05-2025
+CA0969,Leukemia,Genitourinary Cancer,ICD10:C76,Hematology,ACTIVE,15-08-2023
+CA0970,Leukemia,Gynecologic Cancer,ICD10:C77,Hematology,ACTIVE,26-06-2023
+CA0971,Stomach Cancer,GI Cancer,ICD10:C67,Hematology,INACTIVE,30-11-2025
+CA0972,Brain Tumor,Hematologic Malignancy,ICD10:C04,Gastroenterology,ACTIVE,22-12-2024
+CA0973,Lung Cancer,Genitourinary Cancer,ICD10:C50,Radiation Oncology,ACTIVE,12-07-2023
+CA0974,Ovarian Cancer,CNS Tumor,ICD10:C06,Neurology,ACTIVE,29-06-2023
+CA0975,Leukemia,,ICD10:C91,Oncology,ACTIVE,04-05-2024
+CA0976,Liver Cancer,Sarcoma,ICD10:C46,Radiation Oncology,INACTIVE,27-07-2023
+CA0977,Pancreatic Cancer,GI Cancer,,Surgical Oncology,ACTIVE,03-07-2023
+CA0978,Stomach Cancer,Genitourinary Cancer,ICD10:C51,Radiation Oncology,ACTIVE,22-01-2025
+CA0979,Breast Cancer,Head and Neck Cancer,ICD10:C30,Hematology,ACTIVE,15-07-2024
+CA0980,Pancreatic Cancer,Head and Neck Cancer,ICD10:C42,Dermatology,ACTIVE,11-09-2024
+CA0981,Lung Cancer,Solid Tumor,ICD10:C91,Gastroenterology,INACTIVE,25-09-2024
+CA0982,Breast Cancer,Skin Cancer,ICD10:C55,Hematology,ACTIVE,28-08-2024
+CA0983,Stomach Cancer,Genitourinary Cancer,ICD10:C72,Dermatology,ACTIVE,30-10-2023
+CA0984,Kidney Cancer,Pediatric Cancer,ICD10:C94,Surgical Oncology,ACTIVE,08-10-2025
+CA0985,Pancreatic Cancer,Sarcoma,ICD10:C41,Surgical Oncology,ACTIVE,16-11-2024
+CA0986,Kidney Cancer,Gynecologic Cancer,ICD10:D45,Hematology,INACTIVE,29-01-2024
+CA0987,Colorectal Cancer,Solid Tumor,ICD10:C51,Pediatric Oncology,ACTIVE,15-01-2023
+CA0988,Prostate Cancer,Genitourinary Cancer,ICD10:C71,Radiation Oncology,ACTIVE,11-06-2023
+CA0989,Pancreatic Cancer,Head and Neck Cancer,ICD10:C06,Oncology,ACTIVE,
+CA0990,Leukemia,Hematologic Malignancy,ICD10:C41,Pediatric Oncology,ACTIVE,31-03-2023
+CA0991,Melanoma,Solid Tumor,ICD10:C66,Pediatric Oncology,INACTIVE,21-08-2023
+CA0992,Ovarian Cancer,GI Cancer,ICD10:C18,Hematology,ACTIVE,14-03-2024
+CA0993,Prostate Cancer,Pediatric Cancer,,Oncology,ACTIVE,01-12-2025
+CA0994,Liver Cancer,CNS Tumor,ICD10:C45,Surgical Oncology,ACTIVE,28-02-2025
+CA0995,Ovarian Cancer,Sarcoma,ICD10:C31,Oncology,ACTIVE,22-07-2025
+CA0996,Liver Cancer,CNS Tumor,ICD10:C54,Neurology,INACTIVE,14-04-2025
+CA0997,Leukemia,Pediatric Cancer,ICD10:C84,Dermatology,ACTIVE,07-03-2024
+CA0998,Breast Cancer,Gynecologic Cancer,ICD10:C80,Pediatric Oncology,ACTIVE,13-06-2023
+CA0999,Liver Cancer,Hematologic Malignancy,ICD10:C01,Oncology,ACTIVE,14-02-2023
+CA1000,Liver Cancer,Skin Cancer,ICD10:C46,Dermatology,ACTIVE,01-05-2023
